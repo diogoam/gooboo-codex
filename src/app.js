@@ -54,7 +54,8 @@ const deckName = e => FEAT_NAMES[e.f] || (e.f ? e.f[0].toUpperCase() + e.f.slice
 function cardAlias(e){
   const c = cardNum(e); if (!c) return '';
   const d = norm(deckName(e));
-  return [`${c.p}-${c.n}`, `${c.p}${c.n}`, `${c.p} ${c.n}`, `${d} deck`, `${d} card`, `${d} cards`, `#${c.n}`].join(' | ');
+  const d1 = d.replace(/s$/, ''); // "Gems deck" also as "gem deck"
+  return [`${c.p}-${c.n}`, `${c.p}${c.n}`, `${c.p} ${c.n}`, `${d} deck`, `${d} card`, `${d} cards`, `${d1} deck`, `${d1} card`, `${d1} cards`, `#${c.n}`].join(' | ');
 }
 const INDEX = DATA.map(e => {
   const secs = e.s.map(s => ({ h: s.h, t: plain(s.b.join(' · ')) }));
@@ -139,19 +140,34 @@ function ownHTML(e){
   const cls = st.ok === true ? 'yes' : st.ok === 'part' ? 'part' : 'no', ic = st.ok === true ? '✓' : st.ok === 'part' ? '◐' : '✗';
   return `<div class="own ${cls}" title="Read live from your save"><b>${ic} ${esc(st.t)}</b>${st.d ? ` <span>${esc(st.d)}</span>` : ''}</div>${drop}`;
 }
+// card → its deck: a line on the page and a button that lists the whole deck in the index
+function deckLine(e){
+  if (!cardNum(e)) return '';
+  const deck = DATA.filter(x => cardNum(x) && x.f === e.f);
+  let have = null; try { have = deck.filter(x => LAB.status(x)?.ok === true).length; } catch (err) { /* ignore */ }
+  return `<div class="banner deck">🃏 Card <b>${esc(e.k)}</b> of the <button type="button" class="linkbtn" data-deck="${esc(deckName(e))} deck">${esc(deckName(e))} deck</button> (${deck.length} cards${have !== null ? `, you have ${have}` : ''}).</div>`;
+}
+function showDeck(q){
+  activeCat = null; renderCats();
+  qEl.value = q; renderList();
+  listEl.scrollTop = 0;
+  appEl.classList.remove('reading'); // on a narrow panel, go back to the list
+}
 function renderEntry(e){
   const fc = featColor(e.f), sw = swatch(e);
   const back = [...(BACK[e.id] || [])].map(id => BY[id]).filter(Boolean).sort((a,b) => a.c.localeCompare(b.c) || a.n.localeCompare(b.n, undefined, {numeric: true}));
   pageEl.innerHTML = `
     <button type="button" class="back-btn" id="toList">← Index</button>
-    <div class="crumbs"><span class="tag">${esc(e.c)}</span>${FEAT_NAMES[e.f] ? `<a class="tag f" style="background:${fc}" href="#feat~${esc(e.f)}">${esc(FEAT_NAMES[e.f])}</a>` : ''}</div>
+    <div class="crumbs"><span class="tag">${esc(e.c)}</span>${FEAT_NAMES[e.f] ? `<a class="tag f" style="background:${fc}" href="#feat~${esc(e.f)}">${esc(FEAT_NAMES[e.f])}</a>` : ''}${cardNum(e) ? `<button type="button" class="tag deckbtn" data-deck="${esc(deckName(e))} deck" title="Show every card of this deck in the list">🃏 ${esc(deckName(e))} deck</button>` : ''}</div>
     <h2>${sw ? `<span class="swatch" style="background:${sw}" title="color in the game: ${esc(e.col)}"></span>` : ''}${esc(e.n)}</h2>
     ${ownHTML(e)}
+    ${deckLine(e)}
     <div class="key">internal id: <button type="button" id="copyKey" title="Copy">${esc(e.k)}</button>${e.nui ? ' · descriptive name (the game shows no name for this)' : ''}</div>
     ${e.c === 'Feature' && BY['guide:' + e.k] ? `<div class="banner guide">📘 New here? <a class="x" href="#${tok('guide:' + e.k)}">Read the ${esc(e.n)} guide</a>: the loop, what limits you, what to prioritize and what the helpers measured.</div>` : ''}
     ${(g => g ? `<div class="banner guide">📘 Part of the <b>${esc(g.n)}</b> event. <a class="x" href="#${tok(g.id)}">Read the event guide</a>: what it is, what you'll see, the goal, strategy, bottlenecks and the shop.</div>` : '')(guideFor(e))}
     ${sectionsHTML(e)}
     ${appearsHTML(e, back)}`;
+  pageEl.querySelectorAll('[data-deck]').forEach(b => b.onclick = () => showDeck(b.dataset.deck));
   $('copyKey').onclick = ev => { navigator.clipboard?.writeText(e.k).then(() => ev.target.textContent = 'copied ✓', () => {}); };
   $('toList').onclick = () => { appEl.classList.remove('reading'); };
   // the generated text says every upgrade goes back to 0; fix that line when an achievement keeps (or can keep) this one

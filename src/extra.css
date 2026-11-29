@@ -54,3 +54,8 @@ details.back ul.men{columns:1;margin-bottom:8px}
 .hist-gone li,.hist-gone .hist-h b{text-decoration:line-through}
 .hist-mark{border-style:dashed}
 .hist-un{border-color:rgba(239,68,68,.6)}
+/* 1.11.1: card → deck */
+.tag.deckbtn{border:0;cursor:pointer;font:700 11px var(--f-body)}
+.tag.deckbtn:hover{background:var(--accent);color:var(--accent-ink)}
+.banner.deck{margin:8px 0 0;padding:6px 12px;font-size:13px}
+.linkbtn{all:unset;cursor:pointer;color:var(--link);font-weight:700;border-bottom:1px solid currentColor}
