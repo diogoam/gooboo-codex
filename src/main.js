@@ -33,7 +33,7 @@
     </div>
     <div class="live"><span class="st-dot" id="liveDot"></span><span id="liveTxt">…</span></div>
     <div class="rail-links"><a href="#missing" class="btn ghost">What's missing (all features)</a> <a href="#history" class="btn ghost" title="Where each Global level point came from">Progress log</a></div>
-    <div class="search"><input id="q" type="search" placeholder="Search: Scrap, Depth dweller, Torch…" autocomplete="off" aria-label="Search the Codex"></div>
+    <div class="search"><input id="q" type="search" placeholder="Search: Scrap, Depth dweller, MI-0012, Farm deck…" autocomplete="off" aria-label="Search the Codex"></div>
     <div class="cats" id="cats" role="group" aria-label="Filter by type"></div>
     <div class="count" id="count"></div>
     <ul class="list" id="list"></ul>

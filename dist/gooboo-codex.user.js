@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Gooboo Codex
 // @namespace    gooboo-assist
-// @version      1.10.3
+// @version      1.11.0
 // @description  Fan wiki clicável do Gooboo dentro do jogo: todo termo com o nome da interface, de onde vem, como destrava, calculadoras ligadas ao seu jogo ao vivo, planejador de run e "o que falta" por feature. Só lê o jogo.
 // @author       diogoam
 // @icon         https://tendsty.github.io/gooboo/favicon-32x32.png
@@ -383,8 +383,8 @@
   GA.every(20000, () => { try { HISTORY.tick(); } catch (e) { console.warn('[Codex] history', e); } });
   setTimeout(() => { try { HISTORY.tick(); } catch (e) { /* ignore */ } }, 8000);
 
-  const VERSION = '1.10.3';
-  const DATA_HASH = 'bf6fa534f87a';
+  const VERSION = '1.11.0';
+  const DATA_HASH = '45fac419e34e';
   const DATA_URLS = [
     'https://raw.githubusercontent.com/diogoam/gooboo-codex/main/data/codex-data.json',
     'https://cdn.jsdelivr.net/gh/diogoam/gooboo-codex@main/data/codex-data.json',
@@ -404,7 +404,7 @@
     </div>
     <div class="live"><span class="st-dot" id="liveDot"></span><span id="liveTxt">…</span></div>
     <div class="rail-links"><a href="#missing" class="btn ghost">What's missing (all features)</a> <a href="#history" class="btn ghost" title="Where each Global level point came from">Progress log</a></div>
-    <div class="search"><input id="q" type="search" placeholder="Search: Scrap, Depth dweller, Torch…" autocomplete="off" aria-label="Search the Codex"></div>
+    <div class="search"><input id="q" type="search" placeholder="Search: Scrap, Depth dweller, MI-0012, Farm deck…" autocomplete="off" aria-label="Search the Codex"></div>
     <div class="cats" id="cats" role="group" aria-label="Filter by type"></div>
     <div class="count" id="count"></div>
     <ul class="list" id="list"></ul>
@@ -1504,9 +1504,19 @@
   const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   // texto pesquisável de cada verbete: seções com os nomes no lugar dos {{id}}
   const plain = t => String(t || '').replace(/\{\{([^}]+)\}\}/g, (m, id) => BY[id]?.n || id).replace(/\*\*|«|»/g, '');
+  // cards: searchable by their number as the game prints it on the card (MI-0012, also MI12, MI 12, 12) and by deck
+  // ("Mining deck", "mining cards")
+  const CARD_RE = /^([A-Z]{2})-(\d+)$/;
+  const cardNum = e => { const m = e.c === 'Card' && String(e.k).match(CARD_RE); return m ? { p: m[1].toLowerCase(), n: +m[2] } : null; };
+  const deckName = e => FEAT_NAMES[e.f] || (e.f ? e.f[0].toUpperCase() + e.f.slice(1) : '');
+  function cardAlias(e){
+    const c = cardNum(e); if (!c) return '';
+    const d = norm(deckName(e));
+    return [`${c.p}-${c.n}`, `${c.p}${c.n}`, `${c.p} ${c.n}`, `${d} deck`, `${d} card`, `${d} cards`, `#${c.n}`].join(' | ');
+  }
   const INDEX = DATA.map(e => {
     const secs = e.s.map(s => ({ h: s.h, t: plain(s.b.join(' · ')) }));
-    return { e, n: norm(e.n), k: norm(e.k), c: norm(e.c), d: norm(plain(e.d)), dRaw: plain(e.d), secs, t: secs.map(x => norm(x.t)) };
+    return { e, n: norm(e.n), k: norm(e.k), c: norm(e.c), d: norm(plain(e.d)), dRaw: plain(e.d), secs, t: secs.map(x => norm(x.t)), a: cardAlias(e) };
   });
   // guia do evento de cada verbete: pelo id (cinders…, bloom…, event_summerFestivalToken) ou por ser citado por um guia só
   const EVENT_KEYS = DATA.filter(x => x.c === 'Event').map(x => x.k);
@@ -1533,7 +1543,9 @@
     for (const r of rows) {
       let sc = 0, hit = null;
       if (r.n === nq) sc = 100; else if (r.n.startsWith(nq)) sc = 80; else if (r.n.includes(nq)) sc = 60;
+      else if (r.a && (() => { const c = cardNum(r.e); const m = nq.match(/^([a-z]{2})?[\s-]*#?0*(\d+)$/); return m && c && +m[2] === c.n && (!m[1] || m[1] === c.p); })()) sc = 90;
       else if (r.k.includes(nq)) sc = 40;
+      else if (r.a && r.a.split(' | ').some(x => x.startsWith(nq) || (/ (deck|cards?)$/.test(x) && nq.startsWith(x)))) sc = 35;
       else if (r.d.includes(nq)) { sc = 15; hit = { h: 'Game text', s: snip(r.dRaw, nq) }; }
       else { const i = r.t.findIndex(t => t.includes(nq)); if (i >= 0) { sc = 12; hit = { h: r.secs[i].h, s: snip(r.secs[i].t, nq) }; } else if (r.c.includes(nq)) sc = 10; }
       if (!sc) continue;
@@ -1545,7 +1557,7 @@
     // o guia do evento vai primeiro quando a busca é o nome do evento (ou um termo que só aparece nele)
     for (const x of scored) if (x[1].c === 'Event' && (norm(x[1].n).includes(nq) || nq.includes(norm(x[1].n)) || norm(x[1].k).includes(nq))) x[0] = 200;
     if (!activeCat) for (const t of TOOLS) if (norm(t.n + ' ' + t.words).includes(nq)) scored.push([70, t]);
-    return scored.sort((a,b) => b[0]-a[0] || a[1].n.localeCompare(b[1].n, undefined, {numeric: true})).map(x => x[1]);
+    return scored.sort((a,b) => b[0]-a[0] || (a[1].c === 'Card' && b[1].c === 'Card' ? String(a[1].k).localeCompare(String(b[1].k)) : a[1].n.localeCompare(b[1].n, undefined, {numeric: true}))).map(x => x[1]);
   }
   const listEl = $('list'), countEl = $('count'), qEl = $('q');
   function listMark(e){
@@ -1555,7 +1567,7 @@
   function renderList(){
     const res = search(qEl.value); const shown = res.slice(0, 400);
     countEl.textContent = `${res.length.toLocaleString('en-US')} entries${res.length > 400 ? ' · showing 400' : ''}`;
-    listEl.innerHTML = shown.map(e => `<li><button type="button" data-id="${esc(e.id)}"${e.id === currentId ? ' aria-current="true"' : ''}><span class="dot" style="background:${swatch(e) || featColor(e.f)}"></span><span class="nm">${esc(e.n)}</span>${listMark(e)}<span class="ct">${esc(e.c)}</span>${lastHits.has(e.id) ? `<span class="hit"><b>${esc(SEC_SLOT[lastHits.get(e.id).h] ? (SEC_TITLE[slotOf(lastHits.get(e.id).h)[0]] || lastHits.get(e.id).h) : lastHits.get(e.id).h)}:</b> ${esc(lastHits.get(e.id).s)}</span>` : ''}</button></li>`).join('');
+    listEl.innerHTML = shown.map(e => `<li><button type="button" data-id="${esc(e.id)}"${e.id === currentId ? ' aria-current="true"' : ''}><span class="dot" style="background:${swatch(e) || featColor(e.f)}"></span><span class="nm">${esc(e.n)}</span>${listMark(e)}<span class="ct">${cardNum(e) ? `${esc(e.k)} · ${esc(deckName(e))} deck` : esc(e.c)}</span>${lastHits.has(e.id) ? `<span class="hit"><b>${esc(SEC_SLOT[lastHits.get(e.id).h] ? (SEC_TITLE[slotOf(lastHits.get(e.id).h)[0]] || lastHits.get(e.id).h) : lastHits.get(e.id).h)}:</b> ${esc(lastHits.get(e.id).s)}</span>` : ''}</button></li>`).join('');
   }
   listEl.addEventListener('click', ev => { const b = ev.target.closest('button[data-id]'); if (b) go(b.dataset.id); });
   let t; qEl.addEventListener('input', () => { clearTimeout(t); t = setTimeout(renderList, 80); });
@@ -1649,7 +1661,7 @@
   function rerenderCurrent(){ if (!currentId) return; const y = mainEl.scrollTop; renderEntry(BY[currentId]); mainEl.scrollTop = y; }
   function renderHome(){
     const counts = {}; DATA.forEach(e => counts[e.c] = (counts[e.c] || 0) + 1);
-    const starts = ['concept:tick','concept:gl','concept:prestige','concept:events','concept:mult','concept:overcap','concept:dweller','concept:cards','concept:general','concept:cryolab','feat:mining','feat:village','feat:horde','feat:farm','feat:gallery'].filter(id => BY[id]);
+    const starts = ['concept:tick','concept:gl','concept:prestige','concept:events','concept:mult','concept:overcap','concept:dweller','concept:cards','concept:general','concept:cryolab','concept:saving','feat:mining','feat:village','feat:horde','feat:farm','feat:gallery'].filter(id => BY[id]);
     const info = LAB.info();
     pageEl.innerHTML = `<div class="home">
       <button type="button" class="back-btn" id="toList">← Index</button>
