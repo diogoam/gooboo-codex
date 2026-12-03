@@ -1,0 +1,5446 @@
+{
+"version": "1.6.3",
+"src": [
+{
+"kind": "upg",
+"src": "mining_crystalPreservarium",
+"target": "mining_scrapCapacityUp",
+"lvl": 1,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "mining_crystalPreservarium",
+"target": "mining_scrapGainUp",
+"lvl": 2,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "mining_crystalPreservarium",
+"target": "mining_damageUp",
+"lvl": 3,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_oreShelf",
+"lvl": 1,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_ironCache",
+"lvl": 2,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_bronzeDrill",
+"lvl": 3,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_bronzeFilter",
+"lvl": 4,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_smallBombs",
+"lvl": 5,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_nails",
+"lvl": 6,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_titaniumForge",
+"lvl": 7,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_hiddenStash",
+"lvl": 8,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_smallOreStorage",
+"lvl": 9,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_titaniumPickaxe",
+"lvl": 10,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_undergroundRadar",
+"lvl": 11,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_iridiumExpansion",
+"lvl": 12,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_iridiumTreetap",
+"lvl": 13,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_iridiumBombs",
+"lvl": 14,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_osmiumExpansion",
+"lvl": 15,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_darkBombs",
+"lvl": 16,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalSafe",
+"target": "mining_leadExpansion",
+"lvl": 17,
+"uncap": true
+},
+{
+"kind": "upg",
+"src": "mining_crystalRefuge",
+"target": "mining_piston",
+"lvl": 1,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "mining_crystalRefuge",
+"target": "mining_harvester",
+"lvl": 2,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "mining_crystalResort",
+"target": "mining_enrichedCrystal",
+"lvl": 1,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "mining_crystalResort",
+"target": "mining_smoker",
+"lvl": 2,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "village_warehouse",
+"target": "village_storage",
+"lvl": 1,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "village_warehouse",
+"target": "village_forge",
+"lvl": 2,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "village_warehouse",
+"target": "village_safe",
+"lvl": 3,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "village_warehouse",
+"target": "village_aquarium",
+"lvl": 4,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "village_warehouse",
+"target": "village_knowledgeTower",
+"lvl": 5,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "village_warehouse",
+"target": "village_bigStorage",
+"lvl": 6,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "horde_prepareTheSacrifice",
+"target": "horde_mysticalBag",
+"lvl": 1,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "horde_prepareTheSacrifice",
+"target": "horde_strangePower",
+"lvl": 2,
+"uncap": false
+},
+{
+"kind": "upg",
+"src": "horde_prepareTheSacrifice",
+"target": "horde_collector",
+"lvl": 3,
+"uncap": false
+},
+{
+"kind": "relic",
+"src": "mudBrick",
+"target": "village_hut"
+},
+{
+"kind": "relic",
+"src": "sapling",
+"target": "village_shed"
+},
+{
+"kind": "relic",
+"src": "keychain",
+"target": "village_smallHouse"
+},
+{
+"kind": "relic",
+"src": "screwdriver",
+"target": "village_crane"
+},
+{
+"kind": "relic",
+"src": "energyDrink",
+"target": "horde_monsterSoup"
+},
+{
+"kind": "relic",
+"src": "lightbulb",
+"target": "gallery_epiphany"
+},
+{
+"kind": "ach",
+"src": "mining_maxDepthSpeedrun",
+"target": "mining_depthDweller",
+"lvl": 2
+},
+{
+"kind": "ach",
+"src": "mining_maxDepthSpeedrun",
+"target": "mining_compressor",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "mining_maxDepthSpeedrun",
+"target": "mining_oreSlots",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "mining_maxDepthSpeedrun",
+"target": "mining_graniteHardening",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "mining_maxDepthSpeedrun",
+"target": "mining_oreWashing",
+"lvl": 10
+},
+{
+"kind": "ach",
+"src": "mining_maxDamage",
+"target": "mining_hullbreaker",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "mining_maxDamage",
+"target": "mining_bronzeCache",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "mining_scrap",
+"target": "mining_aluminiumExpansion",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "mining_scrap",
+"target": "mining_copperExpansion",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "mining_scrap",
+"target": "mining_tinCache",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "mining_oreTotal",
+"target": "mining_aluminiumCache",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "mining_oreTotal",
+"target": "mining_aluminiumHardening",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "mining_oreTotal",
+"target": "mining_copperCache",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "mining_oreTotal",
+"target": "mining_aluminiumTanks",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "mining_oreTotal",
+"target": "mining_aluminiumAnvil",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "mining_oreTotal",
+"target": "mining_magnet",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "mining_oreTotal",
+"target": "mining_warehouse",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "mining_oreTotal",
+"target": "mining_titaniumExpansion",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "mining_oreTotal",
+"target": "mining_titaniumCache",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "mining_oreVariety",
+"target": "mining_copperTanks",
+"lvl": 2
+},
+{
+"kind": "ach",
+"src": "mining_oreVariety",
+"target": "mining_refinery",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "mining_oreVariety",
+"target": "mining_ironExpansion",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "mining_oreVariety",
+"target": "mining_ironHardening",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "mining_oreVariety",
+"target": "mining_ironFilter",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "mining_depthDwellerCap0",
+"target": "mining_craftingStation",
+"lvl": 1
+},
+{
+"kind": "ach",
+"src": "mining_depthDwellerCap0",
+"target": "mining_drillFuel",
+"lvl": 10
+},
+{
+"kind": "ach",
+"src": "mining_coal",
+"target": "mining_furnace",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "village_maxBuilding",
+"target": "village_house",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "village_maxBuilding",
+"target": "village_miniatureSmith",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "village_basicResources",
+"target": "village_scythe",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "village_basicResources",
+"target": "village_hatchet",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "village_basicResources",
+"target": "village_pickaxe",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "village_basicResources",
+"target": "village_wateringCan",
+"lvl": 8
+},
+{
+"kind": "ach",
+"src": "village_basicResources",
+"target": "village_investment",
+"lvl": 12
+},
+{
+"kind": "ach",
+"src": "village_coin",
+"target": "village_treasury",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "village_coin",
+"target": "village_wallet",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "village_coin",
+"target": "village_resourceBag",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "village_coin",
+"target": "village_metalBag",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "village_water",
+"target": "village_garden",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "village_water",
+"target": "village_well",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "village_knowledge",
+"target": "village_library",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "village_knowledge",
+"target": "village_glassBlowery",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "village_knowledge",
+"target": "village_school",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "village_knowledge",
+"target": "village_basics",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "village_knowledge",
+"target": "village_processing",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "village_knowledge",
+"target": "village_pump",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "village_knowledge",
+"target": "village_sand",
+"lvl": 8
+},
+{
+"kind": "ach",
+"src": "village_knowledge",
+"target": "village_book",
+"lvl": 9
+},
+{
+"kind": "ach",
+"src": "village_advancedResources",
+"target": "village_sawmill",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "village_advancedResources",
+"target": "village_tunnel",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "horde_maxZone",
+"target": "horde_stabbingGuide",
+"lvl": 8
+},
+{
+"kind": "ach",
+"src": "horde_maxZone",
+"target": "horde_dodgingGuide",
+"lvl": 8
+},
+{
+"kind": "ach",
+"src": "horde_maxZone",
+"target": "horde_looting",
+"lvl": 12
+},
+{
+"kind": "ach",
+"src": "horde_maxZoneSpeedrun",
+"target": "horde_training",
+"lvl": 9
+},
+{
+"kind": "ach",
+"src": "horde_maxDamage",
+"target": "horde_boneBag",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "horde_maxDamage",
+"target": "horde_anger",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "horde_maxDamage",
+"target": "horde_hoarding",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "horde_maxDamage",
+"target": "horde_plunderSecret",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "horde_bone",
+"target": "horde_resilience",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "horde_bone",
+"target": "horde_rest",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "horde_monsterPart",
+"target": "horde_thickSkin",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "horde_soulCorrupted",
+"target": "horde_luckyStrike",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "horde_blood",
+"target": "horde_transfusion",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "horde_blood",
+"target": "horde_protectiveShell",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "horde_blood",
+"target": "horde_bloodStorage",
+"lvl": 9
+},
+{
+"kind": "ach",
+"src": "horde_courage",
+"target": "horde_secondChance",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "gallery_beauty",
+"target": "gallery_paintDrumStorage",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "gallery_converter",
+"target": "gallery_newStyle",
+"lvl": 1
+},
+{
+"kind": "ach",
+"src": "gallery_converter",
+"target": "gallery_recycling",
+"lvl": 1
+},
+{
+"kind": "ach",
+"src": "gallery_converter",
+"target": "gallery_filters",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "gallery_converter",
+"target": "gallery_trashCan",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_redPower",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_redConversion",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_orangePower",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_orangeConversion",
+"lvl": 4
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_yellowPower",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_yellowConversion",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_greenPower",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_greenConversion",
+"lvl": 6
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_bluePower",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_blueConversion",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_purplePower",
+"lvl": 8
+},
+{
+"kind": "ach",
+"src": "gallery_colorVariety",
+"target": "gallery_purpleConversion",
+"lvl": 8
+},
+{
+"kind": "ach",
+"src": "gallery_redDrumMax",
+"target": "gallery_redRage",
+"lvl": 3
+},
+{
+"kind": "ach",
+"src": "gallery_redDrumMax",
+"target": "gallery_redLuck",
+"lvl": 5
+},
+{
+"kind": "ach",
+"src": "gallery_redDrumMax",
+"target": "gallery_orangeLuck",
+"lvl": 7
+},
+{
+"kind": "ach",
+"src": "gallery_redDrumMax",
+"target": "gallery_yellowLuck",
+"lvl": 10
+},
+{
+"kind": "ach",
+"src": "gallery_redDrumMax",
+"target": "gallery_greenLuck",
+"lvl": 13
+}
+],
+"def": [
+"mining_smeltery",
+"mining_enhancingStation",
+"mining_giantForge",
+"mining_nitricAcid",
+"mining_recycling",
+"mining_stickyJar",
+"mining_scanning",
+"mining_gasDweller",
+"mining_pollution",
+"village_campfire",
+"village_farm",
+"village_plantation",
+"village_mine",
+"village_communityCenter",
+"village_townHall",
+"village_localGovernment",
+"village_government",
+"village_steamEngine",
+"village_ecoCouncil",
+"horde_purifier",
+"horde_prepareTheSacrifice",
+"horde_toothSpear",
+"horde_toothNecklace",
+"gallery_auctionHouse"
+],
+"achRewards": {
+"meta_totalLevel": {
+"1": [
+{
+"type": "relic",
+"name": "excavator"
+}
+],
+"2": [
+{
+"type": "relic",
+"name": "redCard"
+}
+],
+"3": [
+{
+"type": "relic",
+"name": "briefcase"
+}
+],
+"4": [
+{
+"type": "relic",
+"name": "strangePlant"
+}
+],
+"5": [
+{
+"type": "relic",
+"name": "beneficialVirus"
+}
+],
+"6": [
+{
+"type": "relic",
+"name": "shapeCollection"
+}
+],
+"7": [
+{
+"type": "relic",
+"name": "stonePillar"
+}
+],
+"8": [
+{
+"type": "relic",
+"name": "fieryRuby"
+}
+]
+},
+"mining_maxDepthSpeedrun": {
+"2": [
+{
+"type": "keepUpgrade",
+"name": "mining_depthDweller"
+}
+],
+"3": [
+{
+"type": "keepUpgrade",
+"name": "mining_compressor"
+}
+],
+"4": [
+{
+"type": "keepUpgrade",
+"name": "mining_oreSlots"
+}
+],
+"6": [
+{
+"type": "keepUpgrade",
+"name": "mining_graniteHardening"
+}
+],
+"10": [
+{
+"type": "keepUpgrade",
+"name": "mining_oreWashing"
+}
+]
+},
+"mining_maxDamage": {
+"4": [
+{
+"type": "keepUpgrade",
+"name": "mining_hullbreaker"
+}
+],
+"7": [
+{
+"type": "keepUpgrade",
+"name": "mining_bronzeCache"
+}
+]
+},
+"mining_scrap": {
+"4": [
+{
+"type": "keepUpgrade",
+"name": "mining_aluminiumExpansion"
+},
+{
+"type": "keepUpgrade",
+"name": "mining_copperExpansion"
+}
+],
+"5": [
+{
+"type": "keepUpgrade",
+"name": "mining_tinCache"
+}
+]
+},
+"mining_oreTotal": {
+"3": [
+{
+"type": "keepUpgrade",
+"name": "mining_aluminiumCache"
+},
+{
+"type": "keepUpgrade",
+"name": "mining_aluminiumHardening"
+}
+],
+"4": [
+{
+"type": "keepUpgrade",
+"name": "mining_copperCache"
+}
+],
+"5": [
+{
+"type": "keepUpgrade",
+"name": "mining_aluminiumTanks"
+},
+{
+"type": "keepUpgrade",
+"name": "mining_aluminiumAnvil"
+}
+],
+"6": [
+{
+"type": "keepUpgrade",
+"name": "mining_magnet"
+},
+{
+"type": "keepUpgrade",
+"name": "mining_warehouse"
+}
+],
+"7": [
+{
+"type": "keepUpgrade",
+"name": "mining_titaniumExpansion"
+},
+{
+"type": "keepUpgrade",
+"name": "mining_titaniumCache"
+}
+]
+},
+"mining_oreVariety": {
+"2": [
+{
+"type": "keepUpgrade",
+"name": "mining_copperTanks"
+}
+],
+"4": [
+{
+"type": "keepUpgrade",
+"name": "mining_refinery"
+}
+],
+"6": [
+{
+"type": "keepUpgrade",
+"name": "mining_ironExpansion"
+},
+{
+"type": "keepUpgrade",
+"name": "mining_ironHardening"
+},
+{
+"type": "keepUpgrade",
+"name": "mining_ironFilter"
+}
+]
+},
+"mining_depthDwellerCap0": {
+"1": [
+{
+"type": "keepUpgrade",
+"name": "mining_craftingStation"
+}
+],
+"10": [
+{
+"type": "keepUpgrade",
+"name": "mining_drillFuel"
+}
+]
+},
+"mining_coal": {
+"3": [
+{
+"type": "keepUpgrade",
+"name": "mining_furnace"
+}
+]
+},
+"mining_resin": {
+"4": [
+{
+"type": "relic",
+"name": "honeyPot"
+}
+]
+},
+"village_maxBuilding": {
+"4": [
+{
+"type": "relic",
+"name": "mudBrick"
+}
+],
+"5": [
+{
+"type": "relic",
+"name": "keychain"
+}
+],
+"6": [
+{
+"type": "keepUpgrade",
+"name": "village_house"
+},
+{
+"type": "keepUpgrade",
+"name": "village_miniatureSmith"
+}
+]
+},
+"village_basicResources": {
+"4": [
+{
+"type": "relic",
+"name": "sapling"
+}
+],
+"5": [
+{
+"type": "keepUpgrade",
+"name": "village_scythe"
+}
+],
+"6": [
+{
+"type": "keepUpgrade",
+"name": "village_hatchet"
+}
+],
+"7": [
+{
+"type": "keepUpgrade",
+"name": "village_pickaxe"
+}
+],
+"8": [
+{
+"type": "keepUpgrade",
+"name": "village_wateringCan"
+}
+],
+"12": [
+{
+"type": "keepUpgrade",
+"name": "village_investment"
+}
+]
+},
+"village_metal": {
+"4": [
+{
+"type": "relic",
+"name": "screwdriver"
+}
+]
+},
+"village_coin": {
+"5": [
+{
+"type": "keepUpgrade",
+"name": "village_treasury"
+},
+{
+"type": "keepUpgrade",
+"name": "village_wallet"
+},
+{
+"type": "keepUpgrade",
+"name": "village_resourceBag"
+},
+{
+"type": "keepUpgrade",
+"name": "village_metalBag"
+}
+]
+},
+"village_water": {
+"4": [
+{
+"type": "keepUpgrade",
+"name": "village_garden"
+},
+{
+"type": "keepUpgrade",
+"name": "village_well"
+}
+]
+},
+"village_knowledge": {
+"3": [
+{
+"type": "keepUpgrade",
+"name": "village_library"
+},
+{
+"type": "keepUpgrade",
+"name": "village_glassBlowery"
+}
+],
+"4": [
+{
+"type": "keepUpgrade",
+"name": "village_school"
+}
+],
+"5": [
+{
+"type": "keepUpgrade",
+"name": "village_basics"
+}
+],
+"6": [
+{
+"type": "keepUpgrade",
+"name": "village_processing"
+}
+],
+"7": [
+{
+"type": "keepUpgrade",
+"name": "village_pump"
+}
+],
+"8": [
+{
+"type": "keepUpgrade",
+"name": "village_sand"
+}
+],
+"9": [
+{
+"type": "keepUpgrade",
+"name": "village_book"
+}
+]
+},
+"village_advancedResources": {
+"4": [
+{
+"type": "keepUpgrade",
+"name": "village_sawmill"
+},
+{
+"type": "keepUpgrade",
+"name": "village_tunnel"
+}
+]
+},
+"horde_maxZone": {
+"8": [
+{
+"type": "keepUpgrade",
+"name": "horde_stabbingGuide"
+},
+{
+"type": "keepUpgrade",
+"name": "horde_dodgingGuide"
+}
+],
+"12": [
+{
+"type": "keepUpgrade",
+"name": "horde_looting"
+}
+]
+},
+"horde_maxZoneSpeedrun": {
+"9": [
+{
+"type": "keepUpgrade",
+"name": "horde_training"
+}
+]
+},
+"horde_maxDamage": {
+"4": [
+{
+"type": "keepUpgrade",
+"name": "horde_boneBag"
+},
+{
+"type": "keepUpgrade",
+"name": "horde_anger"
+}
+],
+"7": [
+{
+"type": "keepUpgrade",
+"name": "horde_hoarding"
+},
+{
+"type": "keepUpgrade",
+"name": "horde_plunderSecret"
+}
+]
+},
+"horde_bone": {
+"3": [
+{
+"type": "keepUpgrade",
+"name": "horde_resilience"
+},
+{
+"type": "keepUpgrade",
+"name": "horde_rest"
+}
+]
+},
+"horde_monsterPart": {
+"4": [
+{
+"type": "relic",
+"name": "energyDrink"
+}
+],
+"6": [
+{
+"type": "keepUpgrade",
+"name": "horde_thickSkin"
+}
+]
+},
+"horde_soulCorrupted": {
+"5": [
+{
+"type": "keepUpgrade",
+"name": "horde_luckyStrike"
+}
+]
+},
+"horde_blood": {
+"4": [
+{
+"type": "keepUpgrade",
+"name": "horde_transfusion"
+}
+],
+"6": [
+{
+"type": "keepUpgrade",
+"name": "horde_protectiveShell"
+}
+],
+"9": [
+{
+"type": "keepUpgrade",
+"name": "horde_bloodStorage"
+}
+]
+},
+"horde_courage": {
+"7": [
+{
+"type": "keepUpgrade",
+"name": "horde_secondChance"
+}
+]
+},
+"farm_maxOvergrow": {
+"5": [
+{
+"type": "relic",
+"name": "lightningRod"
+}
+]
+},
+"farm_vegetable": {
+"3": [
+{
+"type": "relic",
+"name": "goldenCarrot"
+}
+]
+},
+"farm_berry": {
+"4": [
+{
+"type": "relic",
+"name": "goldenApple"
+}
+]
+},
+"farm_grain": {
+"5": [
+{
+"type": "relic",
+"name": "popcorn"
+}
+]
+},
+"farm_flower": {
+"6": [
+{
+"type": "relic",
+"name": "roseQuartz"
+}
+]
+},
+"farm_gold": {
+"7": [
+{
+"type": "relic",
+"name": "goldenSeed"
+}
+]
+},
+"gallery_beauty": {
+"3": [
+{
+"type": "galleryIdea",
+"name": "observeRainbow"
+}
+],
+"7": [
+{
+"type": "keepUpgrade",
+"name": "gallery_paintDrumStorage"
+},
+{
+"type": "galleryIdea",
+"name": "paintForFun"
+}
+]
+},
+"gallery_converter": {
+"1": [
+{
+"type": "keepUpgrade",
+"name": "gallery_newStyle"
+},
+{
+"type": "keepUpgrade",
+"name": "gallery_recycling"
+},
+{
+"type": "galleryIdea",
+"name": "sortWaste"
+}
+],
+"3": [
+{
+"type": "keepUpgrade",
+"name": "gallery_filters"
+},
+{
+"type": "keepUpgrade",
+"name": "gallery_trashCan"
+},
+{
+"type": "galleryIdea",
+"name": "buildComposter"
+}
+]
+},
+"gallery_colorVariety": {
+"3": [
+{
+"type": "keepUpgrade",
+"name": "gallery_redPower"
+},
+{
+"type": "keepUpgrade",
+"name": "gallery_redConversion"
+}
+],
+"4": [
+{
+"type": "keepUpgrade",
+"name": "gallery_orangePower"
+},
+{
+"type": "keepUpgrade",
+"name": "gallery_orangeConversion"
+}
+],
+"5": [
+{
+"type": "keepUpgrade",
+"name": "gallery_yellowPower"
+},
+{
+"type": "keepUpgrade",
+"name": "gallery_yellowConversion"
+}
+],
+"6": [
+{
+"type": "keepUpgrade",
+"name": "gallery_greenPower"
+},
+{
+"type": "keepUpgrade",
+"name": "gallery_greenConversion"
+}
+],
+"7": [
+{
+"type": "keepUpgrade",
+"name": "gallery_bluePower"
+},
+{
+"type": "keepUpgrade",
+"name": "gallery_blueConversion"
+}
+],
+"8": [
+{
+"type": "keepUpgrade",
+"name": "gallery_purplePower"
+},
+{
+"type": "keepUpgrade",
+"name": "gallery_purpleConversion"
+}
+]
+},
+"gallery_highestTierIdea": {
+"1": [
+{
+"type": "relic",
+"name": "lightbulb"
+}
+],
+"2": [
+{
+"type": "galleryIdea",
+"name": "calculateOdds"
+}
+],
+"4": [
+{
+"type": "galleryIdea",
+"name": "beMysterious"
+}
+]
+},
+"gallery_cash": {
+"2": [
+{
+"type": "galleryIdea",
+"name": "advertise"
+}
+],
+"6": [
+{
+"type": "relic",
+"name": "printingPress"
+}
+]
+},
+"gallery_packageMax": {
+"1": [
+{
+"type": "galleryIdea",
+"name": "beImpatient"
+}
+],
+"2": [
+{
+"type": "galleryIdea",
+"name": "orderMassiveSafe"
+}
+]
+},
+"gallery_redDrumMax": {
+"3": [
+{
+"type": "keepUpgrade",
+"name": "gallery_redRage"
+},
+{
+"type": "galleryIdea",
+"name": "buildRedReservoir"
+}
+],
+"5": [
+{
+"type": "keepUpgrade",
+"name": "gallery_redLuck"
+},
+{
+"type": "galleryIdea",
+"name": "buildOrangeReservoir"
+}
+],
+"7": [
+{
+"type": "keepUpgrade",
+"name": "gallery_orangeLuck"
+},
+{
+"type": "galleryIdea",
+"name": "buildYellowReservoir"
+}
+],
+"10": [
+{
+"type": "keepUpgrade",
+"name": "gallery_yellowLuck"
+},
+{
+"type": "galleryIdea",
+"name": "buildGreenReservoir"
+}
+],
+"13": [
+{
+"type": "keepUpgrade",
+"name": "gallery_greenLuck"
+},
+{
+"type": "galleryIdea",
+"name": "buildBlueReservoir"
+}
+]
+},
+"gallery_shapeComboTotal": {
+"3": [
+{
+"type": "relic",
+"name": "fishbowl"
+}
+],
+"5": [
+{
+"type": "relic",
+"name": "smallBrush"
+}
+],
+"8": [
+{
+"type": "relic",
+"name": "strangePills"
+}
+]
+},
+"gallery_shapeComboHighest": {
+"3": [
+{
+"type": "relic",
+"name": "pencil"
+}
+]
+},
+"gallery_canvasLevelTotal": {
+"1": [
+{
+"type": "galleryIdea",
+"name": "paintFaster"
+}
+],
+"3": [
+{
+"type": "galleryIdea",
+"name": "expandCanvas"
+}
+]
+}
+},
+"tinfo": {
+"gem_topazBag": {
+"feature": "gem",
+"type": "premium",
+"subfeature": 0
+},
+"treasure_moreSlots": {
+"feature": "treasure",
+"type": "premium",
+"subfeature": 0
+},
+"treasure_moreFragments": {
+"feature": "treasure",
+"type": "premium",
+"subfeature": 0
+},
+"school_student": {
+"feature": "school",
+"type": "premium",
+"subfeature": 0
+},
+"mining_damageUp": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_scrapGainUp": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_scrapCapacityUp": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_aluminiumCache": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_aluminiumHardening": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_craftingStation": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_forge": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_oreSlots": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_compressor": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_copperCache": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_aluminiumTanks": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_aluminiumAnvil": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_hullbreaker": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_copperTanks": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_depthDweller": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_aluminiumExpansion": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_refinery": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_copperExpansion": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_drillFuel": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_graniteHardening": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_smeltery": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_oreShelf": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_heatShield": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_tinCache": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_furnace": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_bronzeCache": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_ironCache": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_oreWashing": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_ironExpansion": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_bronzeDrill": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_ironHardening": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_ironFilter": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_masterForge": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_starForge": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_magnet": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_bronzeFilter": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_enhancingStation": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_enhancingHammer": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_warehouse": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_corrosiveFumes": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_smeltingSalt": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_titaniumExpansion": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_emberForge": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_bronzeForge": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_titaniumCache": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_smallBombs": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_giantForge": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_gunpowder": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_nitricAcid": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_metalDetector": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_nails": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_recycling": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_stickyJar": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_acidVial": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_scanning": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_largerSurface": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_qualityWorkbench": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_titaniumForge": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_dynamite": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_platinumExpansion": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_hiddenStash": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_platinumCache": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_colossalOreStorage": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_smallOreStorage": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_titaniumBombs": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_titaniumPickaxe": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_undergroundRadar": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_scrapShelf": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_iridiumExpansion": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_iridiumCache": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_stonecutter": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_iridiumTreetap": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_deepCuts": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_iridiumBombs": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_oreBag": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_osmiumExpansion": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_osmiumCache": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_darkBombs": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_colossalScrapStorage": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_stoneDissolver": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_leadExpansion": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 0
+},
+"mining_fumes": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_smallCrate": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_giantCrate": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_morePressure": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_gasDweller": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_piston": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_pollution": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_particleFilter": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_hotAirBalloon": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_conductor": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_vent": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_urn": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_lunarBlessing": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_harvester": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_chalkboard": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_graphiteRod": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_minecart": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_moonstone": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_nightVisionDevice": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_enrichedCrystal": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_matches": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_smokeStabilizer": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_elevator": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_shovel": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_smoker": {
+"feature": "mining",
+"type": "regular",
+"subfeature": 1
+},
+"mining_crystalBasics": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalTips": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalStorage": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalLens": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalAluminiumStorage": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalCopperStorage": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalTinStorage": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalIronStorage": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalTitaniumStorage": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalPlatinumStorage": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalIridiumStorage": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalOsmiumStorage": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalLeadStorage": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalDrill": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalDetector": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalReplicator": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalPreservarium": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalTools": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalExplosives": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalRefinery": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalSmeltery": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalEnhancer": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalTreetap": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalSalt": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalBottle": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalSafe": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalEngine": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalCoal": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalTruck": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalExpansion": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalTnt": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalBeacon": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalNiter": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalBunker": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalOreBag": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalSpikes": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalBooster": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_heliumReserves": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalSmoke": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalConductor": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalFusion": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_neonReserves": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalRefuge": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalCave": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalFilter": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_heliumWarehouse": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalTunnel": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_argonReserves": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalDust": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_neonWarehouse": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalBombs": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalCollector": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_kryptonReserves": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_crystalResort": {
+"feature": "mining",
+"type": "prestige",
+"subfeature": 0
+},
+"mining_moreDamage": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreScrap": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreGreenCrystal": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreRareEarth": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_fasterSmeltery": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreResin": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_premiumCraftingSlots": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreAluminium": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreCopper": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreTin": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreIron": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreTitanium": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_morePlatinum": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreIridium": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreOsmium": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreLead": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreHelium": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreSmoke": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreNeon": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreArgon": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"mining_moreKrypton": {
+"feature": "mining",
+"type": "premium",
+"subfeature": 0
+},
+"village_campfire": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_hut": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_farm": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_plantation": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_mine": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_communityCenter": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_smallHouse": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_crane": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_treasury": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_storage": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_forge": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_safe": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_well": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_garden": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_townHall": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_house": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_shed": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_tunnel": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_sawmill": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_library": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_aquarium": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_glassBlowery": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_knowledgeTower": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_miniatureSmith": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_church": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_school": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_localGovernment": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_apartment": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_temple": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_obelisk": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_offeringPedestal": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_theater": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_lumberjackHut": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_deepMine": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_bigStorage": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_luxuryHouse": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_lake": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_gemSawBlade": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_miniatureGlassblowery": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_lostPages": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_playground": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_government": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_modernHouse": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_fountain": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_laboratory": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_court": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_greenhouse": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_fullBasket": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_storageHall": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_bioLab": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_taxOffice": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_festival": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_cemetery": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_mosque": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_waterTower": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_outdoorPump": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_bankVault": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_steamEngine": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_mansion": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_oilRig": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_generator": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_lighthouse": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_lobby": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_oilStorage": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_artGallery": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_excavator": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_oilTruck": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_oldLibrary": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_immigrationOffice": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_marbleStatue": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_darkCult": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_slaughterhouse": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_ecoCouncil": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_treehouse": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_rainforest": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_luxuryStorage": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_pyramid": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_trophyCase": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_antiquarian": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_windTurbine": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_radar": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_waterTurbine": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_solarPanel": {
+"feature": "village",
+"type": "building",
+"subfeature": 0
+},
+"village_wallet": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_resourceBag": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_metalBag": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_scythe": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_hatchet": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_pickaxe": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_wateringCan": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_investment": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_basics": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_processing": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_pump": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_sand": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_book": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_axe": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_bomb": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_toll": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_fishingRod": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_holyBook": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_breakthrough": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_modifiedPlants": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_dopamine": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_adrenaline": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_sprinkler": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_greed": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_ambition": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_understanding": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_curiosity": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_worship": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_bartering": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_sparks": {
+"feature": "village",
+"type": "regular",
+"subfeature": 0
+},
+"village_cashRegister": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_decoration": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_plantFiberBin": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_woodBin": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_stoneBin": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_metalBin": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_waterBin": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_glassBin": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_hardwoodBin": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_gemBin": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_oilBin": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_marbleBin": {
+"feature": "village",
+"type": "regular",
+"subfeature": 1
+},
+"village_arch": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyGrass": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyTree": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyRock": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyMetal": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_churchTax": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyWater": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyGlass": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyCrane": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_monk": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyPiggyBank": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_deepWorship": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_cityPlanning": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_managers": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_warehouse": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_sandstone": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyForest": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyGem": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_deeperWorship": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyLab": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_charity": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyOil": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyMarble": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_calmingSpeech": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyLoot": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_holyChisel": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_hireArtisans": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_hireWorkers": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_hireAccountants": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_recipeBook": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_adCampaign": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_hireExplorers": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_hireGardeners": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_hireMiners": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_hireBartenders": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_hireExperts": {
+"feature": "village",
+"type": "prestige",
+"subfeature": 0
+},
+"village_overtime": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_goldenThrone": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_fasterBuilding": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreFaith": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_morePlantFiber": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreWood": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreStone": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreMetal": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreWater": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreGlass": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreHardwood": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreGem": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreKnowledge": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreScience": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreOil": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"village_moreMarble": {
+"feature": "village",
+"type": "premium",
+"subfeature": 0
+},
+"horde_attack": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_health": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_training": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_resilience": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_bones": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_boneBag": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_anger": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_rest": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_monsterSoup": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_monsterBag": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_luckyStrike": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_hoarding": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_thickSkin": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_purifier": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_cleansingRitual": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_stabbingGuide": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_plunderSecret": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_dodgingGuide": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_survivalGuide": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_looting": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_whitePaint": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_targetDummy": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_grossBag": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_milestone": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_combatLesson": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_carving": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_mysticalBag": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_unlimitedAnger": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_strangePower": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_collector": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_prepareTheSacrifice": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_mysticalPower": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_redPaint": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_scalpel": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_pocketKnife": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_protectiveVest": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_luckyArtifact": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_brownPaint": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_grindstone": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_strangeDetector": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_weaponStorage": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_frostSpear": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_lightningShield": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_waterBubble": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 0
+},
+"horde_transfusion": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_darkAttack": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_darkHealth": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_harvest": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_protectiveShell": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_bloodStorage": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_secondChance": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_darkMilestone": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_endlessAnger": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_fistFight": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_syringe": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_bloodRitual": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_darkDummy": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_banishingRitual": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_toothSpear": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_toothNecklace": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_darkShield": {
+"feature": "horde",
+"type": "regular",
+"subfeature": 1
+},
+"horde_wrath": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_peace": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_milk": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_butcher": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_beginnerLuck": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_balance": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_advancedLuck": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_boneTrader": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_soulCage": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_victoryCelebration": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_offenseBook": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_defenseBook": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_ashCircle": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_lastWill": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_candleCircle": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_spoilsOfWar": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_containmentChamber": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_mausoleum": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_combatStudies": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_boneChamber": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_deepHatred": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_moreDummies": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_spiritLure": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_mysticalCondenser": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_secretTraining": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_secretStorage": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_pathfinder": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_exoskeleton": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_essenceCollector": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_royalSword": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_royalArmor": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_royalStorage": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_royalButcher": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_royalCrypt": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_royalSecret": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_royalBlessing": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_precision": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_resolve": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_determination": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_education": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_bloodChamber": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_stoneSkin": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_university": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_discovery": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_innerFocus": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_purge": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_defensiveStance": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_chaosCrate": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_limitBreak": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_headhunter": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_templeExploration": {
+"feature": "horde",
+"type": "prestige",
+"subfeature": 0
+},
+"horde_morePower": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_moreBones": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_moreMonsterParts": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_moreSouls": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_moreMastery": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientPower": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientFortitude": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientWealth": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientSpirit": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientSharpsight": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientReaping": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientRemembrance": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientHolding": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientExpertise": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientMystery": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_ancientFreezing": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_moreBlood": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_moreCourage": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"horde_moreMonsterTeeth": {
+"feature": "horde",
+"type": "premium",
+"subfeature": 0
+},
+"farm_seedBox": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_fertility": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_overgrowth": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_expansion": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_gardenGnome": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_learning": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_wateringCan": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_manure": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_seedBag": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_groundSeeds": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_roastedSeeds": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_rainBarrel": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_smallCrate": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_sprinkler": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_hayBales": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_magnifyingGlass": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_scarecrow": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_anthill": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_bugPowder": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_shed": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_gutter": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_lectern": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_pheromones": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_perfume": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_mediumCrate": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_stompedSeeds": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_insectParadise": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_goldenTools": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_butterflyWings": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_fertileGround": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_pinwheel": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_pileOfPlants": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_compostBin": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_mysticGround": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_fertilizerBag": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_bigCrate": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_artificialWebs": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_studyInsects": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_beehive": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_potOfSand": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_darkCorner": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_carrotCake": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_flag": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_honeyJar": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_wormBait": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_hayStorage": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_shinySoil": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_fieldBlessing": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_bigFertilizerBag": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_smellyMud": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_openSesame": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_prettyFlowerPot": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_flowerPainting": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_plantEncyclopedia": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_smallSeedBag": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_crateOfGrain": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_crateOfFlowers": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_crateOfVegetables": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_crateOfBerries": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_ancientFlowerPot": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_trailOfSlime": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_bucketOfSnails": {
+"feature": "farm",
+"type": "regular",
+"subfeature": 0
+},
+"farm_biggerVegetables": {
+"feature": "farm",
+"type": "premium",
+"subfeature": 0
+},
+"farm_biggerBerries": {
+"feature": "farm",
+"type": "premium",
+"subfeature": 0
+},
+"farm_biggerGrain": {
+"feature": "farm",
+"type": "premium",
+"subfeature": 0
+},
+"farm_biggerFlowers": {
+"feature": "farm",
+"type": "premium",
+"subfeature": 0
+},
+"farm_moreExperience": {
+"feature": "farm",
+"type": "premium",
+"subfeature": 0
+},
+"farm_premiumGardenGnome": {
+"feature": "farm",
+"type": "premium",
+"subfeature": 0
+},
+"farm_premiumSprinkler": {
+"feature": "farm",
+"type": "premium",
+"subfeature": 0
+},
+"farm_premiumLectern": {
+"feature": "farm",
+"type": "premium",
+"subfeature": 0
+},
+"farm_premiumPinwheel": {
+"feature": "farm",
+"type": "premium",
+"subfeature": 0
+},
+"farm_premiumFlag": {
+"feature": "farm",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_newStyle": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_recycling": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_redPower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_redConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_filters": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_orangePower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_redLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_epiphany": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_trashCan": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_orangeConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_brush": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_auctionHouse": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_yellowPower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_orangeLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_yellowConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_paintDrumStorage": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_greenPower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_yellowLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_greenConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_redRage": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_bluePower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_greenLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_blueConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_purplePower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_blueLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_purpleConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_deepOrangePower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_purpleLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_deepOrangeConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_emptyCanvas": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_linen": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_amberPower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_deepOrangeLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_amberConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_lightGreenPower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_amberLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_lightGreenConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_tealPower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_lightGreenLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_tealConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_lightBluePower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_tealLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_lightBlueConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_pinkPower": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_lightBlueLuck": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_pinkConversion": {
+"feature": "gallery",
+"type": "regular",
+"subfeature": 0
+},
+"gallery_bigCircle": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_wellDrawnCircle": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_bigRectangle": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_wellDrawnRectangle": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_creativity": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_wellDrawnTriangle": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_luckyStar": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_wellDrawnStar": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_bigEllipse": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_wellDrawnEllipse": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_bigHeart": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_wellDrawnHeart": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_bigSquare": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_wellDrawnSquare": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_bigOctagon": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_wellDrawnOctagon": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_bigPentagon": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_wellDrawnPentagon": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_bigHexagon": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_wellDrawnHexagon": {
+"feature": "gallery",
+"type": "shape",
+"subfeature": 0
+},
+"gallery_artAcademy": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_redCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_rainbowJar": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_trashContainer": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_orangeCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_shapes": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_forklift": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_redCrate": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_yellowCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_inspiringBooks": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_expressDelivery": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_orangeCrate": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_biggerShapes": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_greenCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_sortingSystem": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_redTruck": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_yellowCrate": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_blueCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_orangeTruck": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_greenCrate": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_investment": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_purpleCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_yellowTruck": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_blueCrate": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_artClass": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_preparation": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_deepOrangeCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_greenTruck": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_purpleCrate": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_amberCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_truckConvoy": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_lightGreenCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_tealCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_lightBlueCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_pinkCrayon": {
+"feature": "gallery",
+"type": "prestige",
+"subfeature": 0
+},
+"gallery_prettyColors": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyConverter": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyCash": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyShapes": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyCanvas": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyRed": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyOrange": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyYellow": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyGreen": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyBlue": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyPurple": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyDeep-orange": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyAmber": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyLight-green": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyTeal": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyLight-blue": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"gallery_prettyPink": {
+"feature": "gallery",
+"type": "premium",
+"subfeature": 0
+},
+"event_moonglow": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_burningFly": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_moreSpores": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_fins": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_lamppost": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_campfireStories": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_sponge": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_longerTentacles": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_nightTime": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_city": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_moreHelium": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_furiousFly": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_mycelium": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_gills": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_dimmer": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_marshmallows": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_anemone": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_toxin": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_fullMoon": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_ads": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_lessDistance": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_fireflyEnlightened": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_glowshroomEnlightened": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_glowfishEnlightened": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_lanternEnlightened": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_campfireEnlightened": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_coralEnlightened": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_jellyfishEnlightened": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_nightbloomEnlightened": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_neonlightEnlightened": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_sunEnlightened": {
+"feature": "event",
+"type": "cinders",
+"subfeature": 0
+},
+"event_firefly": {
+"feature": "event",
+"type": "cindersProducer",
+"subfeature": 0
+},
+"event_glowshroom": {
+"feature": "event",
+"type": "cindersProducer",
+"subfeature": 0
+},
+"event_glowfish": {
+"feature": "event",
+"type": "cindersProducer",
+"subfeature": 0
+},
+"event_lantern": {
+"feature": "event",
+"type": "cindersProducer",
+"subfeature": 0
+},
+"event_campfire": {
+"feature": "event",
+"type": "cindersProducer",
+"subfeature": 0
+},
+"event_coral": {
+"feature": "event",
+"type": "cindersProducer",
+"subfeature": 0
+},
+"event_jellyfish": {
+"feature": "event",
+"type": "cindersProducer",
+"subfeature": 0
+},
+"event_nightbloom": {
+"feature": "event",
+"type": "cindersProducer",
+"subfeature": 0
+},
+"event_neonlight": {
+"feature": "event",
+"type": "cindersProducer",
+"subfeature": 0
+},
+"event_sun": {
+"feature": "event",
+"type": "cindersProducer",
+"subfeature": 0
+},
+"event_colorfulSeedBag": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_flowerPot": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_daisyProtection": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_poppyProtection": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_poppyFertilizer": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_irisProtection": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_irisFertilizer": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_lilyProtection": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_lilyFertilizer": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_orchidProtection": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_orchidFertilizer": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_cornflowerProtection": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_cornflowerFertilizer": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_greenhouse": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_hugeVase": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_framedDaisy": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_framedPoppy": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_framedIris": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_framedLily": {
+"feature": "event",
+"type": "bloom",
+"subfeature": 0
+},
+"event_juicyBait": {
+"feature": "event",
+"type": "weatherChaos",
+"subfeature": 0
+},
+"event_incubator": {
+"feature": "event",
+"type": "weatherChaos",
+"subfeature": 0
+},
+"event_fishWhistle": {
+"feature": "event",
+"type": "weatherChaos",
+"subfeature": 0
+},
+"event_pollution": {
+"feature": "event",
+"type": "weatherChaos",
+"subfeature": 0
+},
+"event_goldenHook": {
+"feature": "event",
+"type": "weatherChaos",
+"subfeature": 0
+},
+"event_extraBuildingSlot": {
+"feature": "event",
+"type": "summerFestival",
+"subfeature": 0
+},
+"event_doubleTime": {
+"feature": "event",
+"type": "summerFestival",
+"subfeature": 0
+},
+"event_tropicalBlessing": {
+"feature": "event",
+"type": "summerFestival",
+"subfeature": 0
+},
+"event_essenceCondenser": {
+"feature": "event",
+"type": "nightHunt",
+"subfeature": 0
+},
+"event_luckyCharm": {
+"feature": "event",
+"type": "nightHunt",
+"subfeature": 0
+},
+"event_biggerCauldron": {
+"feature": "event",
+"type": "nightHunt",
+"subfeature": 0
+},
+"event_potionShelf": {
+"feature": "event",
+"type": "nightHunt",
+"subfeature": 0
+},
+"event_ritualChalk": {
+"feature": "event",
+"type": "nightHunt",
+"subfeature": 0
+},
+"event_stabilizer": {
+"feature": "event",
+"type": "nightHunt",
+"subfeature": 0
+},
+"event_pedestals": {
+"feature": "event",
+"type": "nightHunt",
+"subfeature": 0
+},
+"event_mystifier": {
+"feature": "event",
+"type": "nightHunt",
+"subfeature": 0
+},
+"event_bundle": {
+"feature": "event",
+"type": "nightHunt",
+"subfeature": 0
+},
+"event_bagOfCandy": {
+"feature": "event",
+"type": "nightHunt",
+"subfeature": 0
+},
+"event_pineTrees": {
+"feature": "event",
+"type": "snowdown",
+"subfeature": 0
+},
+"event_woolHat": {
+"feature": "event",
+"type": "snowdown",
+"subfeature": 0
+},
+"event_cookies": {
+"feature": "event",
+"type": "snowdown",
+"subfeature": 0
+},
+"event_attackBoost": {
+"feature": "event",
+"type": "snowdown",
+"subfeature": 0
+},
+"event_healthBoost": {
+"feature": "event",
+"type": "snowdown",
+"subfeature": 0
+}
+}
+}

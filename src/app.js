@@ -171,7 +171,7 @@ function renderEntry(e){
   $('copyKey').onclick = ev => { navigator.clipboard?.writeText(e.k).then(() => ev.target.textContent = 'copied ✓', () => {}); };
   $('toList').onclick = () => { appEl.classList.remove('reading'); };
   // the generated text says every upgrade goes back to 0; fix that line when an achievement keeps (or can keep) this one
-  try { const kept = LAB.keptState(e); if (kept !== null) pageEl.querySelectorAll('section.s li').forEach(li => { if (li.textContent.trim() === 'Goes back to 0 when you prestige this feature.') li.textContent = kept ? 'Kept when you prestige, thanks to an achievement (see the top of the page).' : 'Goes back to 0 when you prestige this feature, until you reach the achievement level shown at the top of the page.'; }); } catch (err) { /* ignore */ }
+  try { const kept = LAB.keptState(e); if (kept !== null) pageEl.querySelectorAll('section.s li').forEach(li => { if (/^Goes back to 0 when you prestige this feature/.test(li.textContent.trim())) li.textContent = kept ? 'Kept when you prestige: you already have what “Kept when you prestige” lists (see also the top of the page).' : 'Goes back to 0 when you prestige this feature, until you get what “Kept when you prestige” lists below.'; }); } catch (err) { /* ignore */ }
   try { LAB.bindEntry(pageEl); } catch (err) { console.warn('[Codex]', err); }
 }
 // Order (decided with the player): What it is (game text inside) → How to get it → What it does (+ specific sections)
@@ -181,6 +181,7 @@ const SEC_SLOT = {
   'What it is': [1, null], 'What it measures': [1, 'What it measures'],
   'Where it comes from': [2, 'Where it comes from'], 'How it unlocks': [2, 'How it unlocks'], 'Cost': [2, 'Cost'], 'How to get it': [2, null], 'Cards needed': [2, 'Cards needed'],
   'What it does': [3, null], 'Effects': [3, 'Effects'], 'When equipped': [3, 'When equipped'], 'Used to buy': [3, 'Used to buy'], 'What it unlocks': [3, 'What it unlocks'],
+  'Kept when you prestige': [1, 'Kept when you prestige'], 'Permanent rewards': [3, 'Permanent rewards'],
   'Levels': [3, 'Levels'], 'Effects per level': [3, 'Effects per level'], 'Effect per copy': [3, 'Effect per copy'], 'Stats (level 1)': [3, 'Stats (level 1)'], 'Base stats': [3, 'Base stats'],
   'Skills': [3, 'Skills'], 'Made per worker': [3, 'Made per worker'], 'Rare drops': [3, 'Rare drops'], 'Final boss': [3, 'Final boss'], 'Floor rewards': [3, 'Floor rewards'], 'Contents': [3, 'Contents'],
   'Questlines': [3, 'Questlines'], 'Stages': [3, 'Stages'], 'Milestones (+1 GL each)': [3, 'Milestones (+1 GL each)'], 'Subfeatures': [3, 'Subfeatures'], 'Extra copies': [3, 'Extra copies'],
@@ -212,14 +213,14 @@ function sectionsHTML(e){
     return `<section class="s"><h3>${SEC_TITLE[n]}</h3>${n === 1 ? desc : ''}${body}</section>`;
   };
   const other = (slots[4] || []).map(({ s }) => `<section class="s"><h3>${esc(s.h)}</h3>${lis(s.b)}</section>`).join('');
-  if (e.c === 'Prestige') return merged(1) + labHTML(e) + merged(2) + merged(3) + merged(8) + merged(5) + other + merged(6) + merged(7) + merged(9);
+  if (e.c === 'Prestige' || e.id === 'concept:keep') return merged(1) + labHTML(e) + merged(2) + merged(3) + merged(8) + merged(5) + other + merged(6) + merged(7) + merged(9);
   return merged(1) + merged(2) + merged(3) + other + merged(5) + merged(8) + merged(6) + merged(7) + labHTML(e) + merged(9);
 }
 function labHTML(e){ try { return LAB.forEntry(e); } catch (err) { console.warn('[Codex]', err); return `<p class="hint">No calculator for this entry (${esc(err.message)}).</p>`; } }
 function rerenderCurrent(){ if (!currentId) return; const y = mainEl.scrollTop; renderEntry(BY[currentId]); mainEl.scrollTop = y; }
 function renderHome(){
   const counts = {}; DATA.forEach(e => counts[e.c] = (counts[e.c] || 0) + 1);
-  const starts = ['concept:tick','concept:gl','concept:prestige','concept:events','concept:mult','concept:overcap','concept:dweller','concept:cards','concept:general','concept:cryolab','concept:saving','feat:mining','feat:village','feat:horde','feat:farm','feat:gallery'].filter(id => BY[id]);
+  const starts = ['concept:tick','concept:gl','concept:prestige','concept:events','concept:mult','concept:overcap','concept:dweller','concept:cards','concept:general','concept:cryolab','concept:keep','concept:saving','feat:mining','feat:village','feat:horde','feat:farm','feat:gallery'].filter(id => BY[id]);
   const info = LAB.info();
   pageEl.innerHTML = `<div class="home">
     <button type="button" class="back-btn" id="toList">← Index</button>

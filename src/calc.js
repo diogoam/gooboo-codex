@@ -449,8 +449,26 @@ const LAB = (() => {
   const rewardHTML = (r) => r.type === 'keepUpgrade' ? `keeps ${link('upg:' + r.name)} when you prestige` : r.type === 'galleryIdea' ? `unlocks the idea ${link('idea:' + r.name)}` : `${esc(r.type)} ${esc(r.name)}`;
   const achRewards = (a, lvl) => { const i = lvl - 1, out = []; if (a.relic?.[i]) out.push(`relic ${link('relic:' + a.relic[i])}`); for (const r of a.reward?.[i] || []) out.push(rewardHTML(r)); return out; };
   const achRewardLevels = (a) => [...new Set([...Object.keys(a.relic || {}), ...Object.keys(a.reward || {})].map(n => +n + 1))].sort((x, y) => x - y);
-  let KEEP = null; // upgrade key -> [{ ach, lvl }]
-  const keepIndex = () => { if (KEEP) return KEEP; KEEP = {}; for (const [k, a] of Object.entries(S.achievement)) for (const [i, rs] of Object.entries(a.reward || {})) for (const r of rs) if (r.type === 'keepUpgrade') (KEEP[r.name] = KEEP[r.name] || []).push({ ach: k, lvl: +i + 1 }); return KEEP; };
+  // 1.12.0: every source of keepUpgrade, read live — achievement levels, relics and upgrades (Crystal safe, Warehouse…)
+  let KEEP = null; // upgrade key -> [{ kind: 'ach'|'relic'|'upg', src, lvl, uncap }]
+  const keepIndex = () => {
+    if (KEEP) return KEEP; KEEP = {};
+    const add = (t, x) => (KEEP[t] = KEEP[t] || []).push(x);
+    for (const [k, a] of Object.entries(S.achievement)) for (const [i, rs] of Object.entries(a.reward || {})) for (const r of rs) if (r.type === 'keepUpgrade') add(r.name, { kind: 'ach', src: k, lvl: +i + 1 });
+    for (const [k, r] of Object.entries(S.relic.item)) { let ef = []; try { ef = r.effect() || []; } catch { /* ignore */ } for (const x of ef) if (x.type === 'keepUpgrade') add(x.name, { kind: 'relic', src: k }); }
+    for (const [k, u] of Object.entries(S.upgrade.item)) for (const x of u.effect || []) if (x.type === 'keepUpgrade') {
+      let L = null; for (let l = 1; l <= (u.cap ?? 60); l++) { try { if (x.value(l)) { L = l; break; } } catch { /* ignore */ } }
+      add(x.name, { kind: 'upg', src: k, lvl: L, uncap: (u.effect || []).some(y => y.type === 'uncapUpgrade' && y.name === x.name) });
+    }
+    return KEEP;
+  };
+  // one source: is it met, and how far
+  const keepSrc = (x) => {
+    if (x.kind === 'ach') { const a = S.achievement[x.src]; const have = !!a && a.level >= x.lvl; return { have, html: `${link('ach:' + x.src)} level ${x.lvl}`, prog: have ? '' : `you are at level ${a?.level ?? 0}; ${bar(tryv(() => a.value(), 0), tryv(() => a.milestones(x.lvl - 1), 0))}`, r: have ? 1 : ratio(a?.level ?? 0, x.lvl) }; }
+    if (x.kind === 'relic') { const r = S.relic.item[x.src]; const have = !!r?.found; const w = secText('relic:' + x.src, 'Where it comes from'); return { have, html: `relic ${link('relic:' + x.src)}`, prog: have ? '' : (w ? 'from ' + w : 'not found yet'), r: have ? 1 : 0 }; }
+    const u = S.upgrade.item[x.src]; const lv = u ? Math.max(u.level, u.highestLevel || 0) : 0; const have = lv >= x.lvl;
+    return { have, html: `${link('upg:' + x.src)} level ${x.lvl}${x.uncap ? ' (also removes the level cap)' : ''}`, prog: have ? '' : `you have level ${u?.level ?? 0}${u && u.highestLevel > u.level ? ` (best ${u.highestLevel})` : ''}`, r: have ? 1 : ratio(lv, x.lvl) };
+  };
   function achCalc(k) {
     const a = S.achievement[k]; if (!a) return '';
     const rl = achRewardLevels(a);
@@ -471,11 +489,37 @@ const LAB = (() => {
   }
   function keepCalc(k) {
     const u = S.upgrade.item[k]; if (!u) return '';
-    if (u.persistentDefault) return `<div class="banner own">✓ This upgrade is always kept when you prestige.</div>`;
+    if (u.persistentDefault) return `<div class="banner own yes">✓ <b>Always kept when you prestige.</b> ${link('concept:keep', 'How keeping works')}</div>`;
     const src = keepIndex()[k] || []; if (!src.length) return '';
-    const lines = src.map(({ ach, lvl }) => { const a = S.achievement[ach]; const have = a && a.level >= lvl; return `${src.length > 1 ? (have ? '✓ ' : '✗ ') : ''}${link('ach:' + ach)} level ${lvl}${have ? '' : ` (you are at level ${a?.level ?? 0}; ${bar(tryv(() => a.value(), 0), tryv(() => a.milestones(lvl - 1), 0))})`}`; });
-    return `<div class="banner own">${u.persistent ? '✓ <b>Kept when you prestige</b>, thanks to' : '✗ <b>Goes back to 0 when you prestige</b> until you reach'} ${lines.join(' · ')}</div>`;
+    const rows = src.map(keepSrc);
+    const lines = rows.map(r => `${src.length > 1 ? (r.have ? '✓ ' : '✗ ') : ''}${r.html}${r.prog ? ` (${r.prog})` : ''}`);
+    return `<div class="banner own ${u.persistent ? 'yes' : 'no'}">${u.persistent ? '✓ <b>Kept when you prestige</b>, thanks to' : `✗ <b>Goes back to 0 when you prestige</b> until you get${src.length > 1 ? ' one of' : ''}`} ${lines.join(' · ')}</div>`;
   }
+  // pages that give "keep" (relics and upgrades): what they keep, live
+  function keepGiverBanner(e) {
+    let list = [];
+    const idx = keepIndex();
+    if (e.id.startsWith('relic:')) for (const [t, xs] of Object.entries(idx)) for (const x of xs) if (x.kind === 'relic' && x.src === e.k) list.push([t, x]);
+    if (e.id.startsWith('upg:')) for (const [t, xs] of Object.entries(idx)) for (const x of xs) if (x.kind === 'upg' && x.src === e.k) list.push([t, x]);
+    if (!list.length) return '';
+    list.sort((a, b) => (a[1].lvl || 0) - (b[1].lvl || 0));
+    const items = list.map(([t, x]) => { const r = keepSrc(x); const kept = !!S.upgrade.item[t]?.persistent; return `${kept ? '✓' : '✗'} ${link('upg:' + t)}${x.lvl ? ` (level ${x.lvl})` : ''}`; });
+    const n = list.filter(([t]) => S.upgrade.item[t]?.persistent).length;
+    return `<div class="banner own">🔒 <b>Keeps when you prestige</b> (${n} of ${list.length} kept now): ${items.join(' · ')}</div>`;
+  }
+  // concept:keep — every keepable upgrade, live, closest first
+  function keepPage() {
+    const idx = keepIndex();
+    const all = Object.entries(idx).filter(([t]) => S.upgrade.item[t]);
+    const kept = all.filter(([t]) => S.upgrade.item[t].persistent);
+    const def = Object.entries(S.upgrade.item).filter(([, u]) => u.persistentDefault).length;
+    const open = all.filter(([t]) => !S.upgrade.item[t].persistent).map(([t, xs]) => { const rs = xs.map(x => ({ x, ...keepSrc(x) })).sort((a, b) => b.r - a.r); return { t, best: rs[0], rs }; }).sort((a, b) => b.best.r - a.best.r || natural(a.t, b.t));
+    return `<section class="lab"><h3>Your kept upgrades (live)</h3>
+      <div class="kpis"><div><small>Kept by something you got</small><b>${kept.length} / ${all.length}</b></div><div><small>Always kept</small><b>${def}</b></div><div><small>Still reset</small><b>${open.length}</b></div></div>
+      ${open.length ? `<h4>Not kept yet, closest first</h4><div class="tbl tall"><table><thead><tr><th>Upgrade</th><th>Feature</th><th>Needs</th><th>Progress</th></tr></thead><tbody>${open.map(o => `<tr><td>${link('upg:' + o.t)}</td><td>${esc(nm('feat:' + S.upgrade.item[o.t].feature))}</td><td>${o.rs.map(r => r.html).join('<br>or ')}</td><td>${o.rs.map(r => r.prog || '—').join('<br>')}</td></tr>`).join('')}</tbody></table></div>` : '<p class="verdict up">Every keepable upgrade is kept.</p>'}
+      <p class="hint">Read live from your save. The lists below are the full table from the game's code.</p></section>`;
+  }
+
 
   // ---------- which calculators go where ----------
   let DATA_GBF = {};
@@ -494,7 +538,7 @@ const LAB = (() => {
     const special = {
       'cur:gallery_cash': F.cash, 'cur:gallery_beauty': F.cash, 'cur:mining_crystalGreen': () => F.dweller(0), 'cur:mining_crystalYellow': () => F.dweller(1), 'concept:dweller': () => F.dweller(S.system.features.mining.currentSubfeature || 0),
       'cur:village_faith': F.faith, 'cur:village_blessing': F.faith, 'cur:horde_soulCorrupted': F.souls, 'cur:horde_soulEmpowered': F.souls, 'concept:rareloot': F.souls,
-      'concept:battlepass': F.classes, 'upg:horde_education': F.classes, 'upg:horde_university': F.classes, 'concept:gl': F.gl, 'concept:cryolab': F.cryolab, 'feat:cryolab': F.cryolab,
+      'concept:battlepass': F.classes, 'concept:keep': keepPage, 'upg:horde_education': F.classes, 'upg:horde_university': F.classes, 'concept:gl': F.gl, 'concept:cryolab': F.cryolab, 'feat:cryolab': F.cryolab,
     };
     if (special[id]) parts.unshift(special[id]());
     if (id.startsWith('prestige:')) { const [f, sb] = e.k.split('.'); const sub = +(sb || 0); parts.push(F.prestige(f, sub)); const more = { mining: () => F.dweller(sub), village: () => sub ? '' : F.faith(), horde: () => sub ? F.classes() : F.souls(), farm: F.crops, gallery: F.cash }[f]; if (more) parts.push(more()); }
@@ -1038,6 +1082,6 @@ const LAB = (() => {
   };
   // upgrade kept at prestige: true (kept now), false (an achievement can keep it, not yet), null (no achievement keeps it)
   const keptState = (e) => { if (!ok || !e || !e.id.startsWith('upg:')) return null; const u = S.upgrade.item[e.k]; if (!u) return null; if (u.persistent) return true; return (keepIndex()[e.k] || []).length ? false : null; };
-  const topBanner = (e) => (ok && e && e.id.startsWith('upg:')) ? tryv(() => keepCalc(e.k), '') : '';
+  const topBanner = (e) => !(ok && e) ? '' : (e.id.startsWith('upg:') ? tryv(() => keepCalc(e.k), '') : '') + (/^(upg|relic):/.test(e.id) ? tryv(() => keepGiverBanner(e), '') : '');
   return { ok, status, dropCheck, topBanner, keptState, missingPage, historyPage, forEntry, bindEntry, loadSave, clearSave, init, info, error: () => bootError, fmt, time };
 })();
