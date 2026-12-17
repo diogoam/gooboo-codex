@@ -521,6 +521,49 @@ const LAB = (() => {
   }
 
 
+  // ---------- progress rewards (1.14.0): what each record gives, read from META.progress, checked against your save ----------
+  const PRE_R = { unl: 'unl', upg: 'upg', cur: 'cur', equip: 'equip', heir: 'heir', sigil: 'sigil', job: 'job', craft: 'craft', crop: 'crop', fbuild: 'fbuild', cons: 'cons', shape: 'shape', idea: 'idea', gene: 'gene', book: 'book' };
+  const multLink = (name) => { if (BY['mult:' + name]) return link('mult:' + name); const m = name.match(/^currency([A-Z][a-z]+)([A-Z]\w*?)(Gain|Cap)$/); if (m) { const id = `cur:${m[1].toLowerCase()}_${m[2][0].toLowerCase()}${m[2].slice(1)}`; if (BY[id]) return `${link(id)} ${m[3] === 'Gain' ? 'gain' : 'capacity'}`; } return esc(name); };
+  const rewHTML = (r) => { if (!r) return ''; if (r.t === 'text') return rich(r.x); if (r.t === 'mult') return `×${fmt(r.v)} ${multLink(r.id)}`; if (r.t === 'base' || r.t === 'bonus') return `+${fmt(r.v)} ${multLink(r.id)}`; const id = (PRE_R[r.t] || r.t) + ':' + r.id; return `${r.t === 'upg' ? 'unlocks ' : ''}${link(id, BY[id]?.n ?? r.id)}${r.x && r.t !== 'upg' ? ' ' + rich(r.x) : ''}`; };
+  const trackNow = (t, it) => {
+    const L = t.live || {};
+    switch (L.kind) {
+      case 'stat': return S.stat[L.key]?.total ?? 0;
+      case 'bp': return tryv(() => G['horde/battlePassCurrentLevel'], 0);
+      case 'upgBest': return S.upgrade.item[L.key]?.highestLevel ?? 0;
+      case 'tower': return S.horde.tower[L.key]?.highest ?? 0;
+      case 'cropMax': return Math.max(0, ...Object.values(S.farm.crop).map(c => Math.max(c.level, c.levelMax)));
+      case 'crafted': return S.village.crafting[L.key]?.crafted ?? 0;
+      case 'glPart': return S.meta.globalLevelParts[L.key] ?? 0;
+      case 'upgLevel': { const u = it && S.upgrade.item[it.upg]; return u ? Math.max(u.level, u.highestLevel || 0) : 0; }
+      default: return null;
+    }
+  };
+  const itemGot = (t, it) => {
+    if (it.r.some(r => r && r.t === 'unl' && S.unlock[r.id]?.use)) return true;
+    if (t.live?.kind === 'opens') return it.r.every(r => { const u = S.upgrade.item[r.id]; return u && tryv(() => u.requirement(u.bought), false); });
+    if (t.live?.kind === 'flags' || t.live?.kind === 'areas') return it.r.some(r => r && S.unlock[r.flag || r.id]?.use);
+    const v = trackNow(t, it); return v !== null && it.need !== null && v >= it.need;
+  };
+  const condHTML = (conds) => conds.map(c => c.k === 'unl' ? link('unl:' + c.id) : c.k === 'stat' ? (c.first ? `first ${link('cur:' + c.id)}` : `${link('cur:' + c.id)} ${fmt(c.need)}+`) : c.k === 'upg' ? `${link('upg:' + c.id)} level ${c.need}` : c.k === 'shape' ? `shape ${link('shape:' + c.id)}` : c.k === 'heir' ? `heirloom ${link('heir:' + c.id)}` : '').join(' + ');
+  const TRACK_NAME = (t) => t.key === 'opens' ? 'What opens upgrades' : t.key === 'upgLevels' ? 'Upgrade and building levels' : t.key === 'books' ? 'Global level from this part (School books)' : t.tower ? `${BY['tower:' + t.tower]?.n || t.tower} floors` : t.craft ? `${BY['craft:' + t.craft]?.n || t.craft} crafted (this run)` : t.label;
+  function progressHTML(f, sub) {
+    const P = META.progress?.subs?.[f + '.' + sub]; if (!P) return '';
+    const rows = [];
+    for (const t of P.tracks) {
+      const its = t.items; if (!its.length) continue;
+      const got = its.filter(it => itemGot(t, it)).length;
+      const next = its.filter(it => !itemGot(t, it));
+      const nx = next[0];
+      const now = ['upgLevel', 'flags', 'areas', 'opens'].includes(t.live?.kind) ? null : trackNow(t);
+      const nextHTML = !nx ? '<span class="up">all done</span>' : `${t.key === 'upgLevels' ? `${link('upg:' + nx.upg)} level ${nx.need}` : t.live?.kind === 'opens' ? `when ${condHTML(nx.conds)}` : t.live?.kind === 'areas' ? `final boss of ${link('area:' + nx.area)}` : t.live?.kind === 'flags' ? esc(nx.show) : `at ${fmt(nx.show)}`}: ${nx.r.filter(r => r && r.x !== '+1 Global level').map(rewHTML).join(', ')}${next.length > 1 ? ` <span class="key">(+${next.length - 1} more)</span>` : ''}`;
+      const r = nx && now !== null && nx.need ? Math.min(1, now / nx.need) : (nx ? 0 : 1);
+      rows.push({ r: nx ? r : 2, html: `<tr class="${nx ? '' : 'dim'}"><td>${esc(TRACK_NAME(t))}</td><td class="num">${now !== null ? fmt(now) : '—'}</td><td class="num">${got} / ${its.length}</td><td>${nextHTML}${nx && now !== null && nx.need ? '<br>' + bar(now, nx.need) : ''}</td></tr>` });
+    }
+    rows.sort((a, b) => b.r - a.r);
+    return rows.length ? `<h4>Progress rewards: what comes next</h4><div class="tbl tall"><table><thead><tr><th>Track</th><th>You now</th><th>Got</th><th>Next reward</th></tr></thead><tbody>${rows.sort((a, b) => (a.r === 2) - (b.r === 2) || b.r - a.r).map(x => x.html).join('')}</tbody></table></div><p class="hint">Every reward of every track is listed under “Rewards” on this page. Records count your best ever; crafting counts this run.</p>` : '';
+  }
+
   // ---------- subfeature pages (1.13.0): live state and this part's upgrades ----------
   function subPage(f, sub) {
     const F0 = S.system.features[f]; if (!F0) return '';
@@ -536,6 +579,7 @@ const LAB = (() => {
       <div class="kpis"><div><small>State</small><b>${!unlocked ? 'Locked' : open ? 'Open now' : 'Not open'}</b><span>${unlocked && !open ? `you are in ${esc(name(F0.currentSubfeature ?? 0))}; pick it at your next ${esc(nm('feat:' + f))} prestige` : ''}</span></div>
       <div><small>Upgrades bought this run</small><b>${bought} / ${ups.length}</b><span>${maxed} maxed · ${kept} kept when you prestige</span></div>
       ${cryo !== undefined ? `<div><small>Cryo lab level</small><b>${cryo}</b></div>` : ''}</div>
+      ${progressHTML(f, sub)}
       ${ups.length ? `<h4>Upgrades of this part</h4><div class="tbl tall"><table><thead><tr><th>Upgrade</th><th>Level</th><th>Best</th><th>Kept</th><th>Now</th></tr></thead><tbody>${rows.join('')}</tbody></table></div><p class="hint">Levels are this run's${open ? '' : ' (this part is not open, so most are 0)'}. Prestige and gem upgrades belong to the whole feature: see ${link('feat:' + f)}.</p>` : ''}</section>`;
   }
 

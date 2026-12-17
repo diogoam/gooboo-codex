@@ -1,0 +1,14089 @@
+{
+"version": "1.6.3",
+"subs": {
+"mining.0": {
+"tracks": [
+{
+"key": "mining_maxDepth0",
+"label": "Record depth (Ore mine)",
+"live": {
+"kind": "stat",
+"key": "mining_maxDepth0"
+},
+"items": [
+{
+"need": 5,
+"show": 5,
+"r": [
+{
+"t": "upg",
+"id": "mining_scrapGainUp",
+"x": null
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"r": [
+{
+"t": "upg",
+"id": "mining_scrapCapacityUp",
+"x": null
+}
+]
+},
+{
+"need": 15,
+"show": 15,
+"r": [
+{
+"t": "upg",
+"id": "mining_aluminiumCache",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_aluminiumHardening",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_oreAluminium",
+"x": "starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_moreAluminium",
+"x": null
+}
+]
+},
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "upg",
+"id": "mining_craftingStation",
+"x": null
+}
+]
+},
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "upg",
+"id": "mining_oreSlots",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_compressor",
+"x": null
+}
+]
+},
+{
+"need": 30,
+"show": 30,
+"r": [
+{
+"t": "upg",
+"id": "mining_copperCache",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_aluminiumTanks",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_aluminiumAnvil",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_oreCopper",
+"x": "starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_moreCopper",
+"x": null
+}
+]
+},
+{
+"need": 35,
+"show": 35,
+"r": [
+{
+"t": "upg",
+"id": "mining_hullbreaker",
+"x": null
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "upg",
+"id": "mining_copperTanks",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_depthDweller",
+"x": null
+}
+]
+},
+{
+"need": 45,
+"show": 45,
+"r": [
+{
+"t": "upg",
+"id": "mining_aluminiumExpansion",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_refinery",
+"x": null
+}
+]
+},
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "upg",
+"id": "mining_copperExpansion",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_drillFuel",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_oreTin",
+"x": "starts to drop"
+},
+{
+"t": "cur",
+"id": "mining_granite",
+"x": "rare earth starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_crystalTinStorage",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "mining_moreRareEarth",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_moreTin",
+"x": null
+}
+]
+},
+{
+"need": 55,
+"show": 55,
+"r": [
+{
+"t": "upg",
+"id": "mining_graniteHardening",
+"x": null
+}
+]
+},
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "upg",
+"id": "mining_smeltery",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_oreShelf",
+"x": null
+}
+]
+},
+{
+"need": 62,
+"show": 62,
+"r": [
+{
+"t": "upg",
+"id": "mining_heatShield",
+"x": null
+}
+]
+},
+{
+"need": 65,
+"show": 65,
+"r": [
+{
+"t": "upg",
+"id": "mining_tinCache",
+"x": null
+}
+]
+},
+{
+"need": 70,
+"show": 70,
+"r": [
+{
+"t": "upg",
+"id": "mining_furnace",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_salt",
+"x": "rare earth starts to drop"
+}
+]
+},
+{
+"need": 75,
+"show": 75,
+"r": [
+{
+"t": "upg",
+"id": "mining_bronzeCache",
+"x": null
+}
+]
+},
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "upg",
+"id": "mining_ironCache",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_oreIron",
+"x": "starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_crystalIronStorage",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "mining_moreIron",
+"x": null
+}
+]
+},
+{
+"need": 82,
+"show": 82,
+"r": [
+{
+"t": "upg",
+"id": "mining_oreWashing",
+"x": null
+}
+]
+},
+{
+"need": 85,
+"show": 85,
+"r": [
+{
+"t": "upg",
+"id": "mining_ironExpansion",
+"x": null
+}
+]
+},
+{
+"need": 87,
+"show": 87,
+"r": [
+{
+"t": "upg",
+"id": "mining_bronzeDrill",
+"x": null
+}
+]
+},
+{
+"need": 90,
+"show": 90,
+"r": [
+{
+"t": "upg",
+"id": "mining_ironHardening",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_coal",
+"x": "rare earth starts to drop"
+}
+]
+},
+{
+"need": 95,
+"show": 95,
+"r": [
+{
+"t": "upg",
+"id": "mining_ironFilter",
+"x": null
+}
+]
+},
+{
+"need": 98,
+"show": 98,
+"r": [
+{
+"t": "upg",
+"id": "mining_masterForge",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_starForge",
+"x": null
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "upg",
+"id": "mining_magnet",
+"x": null
+}
+]
+},
+{
+"need": 102,
+"show": 102,
+"r": [
+{
+"t": "upg",
+"id": "mining_bronzeFilter",
+"x": null
+}
+]
+},
+{
+"need": 105,
+"show": 105,
+"r": [
+{
+"t": "upg",
+"id": "mining_enhancingStation",
+"x": null
+}
+]
+},
+{
+"need": 110,
+"show": 110,
+"r": [
+{
+"t": "upg",
+"id": "mining_warehouse",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_sulfur",
+"x": "rare earth starts to drop"
+}
+]
+},
+{
+"need": 112,
+"show": 112,
+"r": [
+{
+"t": "upg",
+"id": "mining_corrosiveFumes",
+"x": null
+}
+]
+},
+{
+"need": 115,
+"show": 115,
+"r": [
+{
+"t": "upg",
+"id": "mining_smeltingSalt",
+"x": null
+}
+]
+},
+{
+"need": 120,
+"show": 120,
+"r": [
+{
+"t": "upg",
+"id": "mining_titaniumExpansion",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_oreTitanium",
+"x": "starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_crystalTitaniumStorage",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "mining_moreTitanium",
+"x": null
+}
+]
+},
+{
+"need": 125,
+"show": 125,
+"r": [
+{
+"t": "upg",
+"id": "mining_emberForge",
+"x": null
+}
+]
+},
+{
+"need": 128,
+"show": 128,
+"r": [
+{
+"t": "upg",
+"id": "mining_bronzeForge",
+"x": null
+}
+]
+},
+{
+"need": 130,
+"show": 130,
+"r": [
+{
+"t": "upg",
+"id": "mining_titaniumCache",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_niter",
+"x": "rare earth starts to drop"
+}
+]
+},
+{
+"need": 131,
+"show": 131,
+"r": [
+{
+"t": "upg",
+"id": "mining_smallBombs",
+"x": null
+}
+]
+},
+{
+"need": 132,
+"show": 132,
+"r": [
+{
+"t": "upg",
+"id": "mining_giantForge",
+"x": null
+}
+]
+},
+{
+"need": 135,
+"show": 135,
+"r": [
+{
+"t": "upg",
+"id": "mining_gunpowder",
+"x": null
+}
+]
+},
+{
+"need": 138,
+"show": 138,
+"r": [
+{
+"t": "upg",
+"id": "mining_nitricAcid",
+"x": null
+}
+]
+},
+{
+"need": 140,
+"show": 140,
+"r": [
+{
+"t": "upg",
+"id": "mining_metalDetector",
+"x": null
+}
+]
+},
+{
+"need": 142,
+"show": 142,
+"r": [
+{
+"t": "upg",
+"id": "mining_nails",
+"x": null
+}
+]
+},
+{
+"need": 145,
+"show": 145,
+"r": [
+{
+"t": "upg",
+"id": "mining_recycling",
+"x": null
+}
+]
+},
+{
+"need": 150,
+"show": 150,
+"r": [
+{
+"t": "upg",
+"id": "mining_stickyJar",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_obsidian",
+"x": "rare earth starts to drop"
+}
+]
+},
+{
+"need": 152,
+"show": 152,
+"r": [
+{
+"t": "upg",
+"id": "mining_acidVial",
+"x": null
+}
+]
+},
+{
+"need": 155,
+"show": 155,
+"r": [
+{
+"t": "upg",
+"id": "mining_scanning",
+"x": null
+}
+]
+},
+{
+"need": 160,
+"show": 160,
+"r": [
+{
+"t": "upg",
+"id": "mining_largerSurface",
+"x": null
+}
+]
+},
+{
+"need": 165,
+"show": 165,
+"r": [
+{
+"t": "upg",
+"id": "mining_qualityWorkbench",
+"x": null
+}
+]
+},
+{
+"need": 170,
+"show": 170,
+"r": [
+{
+"t": "upg",
+"id": "mining_titaniumForge",
+"x": null
+}
+]
+},
+{
+"need": 175,
+"show": 175,
+"r": [
+{
+"t": "upg",
+"id": "mining_dynamite",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_orePlatinum",
+"x": "starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_crystalPlatinumStorage",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "mining_morePlatinum",
+"x": null
+}
+]
+},
+{
+"need": 180,
+"show": 180,
+"r": [
+{
+"t": "upg",
+"id": "mining_platinumExpansion",
+"x": null
+}
+]
+},
+{
+"need": 185,
+"show": 185,
+"r": [
+{
+"t": "upg",
+"id": "mining_hiddenStash",
+"x": null
+}
+]
+},
+{
+"need": 190,
+"show": 190,
+"r": [
+{
+"t": "upg",
+"id": "mining_platinumCache",
+"x": null
+}
+]
+},
+{
+"need": 200,
+"show": 200,
+"r": [
+{
+"t": "upg",
+"id": "mining_colossalOreStorage",
+"x": null
+}
+]
+},
+{
+"need": 210,
+"show": 210,
+"r": [
+{
+"t": "upg",
+"id": "mining_smallOreStorage",
+"x": null
+}
+]
+},
+{
+"need": 220,
+"show": 220,
+"r": [
+{
+"t": "upg",
+"id": "mining_titaniumBombs",
+"x": null
+}
+]
+},
+{
+"need": 230,
+"show": 230,
+"r": [
+{
+"t": "upg",
+"id": "mining_titaniumPickaxe",
+"x": null
+}
+]
+},
+{
+"need": 240,
+"show": 240,
+"r": [
+{
+"t": "upg",
+"id": "mining_undergroundRadar",
+"x": null
+}
+]
+},
+{
+"need": 250,
+"show": 250,
+"r": [
+{
+"t": "upg",
+"id": "mining_scrapShelf",
+"x": null
+}
+]
+},
+{
+"need": 260,
+"show": 260,
+"r": [
+{
+"t": "upg",
+"id": "mining_iridiumExpansion",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_oreIridium",
+"x": "starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_crystalIridiumStorage",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "mining_moreIridium",
+"x": null
+}
+]
+},
+{
+"need": 261,
+"show": 260,
+"r": [
+{
+"t": "unl",
+"id": "miningAdvancedCardPack"
+}
+]
+},
+{
+"need": 270,
+"show": 270,
+"r": [
+{
+"t": "upg",
+"id": "mining_iridiumCache",
+"x": null
+}
+]
+},
+{
+"need": 275,
+"show": 275,
+"r": [
+{
+"t": "upg",
+"id": "mining_stonecutter",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_deeprock",
+"x": "rare earth starts to drop"
+}
+]
+},
+{
+"need": 280,
+"show": 280,
+"r": [
+{
+"t": "upg",
+"id": "mining_iridiumTreetap",
+"x": null
+}
+]
+},
+{
+"need": 290,
+"show": 290,
+"r": [
+{
+"t": "upg",
+"id": "mining_deepCuts",
+"x": null
+}
+]
+},
+{
+"need": 310,
+"show": 310,
+"r": [
+{
+"t": "upg",
+"id": "mining_iridiumBombs",
+"x": null
+}
+]
+},
+{
+"need": 330,
+"show": 330,
+"r": [
+{
+"t": "upg",
+"id": "mining_oreBag",
+"x": null
+}
+]
+},
+{
+"need": 350,
+"show": 350,
+"r": [
+{
+"t": "upg",
+"id": "mining_osmiumExpansion",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_oreOsmium",
+"x": "starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_crystalOsmiumStorage",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "mining_moreOsmium",
+"x": null
+}
+]
+},
+{
+"need": 351,
+"show": 350,
+"r": [
+{
+"t": "unl",
+"id": "miningLuxuryCardPack"
+}
+]
+},
+{
+"need": 355,
+"show": 355,
+"r": [
+{
+"t": "upg",
+"id": "mining_osmiumCache",
+"x": null
+}
+]
+},
+{
+"need": 375,
+"show": 375,
+"r": [
+{
+"t": "upg",
+"id": "mining_darkBombs",
+"x": null
+}
+]
+},
+{
+"need": 400,
+"show": 400,
+"r": [
+{
+"t": "upg",
+"id": "mining_colossalScrapStorage",
+"x": null
+}
+]
+},
+{
+"need": 425,
+"show": 425,
+"r": [
+{
+"t": "upg",
+"id": "mining_stoneDissolver",
+"x": null
+}
+]
+},
+{
+"need": 450,
+"show": 450,
+"r": [
+{
+"t": "upg",
+"id": "mining_leadExpansion",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_oreLead",
+"x": "starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_crystalLeadStorage",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "mining_moreLead",
+"x": null
+}
+]
+}
+]
+},
+{
+"key": "mining_depthDwellerCap0",
+"label": "Depth dweller record (Ore mine)",
+"live": {
+"kind": "stat",
+"key": "mining_depthDwellerCap0"
+},
+"items": [
+{
+"need": 5,
+"show": 5,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalDrill",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalDetector",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 12,
+"show": 12,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalReplicator",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 15,
+"show": 15,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalPreservarium",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 16,
+"show": 16,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalTools",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalExplosives",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalRefinery",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 30,
+"show": 30,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalSmeltery",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 35,
+"show": 35,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalEnhancer",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalTreetap",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalSalt",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalBottle",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 65,
+"show": 65,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalSafe",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 75,
+"show": 75,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalEngine",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 90,
+"show": 90,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalCoal",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 105,
+"show": 105,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalTruck",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 120,
+"show": 120,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalExpansion",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 135,
+"show": 135,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalTnt",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 150,
+"show": 150,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalBeacon",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 165,
+"show": 165,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalNiter",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 180,
+"show": 180,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalBunker",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 200,
+"show": 200,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalOreBag",
+"x": "prestige upgrade"
+}
+]
+}
+]
+},
+{
+"key": "upgLevels",
+"label": "Upgrade and building levels",
+"live": {
+"kind": "upgLevel"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"upg": "mining_craftingStation",
+"r": [
+{
+"t": "unl",
+"id": "miningPickaxeCrafting"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "mining_compressor",
+"r": [
+{
+"t": "unl",
+"id": "miningCompressAluminium"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "mining_depthDweller",
+"r": [
+{
+"t": "unl",
+"id": "miningDepthDweller"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "mining_smeltery",
+"r": [
+{
+"t": "unl",
+"id": "miningSmeltery"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "mining_enhancingStation",
+"r": [
+{
+"t": "unl",
+"id": "miningEnhancement"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "mining_stickyJar",
+"r": [
+{
+"t": "unl",
+"id": "miningResin"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "mining_compressor",
+"r": [
+{
+"t": "unl",
+"id": "miningCompressCopper"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "mining_compressor",
+"r": [
+{
+"t": "unl",
+"id": "miningCompressTin"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "mining_compressor",
+"r": [
+{
+"t": "unl",
+"id": "miningCompressIron"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "mining_compressor",
+"r": [
+{
+"t": "unl",
+"id": "miningCompressTitanium"
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"upg": "mining_compressor",
+"r": [
+{
+"t": "unl",
+"id": "miningCompressPlatinum"
+}
+]
+},
+{
+"need": 7,
+"show": 7,
+"upg": "mining_compressor",
+"r": [
+{
+"t": "unl",
+"id": "miningCompressIridium"
+}
+]
+},
+{
+"need": 8,
+"show": 8,
+"upg": "mining_compressor",
+"r": [
+{
+"t": "unl",
+"id": "miningCompressOsmium"
+}
+]
+},
+{
+"need": 9,
+"show": 9,
+"upg": "mining_compressor",
+"r": [
+{
+"t": "unl",
+"id": "miningCompressLead"
+}
+]
+}
+]
+},
+{
+"key": "opens",
+"label": "What opens upgrades",
+"live": {
+"kind": "opens"
+},
+"items": [
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "miningPickaxeCrafting"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "mining_forge",
+"x": null
+},
+{
+"t": "upg",
+"id": "mining_premiumCraftingSlots",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "miningEnhancement"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "mining_enhancingHammer",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "miningGasSubfeature"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalSpikes",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "mining_crystalBooster",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "mining_moreHelium",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "miningDepthDweller"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "mining_moreGreenCrystal",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "miningSmeltery"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "mining_fasterSmeltery",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "miningResin"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "mining_moreResin",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "miningSmoke"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "mining_moreSmoke",
+"x": "gem upgrade"
+}
+]
+}
+]
+},
+{
+"key": "books",
+"label": "This part of your Global level",
+"live": {
+"kind": "glPart",
+"key": "mining_0"
+},
+"items": [
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "book",
+"id": "mining_damage",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "book",
+"id": "mining_oreAluminiumCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "book",
+"id": "mining_oreGain",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 55,
+"show": 55,
+"r": [
+{
+"t": "book",
+"id": "mining_oreCopperCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 75,
+"show": 75,
+"r": [
+{
+"t": "book",
+"id": "mining_scrapGain",
+"x": "School book shows up"
+},
+{
+"t": "book",
+"id": "mining_oreTinCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "book",
+"id": "mining_scrapCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 105,
+"show": 105,
+"r": [
+{
+"t": "book",
+"id": "mining_oreIronCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 145,
+"show": 145,
+"r": [
+{
+"t": "book",
+"id": "mining_oreTitaniumCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 160,
+"show": 160,
+"r": [
+{
+"t": "book",
+"id": "mining_emberCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 175,
+"show": 175,
+"r": [
+{
+"t": "book",
+"id": "mining_corrosiveFumesUncap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 200,
+"show": 200,
+"r": [
+{
+"t": "book",
+"id": "mining_orePlatinumCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 285,
+"show": 285,
+"r": [
+{
+"t": "book",
+"id": "mining_oreIridiumCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 375,
+"show": 375,
+"r": [
+{
+"t": "book",
+"id": "mining_oreOsmiumCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 475,
+"show": 475,
+"r": [
+{
+"t": "book",
+"id": "mining_oreLeadCap",
+"x": "School book shows up"
+}
+]
+}
+]
+}
+]
+},
+"mining.1": {
+"tracks": [
+{
+"key": "mining_maxDepth1",
+"label": "Record depth (Gas giant)",
+"live": {
+"kind": "stat",
+"key": "mining_maxDepth1"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"r": [
+{
+"t": "cur",
+"id": "mining_helium",
+"x": "gas starts to drop"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"r": [
+{
+"t": "cur",
+"id": "mining_limestone",
+"x": "rare earth starts to drop"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"r": [
+{
+"t": "upg",
+"id": "mining_smallCrate",
+"x": null
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"r": [
+{
+"t": "upg",
+"id": "mining_giantCrate",
+"x": null
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"r": [
+{
+"t": "upg",
+"id": "mining_morePressure",
+"x": null
+}
+]
+},
+{
+"need": 15,
+"show": 15,
+"r": [
+{
+"t": "upg",
+"id": "mining_gasDweller",
+"x": null
+}
+]
+},
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "upg",
+"id": "mining_piston",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_moonshard",
+"x": "rare earth starts to drop"
+}
+]
+},
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "upg",
+"id": "mining_pollution",
+"x": null
+}
+]
+},
+{
+"need": 30,
+"show": 30,
+"r": [
+{
+"t": "upg",
+"id": "mining_hotAirBalloon",
+"x": null
+}
+]
+},
+{
+"need": 35,
+"show": 35,
+"r": [
+{
+"t": "upg",
+"id": "mining_conductor",
+"x": null
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "upg",
+"id": "mining_vent",
+"x": null
+}
+]
+},
+{
+"need": 45,
+"show": 45,
+"r": [
+{
+"t": "upg",
+"id": "mining_urn",
+"x": null
+}
+]
+},
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "upg",
+"id": "mining_lunarBlessing",
+"x": null
+}
+]
+},
+{
+"need": 51,
+"show": 51,
+"r": [
+{
+"t": "cur",
+"id": "mining_neon",
+"x": "gas starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_moreNeon",
+"x": null
+}
+]
+},
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "upg",
+"id": "mining_harvester",
+"x": null
+}
+]
+},
+{
+"need": 70,
+"show": 70,
+"r": [
+{
+"t": "upg",
+"id": "mining_chalkboard",
+"x": null
+}
+]
+},
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "upg",
+"id": "mining_graphiteRod",
+"x": null
+}
+]
+},
+{
+"need": 90,
+"show": 90,
+"r": [
+{
+"t": "upg",
+"id": "mining_minecart",
+"x": null
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "upg",
+"id": "mining_moonstone",
+"x": null
+}
+]
+},
+{
+"need": 115,
+"show": 115,
+"r": [
+{
+"t": "upg",
+"id": "mining_nightVisionDevice",
+"x": null
+}
+]
+},
+{
+"need": 121,
+"show": 121,
+"r": [
+{
+"t": "cur",
+"id": "mining_argon",
+"x": "gas starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_moreArgon",
+"x": null
+}
+]
+},
+{
+"need": 130,
+"show": 130,
+"r": [
+{
+"t": "upg",
+"id": "mining_enrichedCrystal",
+"x": null
+}
+]
+},
+{
+"need": 150,
+"show": 150,
+"r": [
+{
+"t": "upg",
+"id": "mining_matches",
+"x": null
+},
+{
+"t": "cur",
+"id": "mining_phosphorus",
+"x": "rare earth starts to drop"
+}
+]
+},
+{
+"need": 170,
+"show": 170,
+"r": [
+{
+"t": "upg",
+"id": "mining_smokeStabilizer",
+"x": null
+}
+]
+},
+{
+"need": 190,
+"show": 190,
+"r": [
+{
+"t": "upg",
+"id": "mining_elevator",
+"x": null
+}
+]
+},
+{
+"need": 210,
+"show": 210,
+"r": [
+{
+"t": "upg",
+"id": "mining_shovel",
+"x": null
+}
+]
+},
+{
+"need": 221,
+"show": 221,
+"r": [
+{
+"t": "cur",
+"id": "mining_krypton",
+"x": "gas starts to drop"
+},
+{
+"t": "upg",
+"id": "mining_moreKrypton",
+"x": null
+}
+]
+},
+{
+"need": 230,
+"show": 230,
+"r": [
+{
+"t": "upg",
+"id": "mining_smoker",
+"x": null
+}
+]
+},
+{
+"need": 401,
+"show": 401,
+"r": [
+{
+"t": "cur",
+"id": "mining_xenon",
+"x": "gas starts to drop"
+}
+]
+},
+{
+"need": 651,
+"show": 651,
+"r": [
+{
+"t": "cur",
+"id": "mining_radon",
+"x": "gas starts to drop"
+}
+]
+}
+]
+},
+{
+"key": "mining_depthDwellerCap1",
+"label": "Depth dweller record (Gas giant)",
+"live": {
+"kind": "stat",
+"key": "mining_depthDwellerCap1"
+},
+"items": [
+{
+"need": 4,
+"show": 4,
+"r": [
+{
+"t": "upg",
+"id": "mining_heliumReserves",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 8,
+"show": 8,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalSmoke",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 12,
+"show": 12,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalConductor",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 16,
+"show": 16,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalFusion",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "upg",
+"id": "mining_neonReserves",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 24,
+"show": 24,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalRefuge",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 28,
+"show": 28,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalCave",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 32,
+"show": 32,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalFilter",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "upg",
+"id": "mining_heliumWarehouse",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 48,
+"show": 48,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalTunnel",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 56,
+"show": 56,
+"r": [
+{
+"t": "upg",
+"id": "mining_argonReserves",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 64,
+"show": 64,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalDust",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 72,
+"show": 72,
+"r": [
+{
+"t": "upg",
+"id": "mining_neonWarehouse",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalBombs",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 96,
+"show": 96,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalCollector",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 112,
+"show": 112,
+"r": [
+{
+"t": "upg",
+"id": "mining_kryptonReserves",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 120,
+"show": 120,
+"r": [
+{
+"t": "upg",
+"id": "mining_crystalResort",
+"x": "prestige upgrade"
+}
+]
+}
+]
+},
+{
+"key": "upgLevels",
+"label": "Upgrade and building levels",
+"live": {
+"kind": "upgLevel"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"upg": "mining_gasDweller",
+"r": [
+{
+"t": "unl",
+"id": "miningDepthDweller"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "mining_pollution",
+"r": [
+{
+"t": "unl",
+"id": "miningSmoke"
+}
+]
+}
+]
+},
+{
+"key": "opens",
+"label": "What opens upgrades",
+"live": {
+"kind": "opens"
+},
+"items": [
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "miningSmoke"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "mining_particleFilter",
+"x": null
+}
+]
+}
+]
+},
+{
+"key": "books",
+"label": "This part of your Global level",
+"live": {
+"kind": "glPart",
+"key": "mining_1"
+},
+"items": [
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "book",
+"id": "mining_damage2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "book",
+"id": "mining_scrapCap2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 75,
+"show": 75,
+"r": [
+{
+"t": "book",
+"id": "mining_smokeCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "book",
+"id": "mining_scrapGain2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 125,
+"show": 125,
+"r": [
+{
+"t": "book",
+"id": "mining_smokeGain",
+"x": "School book shows up"
+}
+]
+}
+]
+}
+]
+},
+"horde.0": {
+"tracks": [
+{
+"key": "horde_maxZone",
+"label": "Record zone",
+"live": {
+"kind": "stat",
+"key": "horde_maxZone"
+},
+"items": [
+{
+"need": 3,
+"show": 3,
+"r": [
+{
+"t": "upg",
+"id": "horde_training",
+"x": null
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"r": [
+{
+"t": "upg",
+"id": "horde_resilience",
+"x": null
+},
+{
+"t": "equip",
+"id": "guardianAngel",
+"x": "can drop"
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"r": [
+{
+"t": "upg",
+"id": "horde_bones",
+"x": null
+},
+{
+"t": "equip",
+"id": "milkCup",
+"x": "can drop"
+}
+]
+},
+{
+"need": 6,
+"show": 5,
+"r": [
+{
+"t": "unl",
+"id": "hordeEquipment",
+"x": null
+}
+]
+},
+{
+"need": 7,
+"show": 7,
+"r": [
+{
+"t": "upg",
+"id": "horde_boneBag",
+"x": null
+}
+]
+},
+{
+"need": 8,
+"show": 8,
+"r": [
+{
+"t": "equip",
+"id": "starShield",
+"x": "can drop"
+}
+]
+},
+{
+"need": 9,
+"show": 9,
+"r": [
+{
+"t": "upg",
+"id": "horde_anger",
+"x": null
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"r": [
+{
+"t": "equip",
+"id": "longsword",
+"x": "can drop"
+}
+]
+},
+{
+"need": 11,
+"show": 11,
+"r": [
+{
+"t": "upg",
+"id": "horde_rest",
+"x": null
+}
+]
+},
+{
+"need": 12,
+"show": 12,
+"r": [
+{
+"t": "equip",
+"id": "boots",
+"x": "can drop"
+}
+]
+},
+{
+"need": 13,
+"show": 13,
+"r": [
+{
+"t": "upg",
+"id": "horde_monsterSoup",
+"x": null
+}
+]
+},
+{
+"need": 14,
+"show": 14,
+"r": [
+{
+"t": "equip",
+"id": "clover",
+"x": "can drop"
+}
+]
+},
+{
+"need": 15,
+"show": 15,
+"r": [
+{
+"t": "equip",
+"id": "liver",
+"x": "can drop"
+}
+]
+},
+{
+"need": 16,
+"show": 16,
+"r": [
+{
+"t": "equip",
+"id": "fireOrb",
+"x": "can drop"
+}
+]
+},
+{
+"need": 17,
+"show": 17,
+"r": [
+{
+"t": "upg",
+"id": "horde_monsterBag",
+"x": null
+}
+]
+},
+{
+"need": 18,
+"show": 18,
+"r": [
+{
+"t": "equip",
+"id": "campfire",
+"x": "can drop"
+}
+]
+},
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "equip",
+"id": "snowflake",
+"x": "can drop"
+},
+{
+"t": "upg",
+"id": "horde_moreSouls",
+"x": null
+}
+]
+},
+{
+"need": 21,
+"show": 21,
+"r": [
+{
+"t": "upg",
+"id": "horde_luckyStrike",
+"x": null
+}
+]
+},
+{
+"need": 21,
+"show": 20,
+"r": [
+{
+"t": "unl",
+"id": "hordePrestige",
+"x": null
+}
+]
+},
+{
+"need": 22,
+"show": 22,
+"r": [
+{
+"t": "equip",
+"id": "oppressor",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "bashing",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 23,
+"show": 23,
+"r": [
+{
+"t": "equip",
+"id": "meatShield",
+"x": "can drop"
+}
+]
+},
+{
+"need": 24,
+"show": 24,
+"r": [
+{
+"t": "sigil",
+"id": "recovery",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "upg",
+"id": "horde_hoarding",
+"x": null
+},
+{
+"t": "equip",
+"id": "corruptEye",
+"x": "can drop"
+}
+]
+},
+{
+"need": 25,
+"show": 24,
+"r": [
+{
+"t": "unl",
+"id": "hordeDamageTypes",
+"x": null
+}
+]
+},
+{
+"need": 26,
+"show": 26,
+"r": [
+{
+"t": "upg",
+"id": "horde_beginnerLuck",
+"x": "prestige upgrade"
+},
+{
+"t": "sigil",
+"id": "toughness",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 27,
+"show": 27,
+"r": [
+{
+"t": "equip",
+"id": "wizardHat",
+"x": "can drop"
+}
+]
+},
+{
+"need": 28,
+"show": 28,
+"r": [
+{
+"t": "sigil",
+"id": "strength",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 30,
+"show": 30,
+"r": [
+{
+"t": "upg",
+"id": "horde_thickSkin",
+"x": null
+},
+{
+"t": "equip",
+"id": "redStaff",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "magic",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 31,
+"show": 31,
+"r": [
+{
+"t": "upg",
+"id": "horde_balance",
+"x": "prestige upgrade"
+},
+{
+"t": "equip",
+"id": "brokenStopwatch",
+"x": "can drop"
+},
+{
+"t": "heir",
+"id": "power",
+"x": "can drop"
+}
+]
+},
+{
+"need": 31,
+"show": 30,
+"r": [
+{
+"t": "unl",
+"id": "hordeHeirlooms",
+"x": null
+}
+]
+},
+{
+"need": 32,
+"show": 32,
+"r": [
+{
+"t": "sigil",
+"id": "magicBolt",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 33,
+"show": 33,
+"r": [
+{
+"t": "equip",
+"id": "marblePillar",
+"x": "can drop"
+}
+]
+},
+{
+"need": 34,
+"show": 34,
+"r": [
+{
+"t": "sigil",
+"id": "fireball",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 35,
+"show": 35,
+"r": [
+{
+"t": "equip",
+"id": "rainbowStaff",
+"x": "can drop"
+}
+]
+},
+{
+"need": 36,
+"show": 36,
+"r": [
+{
+"t": "upg",
+"id": "horde_advancedLuck",
+"x": "prestige upgrade"
+},
+{
+"t": "sigil",
+"id": "incorporeal",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 37,
+"show": 37,
+"r": [
+{
+"t": "equip",
+"id": "toxin",
+"x": "can drop"
+}
+]
+},
+{
+"need": 38,
+"show": 38,
+"r": [
+{
+"t": "sigil",
+"id": "focus",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "equip",
+"id": "cleansingSpring",
+"x": "can drop"
+},
+{
+"t": "heir",
+"id": "fortitude",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "wisdom",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 41,
+"show": 41,
+"r": [
+{
+"t": "upg",
+"id": "horde_boneTrader",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 42,
+"show": 42,
+"r": [
+{
+"t": "upg",
+"id": "horde_purifier",
+"x": null
+},
+{
+"t": "sigil",
+"id": "sparks",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 43,
+"show": 43,
+"r": [
+{
+"t": "equip",
+"id": "toxicSword",
+"x": "can drop"
+}
+]
+},
+{
+"need": 44,
+"show": 44,
+"r": [
+{
+"t": "sigil",
+"id": "protection",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 45,
+"show": 44,
+"r": [
+{
+"t": "unl",
+"id": "hordeRaidboss",
+"x": "and 10 raid keys"
+}
+]
+},
+{
+"need": 45,
+"show": 45,
+"r": [
+{
+"t": "equip",
+"id": "luckyCharm",
+"x": "can drop"
+}
+]
+},
+{
+"need": 46,
+"show": 46,
+"r": [
+{
+"t": "upg",
+"id": "horde_soulCage",
+"x": "prestige upgrade"
+},
+{
+"t": "equip",
+"id": "mailbreaker",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "shielding",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 47,
+"show": 47,
+"r": [
+{
+"t": "equip",
+"id": "club",
+"x": "can drop"
+}
+]
+},
+{
+"need": 48,
+"show": 48,
+"r": [
+{
+"t": "upg",
+"id": "horde_stabbingGuide",
+"x": null
+},
+{
+"t": "upg",
+"id": "horde_victoryCelebration",
+"x": "prestige upgrade"
+},
+{
+"t": "sigil",
+"id": "resistance",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 49,
+"show": 49,
+"r": [
+{
+"t": "equip",
+"id": "goldenStaff",
+"x": "can drop"
+}
+]
+},
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "heir",
+"id": "wealth",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "precision",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 51,
+"show": 51,
+"r": [
+{
+"t": "upg",
+"id": "horde_offenseBook",
+"x": "prestige upgrade"
+},
+{
+"t": "equip",
+"id": "mace",
+"x": "can drop"
+}
+]
+},
+{
+"need": 52,
+"show": 52,
+"r": [
+{
+"t": "sigil",
+"id": "screaming",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 53,
+"show": 53,
+"r": [
+{
+"t": "upg",
+"id": "horde_plunderSecret",
+"x": null
+},
+{
+"t": "equip",
+"id": "scissors",
+"x": "can drop"
+}
+]
+},
+{
+"need": 54,
+"show": 54,
+"r": [
+{
+"t": "sigil",
+"id": "cure",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 55,
+"show": 55,
+"r": [
+{
+"t": "equip",
+"id": "cat",
+"x": "can drop"
+}
+]
+},
+{
+"need": 56,
+"show": 56,
+"r": [
+{
+"t": "upg",
+"id": "horde_defenseBook",
+"x": "prestige upgrade"
+},
+{
+"t": "sigil",
+"id": "sharp",
+"x": "enemies can have it"
+},
+{
+"t": "sigil",
+"id": "spitting",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 57,
+"show": 57,
+"r": [
+{
+"t": "equip",
+"id": "healthyFruit",
+"x": "can drop"
+}
+]
+},
+{
+"need": 58,
+"show": 58,
+"r": [
+{
+"t": "sigil",
+"id": "burst",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 59,
+"show": 59,
+"r": [
+{
+"t": "upg",
+"id": "horde_dodgingGuide",
+"x": null
+}
+]
+},
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "equip",
+"id": "deadBird",
+"x": "can drop"
+},
+{
+"t": "heir",
+"id": "spirit",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "resilience",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 61,
+"show": 61,
+"r": [
+{
+"t": "upg",
+"id": "horde_ashCircle",
+"x": "prestige upgrade"
+},
+{
+"t": "equip",
+"id": "shieldDissolver",
+"x": "can drop"
+}
+]
+},
+{
+"need": 62,
+"show": 62,
+"r": [
+{
+"t": "sigil",
+"id": "growing",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 63,
+"show": 63,
+"r": [
+{
+"t": "equip",
+"id": "calmingPill",
+"x": "can drop"
+}
+]
+},
+{
+"need": 64,
+"show": 64,
+"r": [
+{
+"t": "sigil",
+"id": "cold",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 65,
+"show": 65,
+"r": [
+{
+"t": "equip",
+"id": "cleansingFluid",
+"x": "can drop"
+}
+]
+},
+{
+"need": 66,
+"show": 66,
+"r": [
+{
+"t": "upg",
+"id": "horde_survivalGuide",
+"x": null
+},
+{
+"t": "upg",
+"id": "horde_lastWill",
+"x": "prestige upgrade"
+},
+{
+"t": "sigil",
+"id": "angelic",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 67,
+"show": 67,
+"r": [
+{
+"t": "equip",
+"id": "forbiddenSword",
+"x": "can drop"
+}
+]
+},
+{
+"need": 68,
+"show": 68,
+"r": [
+{
+"t": "sigil",
+"id": "fury",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 69,
+"show": 69,
+"r": [
+{
+"t": "upg",
+"id": "horde_looting",
+"x": null
+}
+]
+},
+{
+"need": 70,
+"show": 70,
+"r": [
+{
+"t": "equip",
+"id": "antidote",
+"x": "can drop"
+},
+{
+"t": "heir",
+"id": "sharpsight",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "toxic",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 71,
+"show": 71,
+"r": [
+{
+"t": "upg",
+"id": "horde_candleCircle",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 73,
+"show": 73,
+"r": [
+{
+"t": "equip",
+"id": "corruptedBone",
+"x": "can drop"
+}
+]
+},
+{
+"need": 75,
+"show": 74,
+"r": [
+{
+"t": "unl",
+"id": "hordeEquipmentMastery",
+"x": null
+}
+]
+},
+{
+"need": 75,
+"show": 75,
+"r": [
+{
+"t": "equip",
+"id": "plaguebringer",
+"x": "can drop"
+}
+]
+},
+{
+"need": 76,
+"show": 76,
+"r": [
+{
+"t": "upg",
+"id": "horde_spoilsOfWar",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "horde_moreMastery",
+"x": null
+}
+]
+},
+{
+"need": 77,
+"show": 77,
+"r": [
+{
+"t": "equip",
+"id": "forbiddenShield",
+"x": "can drop"
+}
+]
+},
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "upg",
+"id": "horde_whitePaint",
+"x": null
+},
+{
+"t": "equip",
+"id": "dangerShield",
+"x": "can drop"
+},
+{
+"t": "heir",
+"id": "reaping",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "foulBreath",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 81,
+"show": 81,
+"r": [
+{
+"t": "upg",
+"id": "horde_containmentChamber",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 83,
+"show": 83,
+"r": [
+{
+"t": "equip",
+"id": "forbiddenToxin",
+"x": "can drop"
+}
+]
+},
+{
+"need": 85,
+"show": 85,
+"r": [
+{
+"t": "equip",
+"id": "glowingEye",
+"x": "can drop"
+}
+]
+},
+{
+"need": 87,
+"show": 87,
+"r": [
+{
+"t": "equip",
+"id": "experimentalVaccine",
+"x": "can drop"
+}
+]
+},
+{
+"need": 90,
+"show": 90,
+"r": [
+{
+"t": "equip",
+"id": "glasses",
+"x": "can drop"
+},
+{
+"t": "heir",
+"id": "remembrance",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "nuke",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 91,
+"show": 91,
+"r": [
+{
+"t": "upg",
+"id": "horde_mausoleum",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 92,
+"show": 92,
+"r": [
+{
+"t": "upg",
+"id": "horde_targetDummy",
+"x": null
+}
+]
+},
+{
+"need": 93,
+"show": 93,
+"r": [
+{
+"t": "equip",
+"id": "microscope",
+"x": "can drop"
+}
+]
+},
+{
+"need": 95,
+"show": 95,
+"r": [
+{
+"t": "equip",
+"id": "moltenShield",
+"x": "can drop"
+}
+]
+},
+{
+"need": 97,
+"show": 97,
+"r": [
+{
+"t": "equip",
+"id": "cutter",
+"x": "can drop"
+}
+]
+},
+{
+"need": 98,
+"show": 98,
+"r": [
+{
+"t": "upg",
+"id": "horde_grossBag",
+"x": null
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "equip",
+"id": "book",
+"x": "can drop"
+},
+{
+"t": "heir",
+"id": "expertise",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "rainbow",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 107,
+"show": 107,
+"r": [
+{
+"t": "equip",
+"id": "chocolateMilk",
+"x": "can drop"
+}
+]
+},
+{
+"need": 110,
+"show": 110,
+"r": [
+{
+"t": "upg",
+"id": "horde_milestone",
+"x": null
+},
+{
+"t": "heir",
+"id": "holding",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "drain",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 111,
+"show": 111,
+"r": [
+{
+"t": "upg",
+"id": "horde_combatStudies",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 114,
+"show": 114,
+"r": [
+{
+"t": "equip",
+"id": "bigHammer",
+"x": "can drop"
+}
+]
+},
+{
+"need": 120,
+"show": 120,
+"r": [
+{
+"t": "upg",
+"id": "horde_combatLesson",
+"x": null
+},
+{
+"t": "heir",
+"id": "mystery",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "shocking",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 121,
+"show": 121,
+"r": [
+{
+"t": "equip",
+"id": "spookyPumpkin",
+"x": "can drop"
+}
+]
+},
+{
+"need": 125,
+"show": 125,
+"r": [
+{
+"t": "upg",
+"id": "horde_carving",
+"x": null
+}
+]
+},
+{
+"need": 128,
+"show": 128,
+"r": [
+{
+"t": "equip",
+"id": "strangeChemical",
+"x": "can drop"
+}
+]
+},
+{
+"need": 130,
+"show": 130,
+"r": [
+{
+"t": "heir",
+"id": "freezing",
+"x": "can drop"
+}
+]
+},
+{
+"need": 131,
+"show": 131,
+"r": [
+{
+"t": "upg",
+"id": "horde_boneChamber",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 135,
+"show": 135,
+"r": [
+{
+"t": "upg",
+"id": "horde_mysticalBag",
+"x": null
+},
+{
+"t": "equip",
+"id": "forbiddenHeartShield",
+"x": "can drop"
+}
+]
+},
+{
+"need": 140,
+"show": 140,
+"r": [
+{
+"t": "upg",
+"id": "horde_royalSword",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 140,
+"show": 139,
+"r": [
+{
+"t": "unl",
+"id": "hordeBrickTower",
+"x": "and 3 tower keys"
+}
+]
+},
+{
+"need": 142,
+"show": 142,
+"r": [
+{
+"t": "equip",
+"id": "cloudStaff",
+"x": "can drop"
+}
+]
+},
+{
+"need": 145,
+"show": 145,
+"r": [
+{
+"t": "upg",
+"id": "horde_unlimitedAnger",
+"x": null
+}
+]
+},
+{
+"need": 149,
+"show": 149,
+"r": [
+{
+"t": "equip",
+"id": "secretWeapon",
+"x": "can drop"
+}
+]
+},
+{
+"need": 151,
+"show": 151,
+"r": [
+{
+"t": "upg",
+"id": "horde_deepHatred",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 155,
+"show": 155,
+"r": [
+{
+"t": "upg",
+"id": "horde_strangePower",
+"x": null
+}
+]
+},
+{
+"need": 156,
+"show": 156,
+"r": [
+{
+"t": "equip",
+"id": "bomb",
+"x": "can drop"
+}
+]
+},
+{
+"need": 163,
+"show": 163,
+"r": [
+{
+"t": "equip",
+"id": "leechingStaff",
+"x": "can drop"
+}
+]
+},
+{
+"need": 165,
+"show": 165,
+"r": [
+{
+"t": "upg",
+"id": "horde_collector",
+"x": null
+}
+]
+},
+{
+"need": 170,
+"show": 169,
+"r": [
+{
+"t": "unl",
+"id": "hordeFireTower",
+"x": "and 3 tower keys"
+}
+]
+},
+{
+"need": 170,
+"show": 170,
+"r": [
+{
+"t": "equip",
+"id": "shatteredGem",
+"x": "can drop"
+}
+]
+},
+{
+"need": 171,
+"show": 171,
+"r": [
+{
+"t": "upg",
+"id": "horde_moreDummies",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 175,
+"show": 175,
+"r": [
+{
+"t": "upg",
+"id": "horde_prepareTheSacrifice",
+"x": null
+}
+]
+},
+{
+"need": 177,
+"show": 177,
+"r": [
+{
+"t": "equip",
+"id": "hourglass",
+"x": "can drop"
+}
+]
+},
+{
+"need": 184,
+"show": 184,
+"r": [
+{
+"t": "equip",
+"id": "glue",
+"x": "can drop"
+}
+]
+},
+{
+"need": 185,
+"show": 185,
+"r": [
+{
+"t": "upg",
+"id": "horde_mysticalPower",
+"x": null
+}
+]
+},
+{
+"need": 191,
+"show": 191,
+"r": [
+{
+"t": "upg",
+"id": "horde_spiritLure",
+"x": "prestige upgrade"
+},
+{
+"t": "equip",
+"id": "firework",
+"x": "can drop"
+}
+]
+},
+{
+"need": 195,
+"show": 195,
+"r": [
+{
+"t": "upg",
+"id": "horde_redPaint",
+"x": null
+}
+]
+},
+{
+"need": 198,
+"show": 198,
+"r": [
+{
+"t": "equip",
+"id": "bowTie",
+"x": "can drop"
+}
+]
+},
+{
+"need": 200,
+"show": 199,
+"r": [
+{
+"t": "unl",
+"id": "hordeIceTower",
+"x": "and 3 tower keys"
+}
+]
+},
+{
+"need": 205,
+"show": 205,
+"r": [
+{
+"t": "upg",
+"id": "horde_scalpel",
+"x": null
+},
+{
+"t": "equip",
+"id": "forbiddenStopwatch",
+"x": "can drop"
+}
+]
+},
+{
+"need": 211,
+"show": 211,
+"r": [
+{
+"t": "upg",
+"id": "horde_mysticalCondenser",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 212,
+"show": 212,
+"r": [
+{
+"t": "equip",
+"id": "mysticalAccelerator",
+"x": "can drop"
+}
+]
+},
+{
+"need": 219,
+"show": 219,
+"r": [
+{
+"t": "equip",
+"id": "blazingStaff",
+"x": "can drop"
+}
+]
+},
+{
+"need": 220,
+"show": 220,
+"r": [
+{
+"t": "upg",
+"id": "horde_pocketKnife",
+"x": null
+}
+]
+},
+{
+"need": 222,
+"show": 222,
+"r": [
+{
+"t": "equip",
+"id": "stoneplate",
+"x": "can drop"
+}
+]
+},
+{
+"need": 225,
+"show": 225,
+"r": [
+{
+"t": "sigil",
+"id": "defense",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 226,
+"show": 226,
+"r": [
+{
+"t": "equip",
+"id": "shield",
+"x": "can drop"
+}
+]
+},
+{
+"need": 233,
+"show": 233,
+"r": [
+{
+"t": "equip",
+"id": "armor",
+"x": "can drop"
+}
+]
+},
+{
+"need": 235,
+"show": 235,
+"r": [
+{
+"t": "upg",
+"id": "horde_protectiveVest",
+"x": null
+}
+]
+},
+{
+"need": 240,
+"show": 240,
+"r": [
+{
+"t": "equip",
+"id": "natureStone",
+"x": "can drop"
+}
+]
+},
+{
+"need": 241,
+"show": 241,
+"r": [
+{
+"t": "upg",
+"id": "horde_secretTraining",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 245,
+"show": 244,
+"r": [
+{
+"t": "unl",
+"id": "hordeDangerTower",
+"x": "and 3 tower keys"
+}
+]
+},
+{
+"need": 247,
+"show": 247,
+"r": [
+{
+"t": "equip",
+"id": "evergrowingVine",
+"x": "can drop"
+}
+]
+},
+{
+"need": 250,
+"show": 250,
+"r": [
+{
+"t": "upg",
+"id": "horde_luckyArtifact",
+"x": null
+}
+]
+},
+{
+"need": 254,
+"show": 254,
+"r": [
+{
+"t": "equip",
+"id": "energyDrink",
+"x": "can drop"
+}
+]
+},
+{
+"need": 261,
+"show": 261,
+"r": [
+{
+"t": "equip",
+"id": "dragonheart",
+"x": "can drop"
+}
+]
+},
+{
+"need": 268,
+"show": 268,
+"r": [
+{
+"t": "equip",
+"id": "prism",
+"x": "can drop"
+}
+]
+},
+{
+"need": 270,
+"show": 270,
+"r": [
+{
+"t": "upg",
+"id": "horde_brownPaint",
+"x": null
+}
+]
+},
+{
+"need": 271,
+"show": 271,
+"r": [
+{
+"t": "upg",
+"id": "horde_secretStorage",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 275,
+"show": 275,
+"r": [
+{
+"t": "equip",
+"id": "deathsword",
+"x": "can drop"
+},
+{
+"t": "sigil",
+"id": "executing",
+"x": "enemies can have it"
+}
+]
+},
+{
+"need": 282,
+"show": 282,
+"r": [
+{
+"t": "equip",
+"id": "needle",
+"x": "can drop"
+}
+]
+},
+{
+"need": 289,
+"show": 289,
+"r": [
+{
+"t": "equip",
+"id": "mine",
+"x": "can drop"
+}
+]
+},
+{
+"need": 290,
+"show": 290,
+"r": [
+{
+"t": "upg",
+"id": "horde_grindstone",
+"x": null
+}
+]
+},
+{
+"need": 290,
+"show": 289,
+"r": [
+{
+"t": "unl",
+"id": "hordeToxicTower",
+"x": "and 3 tower keys"
+}
+]
+},
+{
+"need": 296,
+"show": 296,
+"r": [
+{
+"t": "equip",
+"id": "maskOfJoy",
+"x": "can drop"
+}
+]
+},
+{
+"need": 301,
+"show": 301,
+"r": [
+{
+"t": "upg",
+"id": "horde_pathfinder",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 307,
+"show": 307,
+"r": [
+{
+"t": "equip",
+"id": "doubleEdgedSword",
+"x": "can drop"
+}
+]
+},
+{
+"need": 310,
+"show": 310,
+"r": [
+{
+"t": "upg",
+"id": "horde_strangeDetector",
+"x": null
+}
+]
+},
+{
+"need": 318,
+"show": 318,
+"r": [
+{
+"t": "equip",
+"id": "critCore",
+"x": "can drop"
+}
+]
+},
+{
+"need": 329,
+"show": 329,
+"r": [
+{
+"t": "equip",
+"id": "heavyGauntlet",
+"x": "can drop"
+}
+]
+},
+{
+"need": 330,
+"show": 330,
+"r": [
+{
+"t": "upg",
+"id": "horde_weaponStorage",
+"x": null
+}
+]
+},
+{
+"need": 331,
+"show": 331,
+"r": [
+{
+"t": "upg",
+"id": "horde_exoskeleton",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 340,
+"show": 340,
+"r": [
+{
+"t": "equip",
+"id": "dumbbell",
+"x": "can drop"
+}
+]
+},
+{
+"need": 350,
+"show": 350,
+"r": [
+{
+"t": "upg",
+"id": "horde_frostSpear",
+"x": null
+}
+]
+},
+{
+"need": 350,
+"show": 349,
+"r": [
+{
+"t": "unl",
+"id": "hordeForestTower",
+"x": "and 3 tower keys"
+}
+]
+},
+{
+"need": 351,
+"show": 351,
+"r": [
+{
+"t": "equip",
+"id": "essenceExtractor",
+"x": "can drop"
+}
+]
+},
+{
+"need": 361,
+"show": 361,
+"r": [
+{
+"t": "upg",
+"id": "horde_essenceCollector",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": 362,
+"show": 362,
+"r": [
+{
+"t": "equip",
+"id": "spellbook",
+"x": "can drop"
+}
+]
+},
+{
+"need": 373,
+"show": 373,
+"r": [
+{
+"t": "equip",
+"id": "forbiddenScissors",
+"x": "can drop"
+}
+]
+},
+{
+"need": 375,
+"show": 375,
+"r": [
+{
+"t": "upg",
+"id": "horde_lightningShield",
+"x": null
+}
+]
+},
+{
+"need": 384,
+"show": 384,
+"r": [
+{
+"t": "equip",
+"id": "basicSpear",
+"x": "can drop"
+}
+]
+},
+{
+"need": 395,
+"show": 395,
+"r": [
+{
+"t": "equip",
+"id": "cursedEye",
+"x": "can drop"
+}
+]
+},
+{
+"need": 400,
+"show": 400,
+"r": [
+{
+"t": "upg",
+"id": "horde_waterBubble",
+"x": null
+}
+]
+}
+]
+},
+{
+"key": "tower_brick",
+"label": "Tower floor: brick",
+"live": {
+"kind": "tower",
+"key": "brick"
+},
+"items": [
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "unl",
+"id": "hordeUpgradeRoyalArmor"
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "mult",
+"id": "hordeHealth",
+"v": 1.5
+}
+]
+},
+{
+"need": 150,
+"show": 150,
+"r": [
+{
+"t": "mult",
+"id": "currencyHordeMonsterPartCap",
+"v": 1.35
+}
+]
+},
+{
+"need": 200,
+"show": 200,
+"r": [
+{
+"t": "base",
+"id": "hordeNostalgia",
+"v": 50
+}
+]
+},
+{
+"need": 300,
+"show": 300,
+"r": [
+{
+"t": "unl",
+"id": "hordeUpgradeRoyalButcher"
+}
+]
+},
+{
+"need": 400,
+"show": 400,
+"r": [
+{
+"t": "base",
+"id": "hordeNostalgia",
+"v": 50
+}
+]
+},
+{
+"need": 500,
+"show": 500,
+"r": [
+{
+"t": "mult",
+"id": "currencyHordeBoneCap",
+"v": 1.5
+}
+]
+}
+],
+"tower": "brick"
+},
+{
+"key": "tower_fire",
+"label": "Tower floor: fire",
+"live": {
+"kind": "tower",
+"key": "fire"
+},
+"items": [
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "unl",
+"id": "hordeUpgradeRoyalStorage"
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "base",
+"id": "hordeMaxEquipment",
+"v": 1
+}
+]
+},
+{
+"need": 150,
+"show": 150,
+"r": [
+{
+"t": "mult",
+"id": "hordeAttack",
+"v": 1.5
+}
+]
+},
+{
+"need": 200,
+"show": 200,
+"r": [
+{
+"t": "base",
+"id": "currencyHordeMysticalShardCap",
+"v": 10
+}
+]
+},
+{
+"need": 300,
+"show": 300,
+"r": [
+{
+"t": "mult",
+"id": "currencyHordeBoneCap",
+"v": 1.5
+}
+]
+},
+{
+"need": 400,
+"show": 400,
+"r": [
+{
+"t": "mult",
+"id": "currencyHordeMonsterPartCap",
+"v": 1.35
+}
+]
+}
+],
+"tower": "fire"
+},
+{
+"key": "tower_ice",
+"label": "Tower floor: ice",
+"live": {
+"kind": "tower",
+"key": "ice"
+},
+"items": [
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "mult",
+"id": "currencyHordeBoneGain",
+"v": 1.5
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "unl",
+"id": "hordeUpgradeRoyalCrypt"
+}
+]
+},
+{
+"need": 150,
+"show": 150,
+"r": [
+{
+"t": "mult",
+"id": "currencyHordeSoulCorruptedGain",
+"v": 1.2
+}
+]
+},
+{
+"need": 200,
+"show": 200,
+"r": [
+{
+"t": "base",
+"id": "hordeMaxSacrifice",
+"v": 1
+}
+]
+},
+{
+"need": 300,
+"show": 300,
+"r": [
+{
+"t": "mult",
+"id": "hordeHealth",
+"v": 1.5
+}
+]
+}
+],
+"tower": "ice"
+},
+{
+"key": "tower_danger",
+"label": "Tower floor: danger",
+"live": {
+"kind": "tower",
+"key": "danger"
+},
+"items": [
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "unl",
+"id": "hordeUpgradeRoyalSecret"
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "mult",
+"id": "hordeAttack",
+"v": 1.5
+}
+]
+},
+{
+"need": 150,
+"show": 150,
+"r": [
+{
+"t": "base",
+"id": "currencyHordeMysticalShardCap",
+"v": 10
+}
+]
+},
+{
+"need": 200,
+"show": 200,
+"r": [
+{
+"t": "mult",
+"id": "hordeAttack",
+"v": 1.5
+}
+]
+},
+{
+"need": 300,
+"show": 300,
+"r": [
+{
+"t": "base",
+"id": "currencyHordeMysticalShardCap",
+"v": 10
+}
+]
+}
+],
+"tower": "danger"
+},
+{
+"key": "tower_toxic",
+"label": "Tower floor: toxic",
+"live": {
+"kind": "tower",
+"key": "toxic"
+},
+"items": [
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "mult",
+"id": "hordeHealth",
+"v": 1.5
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "base",
+"id": "hordeMaxSacrifice",
+"v": 1
+}
+]
+},
+{
+"need": 150,
+"show": 150,
+"r": [
+{
+"t": "base",
+"id": "currencyHordeMysticalShardCap",
+"v": 10
+}
+]
+},
+{
+"need": 200,
+"show": 200,
+"r": [
+{
+"t": "mult",
+"id": "hordeAttack",
+"v": 1.5
+}
+]
+}
+],
+"tower": "toxic"
+},
+{
+"key": "tower_forest",
+"label": "Tower floor: forest",
+"live": {
+"kind": "tower",
+"key": "forest"
+},
+"items": [
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "unl",
+"id": "hordeUpgradeRoyalBlessing"
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "base",
+"id": "currencyHordeMysticalShardCap",
+"v": 10
+}
+]
+}
+],
+"tower": "forest"
+},
+{
+"key": "upgLevels",
+"label": "Upgrade and building levels",
+"live": {
+"kind": "upgLevel"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"upg": "horde_purifier",
+"r": [
+{
+"t": "unl",
+"id": "hordeCorruptedFlesh"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "horde_royalBlessing",
+"r": [
+{
+"t": "unl",
+"id": "hordeEquipmentBlessedSword"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "horde_royalBlessing",
+"r": [
+{
+"t": "unl",
+"id": "hordeEquipmentBlessedArmor"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "horde_royalBlessing",
+"r": [
+{
+"t": "unl",
+"id": "hordeEquipmentBlessedBow"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "horde_prepareTheSacrifice",
+"r": [
+{
+"t": "unl",
+"id": "hordeSacrifice"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "horde_royalBlessing",
+"r": [
+{
+"t": "unl",
+"id": "hordeEquipmentBlessedFlame"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "horde_royalBlessing",
+"r": [
+{
+"t": "unl",
+"id": "hordeEquipmentBlessedWater"
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"upg": "horde_royalBlessing",
+"r": [
+{
+"t": "unl",
+"id": "hordeEquipmentBlessedShield"
+}
+]
+}
+]
+},
+{
+"key": "opens",
+"label": "What opens upgrades",
+"live": {
+"kind": "opens"
+},
+"items": [
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "hordeCorruptedFlesh"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_cleansingRitual",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "hordeUpgradeRoyalArmor"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_royalArmor",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "hordeUpgradeRoyalStorage"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_royalStorage",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "hordeUpgradeRoyalButcher"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_royalButcher",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "hordeUpgradeRoyalCrypt"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_royalCrypt",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "hordeUpgradeRoyalSecret"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_royalSecret",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "hordeUpgradeRoyalBlessing"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_royalBlessing",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "hordeClassesSubfeature"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_precision",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "horde_resolve",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "horde_moreBlood",
+"x": "gem upgrade"
+},
+{
+"t": "upg",
+"id": "horde_moreCourage",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "horde_monsterPart",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_moreMonsterParts",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "power"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientPower",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "fortitude"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientFortitude",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "wealth"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientWealth",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "spirit"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientSpirit",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "sharpsight"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientSharpsight",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "reaping"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientReaping",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "remembrance"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientRemembrance",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "holding"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientHolding",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "expertise"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientExpertise",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "mystery"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientMystery",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "heir",
+"id": "freezing"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_ancientFreezing",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "hordeMonsterToothWarzone"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "horde_moreMonsterTeeth",
+"x": "gem upgrade"
+}
+]
+}
+]
+},
+{
+"key": "books",
+"label": "This part of your Global level",
+"live": {
+"kind": "glPart",
+"key": "horde_0"
+},
+"items": [
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "book",
+"id": "horde_attack",
+"x": "School book shows up"
+},
+{
+"t": "book",
+"id": "horde_health",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "book",
+"id": "horde_boneGain",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "book",
+"id": "horde_boneCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "book",
+"id": "horde_itemChance",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "book",
+"id": "horde_monsterPartCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 120,
+"show": 120,
+"r": [
+{
+"t": "book",
+"id": "horde_corruptedFleshGain",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 150,
+"show": 150,
+"r": [
+{
+"t": "book",
+"id": "horde_shardChance",
+"x": "School book shows up"
+}
+]
+}
+]
+}
+]
+},
+"horde.1": {
+"tracks": [
+{
+"key": "custom_hordeBattlepass",
+"label": "Battle pass level",
+"live": {
+"kind": "bp"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"r": [
+{
+"t": "upg",
+"id": "horde_darkAttack",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"r": [
+{
+"t": "unl",
+"id": "hordeClassArcher"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"r": [
+{
+"t": "upg",
+"id": "horde_darkHealth",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"r": [
+{
+"t": "unl",
+"id": "hordeClassMage"
+}
+]
+},
+{
+"need": 7,
+"show": 7,
+"r": [
+{
+"t": "upg",
+"id": "horde_determination",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 8,
+"show": 8,
+"r": [
+{
+"t": "upg",
+"id": "horde_harvest",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"r": [
+{
+"t": "upg",
+"id": "horde_education",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 12,
+"show": 12,
+"r": [
+{
+"t": "upg",
+"id": "horde_bloodChamber",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 14,
+"show": 14,
+"r": [
+{
+"t": "upg",
+"id": "horde_protectiveShell",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 15,
+"show": 15,
+"r": [
+{
+"t": "unl",
+"id": "hordeClassKnight"
+}
+]
+},
+{
+"need": 16,
+"show": 16,
+"r": [
+{
+"t": "upg",
+"id": "horde_stoneSkin",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 18,
+"show": 18,
+"r": [
+{
+"t": "upg",
+"id": "horde_bloodStorage",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "upg",
+"id": "horde_university",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 22,
+"show": 22,
+"r": [
+{
+"t": "upg",
+"id": "horde_secondChance",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 24,
+"show": 24,
+"r": [
+{
+"t": "upg",
+"id": "horde_darkMilestone",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "base",
+"id": "hordeAutocast",
+"v": 1
+}
+]
+},
+{
+"need": 27,
+"show": 27,
+"r": [
+{
+"t": "upg",
+"id": "horde_discovery",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 30,
+"show": 30,
+"r": [
+{
+"t": "mult",
+"id": "hordeHeirloomAmount",
+"v": 2
+}
+]
+},
+{
+"need": 31,
+"show": 31,
+"r": [
+{
+"t": "upg",
+"id": "horde_endlessAnger",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 33,
+"show": 33,
+"r": [
+{
+"t": "upg",
+"id": "horde_innerFocus",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 35,
+"show": 35,
+"r": [
+{
+"t": "unl",
+"id": "hordeClassPirate"
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "base",
+"id": "hordeSkillPointsPerLevel",
+"v": 1
+}
+]
+},
+{
+"need": 42,
+"show": 42,
+"r": [
+{
+"t": "upg",
+"id": "horde_fistFight",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 45,
+"show": 45,
+"r": [
+{
+"t": "upg",
+"id": "horde_purge",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "base",
+"id": "hordeMaxTrinkets",
+"v": 1
+}
+]
+},
+{
+"need": 53,
+"show": 53,
+"r": [
+{
+"t": "upg",
+"id": "horde_defensiveStance",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 55,
+"show": 55,
+"r": [
+{
+"t": "upg",
+"id": "horde_syringe",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "mult",
+"id": "hordeShardChance",
+"v": 3
+}
+]
+},
+{
+"need": 65,
+"show": 65,
+"r": [
+{
+"t": "upg",
+"id": "horde_chaosCrate",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 66,
+"show": 66,
+"r": [
+{
+"t": "upg",
+"id": "horde_bloodRitual",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 70,
+"show": 70,
+"r": [
+{
+"t": "unl",
+"id": "hordeClassAssassin"
+}
+]
+},
+{
+"need": 75,
+"show": 75,
+"r": [
+{
+"t": "base",
+"id": "hordeMaxEquipment",
+"v": 1
+}
+]
+},
+{
+"need": 77,
+"show": 77,
+"r": [
+{
+"t": "upg",
+"id": "horde_darkDummy",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "base",
+"id": "hordeSkillPointsPerLevel",
+"v": 1
+}
+]
+},
+{
+"need": 85,
+"show": 85,
+"r": [
+{
+"t": "upg",
+"id": "horde_limitBreak",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 90,
+"show": 90,
+"r": [
+{
+"t": "upg",
+"id": "horde_banishingRitual",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 95,
+"show": 95,
+"r": [
+{
+"t": "mult",
+"id": "hordeHeirloomEffect",
+"v": 1.2
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "unl",
+"id": "hordeMonsterToothWarzone"
+}
+]
+},
+{
+"need": 105,
+"show": 105,
+"r": [
+{
+"t": "upg",
+"id": "horde_toothSpear",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 110,
+"show": 110,
+"r": [
+{
+"t": "mult",
+"id": "hordeTrinketGain",
+"v": 1.5
+}
+]
+},
+{
+"need": 111,
+"show": 111,
+"r": [
+{
+"t": "upg",
+"id": "horde_toothNecklace",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 113,
+"show": 113,
+"r": [
+{
+"t": "upg",
+"id": "horde_headhunter",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 115,
+"show": 115,
+"r": [
+{
+"t": "upg",
+"id": "horde_darkShield",
+"x": null
+},
+{
+"t": "text",
+"x": "one more battle pass upgrade slot"
+}
+]
+},
+{
+"need": 120,
+"show": 120,
+"r": [
+{
+"t": "unl",
+"id": "hordeClassCultist"
+}
+]
+},
+{
+"need": 125,
+"show": 125,
+"r": [
+{
+"t": "unl",
+"id": "hordeMonsterToothMonkeyJungle"
+}
+]
+},
+{
+"need": 130,
+"show": 130,
+"r": [
+{
+"t": "upg",
+"id": "horde_templeExploration",
+"x": "prestige upgrade"
+},
+{
+"t": "text",
+"x": "one more battle pass prestige upgrade slot"
+}
+]
+},
+{
+"need": 160,
+"show": 160,
+"r": [
+{
+"t": "base",
+"id": "hordeSkillPointsPerLevel",
+"v": 1
+}
+]
+},
+{
+"need": 175,
+"show": 175,
+"r": [
+{
+"t": "unl",
+"id": "hordeMonsterToothLoveIsland"
+}
+]
+}
+],
+"note": "Every other level gives, in turn: \u00d71.3 Horde attack and health, \u00d71.4 bone and blood gain, \u00d71.2 corrupted soul and courage gain (each step multiplies the one before)."
+},
+{
+"key": "areas",
+"label": "Horde Classes areas: final bosses",
+"live": {
+"kind": "areas"
+},
+"items": [
+{
+"need": null,
+"show": "warzone",
+"area": "warzone",
+"zone": "boss_1",
+"r": [
+{
+"t": "unl",
+"id": "hordeAreaMonkeyJungle",
+"x": "beat the final boss of warzone"
+}
+]
+},
+{
+"need": null,
+"show": "monkeyJungle",
+"area": "monkeyJungle",
+"zone": "boss_1",
+"r": [
+{
+"t": "unl",
+"id": "hordeAreaLoveIsland",
+"x": "beat the final boss of monkeyJungle"
+}
+]
+},
+{
+"need": null,
+"show": "loveIsland",
+"area": "loveIsland",
+"zone": "boss_1",
+"r": [
+{
+"t": "unl",
+"id": "hordeEndOfContent",
+"x": "beat the final boss of loveIsland"
+}
+]
+}
+]
+},
+{
+"key": "books",
+"label": "This part of your Global level",
+"live": {
+"kind": "glPart",
+"key": "horde_1"
+},
+"items": [
+{
+"need": 10,
+"show": 10,
+"r": [
+{
+"t": "book",
+"id": "horde_attack2",
+"x": "School book shows up"
+},
+{
+"t": "book",
+"id": "horde_health2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "book",
+"id": "horde_bloodGain",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 30,
+"show": 30,
+"r": [
+{
+"t": "book",
+"id": "horde_bloodCap",
+"x": "School book shows up"
+}
+]
+}
+]
+}
+],
+"unobtainable": [
+{
+"unl": "hordeClassShaman",
+"id": "class:shaman"
+},
+{
+"unl": "hordeClassUndead",
+"id": "class:undead"
+},
+{
+"unl": "hordeClassScholar",
+"id": "class:scholar"
+}
+]
+},
+"farm.0": {
+"tracks": [
+{
+"key": "farm_seedBox",
+"label": "Seed box level",
+"live": {
+"kind": "upgBest",
+"key": "farm_seedBox"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"r": [
+{
+"t": "upg",
+"id": "farm_fertility",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_overgrowth",
+"x": null
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"r": [
+{
+"t": "upg",
+"id": "farm_expansion",
+"x": null
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"r": [
+{
+"t": "upg",
+"id": "farm_gardenGnome",
+"x": null
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"r": [
+{
+"t": "upg",
+"id": "farm_learning",
+"x": null
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"r": [
+{
+"t": "upg",
+"id": "farm_groundSeeds",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_roastedSeeds",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_rainBarrel",
+"x": null
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"r": [
+{
+"t": "upg",
+"id": "farm_smallCrate",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_sprinkler",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_hayBales",
+"x": null
+}
+]
+},
+{
+"need": 7,
+"show": 7,
+"r": [
+{
+"t": "upg",
+"id": "farm_magnifyingGlass",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_scarecrow",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_anthill",
+"x": null
+}
+]
+},
+{
+"need": 8,
+"show": 8,
+"r": [
+{
+"t": "upg",
+"id": "farm_bugPowder",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_shed",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_gutter",
+"x": null
+}
+]
+},
+{
+"need": 9,
+"show": 9,
+"r": [
+{
+"t": "upg",
+"id": "farm_lectern",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_pheromones",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_perfume",
+"x": null
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"r": [
+{
+"t": "upg",
+"id": "farm_mediumCrate",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_stompedSeeds",
+"x": null
+}
+]
+},
+{
+"need": 11,
+"show": 11,
+"r": [
+{
+"t": "upg",
+"id": "farm_insectParadise",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_goldenTools",
+"x": null
+}
+]
+},
+{
+"need": 12,
+"show": 12,
+"r": [
+{
+"t": "upg",
+"id": "farm_butterflyWings",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_fertileGround",
+"x": null
+}
+]
+},
+{
+"need": 13,
+"show": 13,
+"r": [
+{
+"t": "upg",
+"id": "farm_pinwheel",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_pileOfPlants",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_compostBin",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_mysticGround",
+"x": null
+}
+]
+},
+{
+"need": 14,
+"show": 14,
+"r": [
+{
+"t": "upg",
+"id": "farm_fertilizerBag",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_bigCrate",
+"x": null
+}
+]
+},
+{
+"need": 15,
+"show": 15,
+"r": [
+{
+"t": "upg",
+"id": "farm_artificialWebs",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_studyInsects",
+"x": null
+}
+]
+},
+{
+"need": 16,
+"show": 16,
+"r": [
+{
+"t": "upg",
+"id": "farm_beehive",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_potOfSand",
+"x": null
+}
+]
+},
+{
+"need": 17,
+"show": 17,
+"r": [
+{
+"t": "upg",
+"id": "farm_darkCorner",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_carrotCake",
+"x": null
+}
+]
+},
+{
+"need": 18,
+"show": 18,
+"r": [
+{
+"t": "upg",
+"id": "farm_flag",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_honeyJar",
+"x": null
+}
+]
+},
+{
+"need": 19,
+"show": 19,
+"r": [
+{
+"t": "upg",
+"id": "farm_wormBait",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_hayStorage",
+"x": null
+}
+]
+},
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "upg",
+"id": "farm_shinySoil",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_fieldBlessing",
+"x": null
+}
+]
+},
+{
+"need": 21,
+"show": 21,
+"r": [
+{
+"t": "upg",
+"id": "farm_bigFertilizerBag",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_smellyMud",
+"x": null
+}
+]
+},
+{
+"need": 22,
+"show": 22,
+"r": [
+{
+"t": "upg",
+"id": "farm_openSesame",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_prettyFlowerPot",
+"x": null
+}
+]
+},
+{
+"need": 23,
+"show": 23,
+"r": [
+{
+"t": "upg",
+"id": "farm_flowerPainting",
+"x": null
+}
+]
+},
+{
+"need": 24,
+"show": 24,
+"r": [
+{
+"t": "upg",
+"id": "farm_plantEncyclopedia",
+"x": null
+}
+]
+},
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "upg",
+"id": "farm_smallSeedBag",
+"x": null
+}
+]
+},
+{
+"need": 26,
+"show": 26,
+"r": [
+{
+"t": "upg",
+"id": "farm_crateOfGrain",
+"x": null
+}
+]
+},
+{
+"need": 27,
+"show": 27,
+"r": [
+{
+"t": "upg",
+"id": "farm_crateOfFlowers",
+"x": null
+}
+]
+},
+{
+"need": 28,
+"show": 28,
+"r": [
+{
+"t": "upg",
+"id": "farm_crateOfVegetables",
+"x": null
+}
+]
+},
+{
+"need": 29,
+"show": 29,
+"r": [
+{
+"t": "upg",
+"id": "farm_crateOfBerries",
+"x": null
+}
+]
+},
+{
+"need": 30,
+"show": 30,
+"r": [
+{
+"t": "upg",
+"id": "farm_ancientFlowerPot",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_trailOfSlime",
+"x": null
+}
+]
+},
+{
+"need": 31,
+"show": 31,
+"r": [
+{
+"t": "upg",
+"id": "farm_bucketOfSnails",
+"x": null
+}
+]
+}
+]
+},
+{
+"key": "cropLevel",
+"label": "Highest crop level",
+"live": {
+"kind": "cropMax"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"r": [
+{
+"t": "unl",
+"id": "farmGeneLevel1"
+},
+{
+"t": "gene",
+"id": "yield",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "gold",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "exp",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "rareDrop",
+"x": "gene unlocks"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"r": [
+{
+"t": "unl",
+"id": "farmGeneLevel5"
+},
+{
+"t": "gene",
+"id": "grow",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "overgrow",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "mutate",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "grass",
+"x": "gene unlocks"
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"r": [
+{
+"t": "unl",
+"id": "farmGeneLevel10"
+},
+{
+"t": "gene",
+"id": "dna",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "gnome",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "lonely",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "fertile",
+"x": "gene unlocks"
+}
+]
+},
+{
+"need": 15,
+"show": 15,
+"r": [
+{
+"t": "unl",
+"id": "farmGeneLevel15"
+},
+{
+"t": "gene",
+"id": "mystery",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "conversion",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "prestige",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "rareDropChance",
+"x": "gene unlocks"
+}
+]
+},
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "unl",
+"id": "farmGeneLevel20"
+},
+{
+"t": "gene",
+"id": "lucky",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "finalize",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "selfless",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "unyielding",
+"x": "gene unlocks"
+}
+]
+},
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "unl",
+"id": "farmGeneLevel25"
+},
+{
+"t": "gene",
+"id": "teamwork",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "hunter",
+"x": "gene unlocks"
+},
+{
+"t": "gene",
+"id": "patient",
+"x": "gene unlocks"
+}
+]
+}
+]
+},
+{
+"key": "farmFirst",
+"label": "First time you get\u2026",
+"live": {
+"kind": "flags"
+},
+"items": [
+{
+"need": null,
+"show": "first Ladybug",
+"r": [
+{
+"t": "unl",
+"id": "farmAdvancedCardPack",
+"x": "gain {{cur:farm_ladybug}} once",
+"flag": "farmAdvancedCardPack"
+}
+]
+},
+{
+"need": null,
+"show": "first Bee",
+"r": [
+{
+"t": "unl",
+"id": "farmLuxuryCardPack",
+"x": "gain {{cur:farm_bee}} once",
+"flag": "farmLuxuryCardPack"
+}
+]
+},
+{
+"need": null,
+"show": "first Small seed",
+"r": [
+{
+"t": "unl",
+"id": "farmSeedCardPack",
+"x": "gain {{cur:farm_smallSeed}} once",
+"flag": "farmSeedCardPack"
+}
+]
+},
+{
+"need": null,
+"show": "Golden rose level 1",
+"r": [
+{
+"t": "unl",
+"id": "farmPowerCardPack",
+"x": "{{crop:goldenRose}} reaches level 1",
+"flag": "farmPowerCardPack"
+}
+]
+}
+]
+},
+{
+"key": "upgLevels",
+"label": "Upgrade and building levels",
+"live": {
+"kind": "upgLevel"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "blueberry"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_expansion",
+"r": [
+{
+"t": "text",
+"x": "one more farm field tile"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_gardenGnome",
+"r": [
+{
+"t": "fbuild",
+"id": "gardenGnome"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_gardenGnome",
+"r": [
+{
+"t": "unl",
+"id": "farmDisableEarlyGame"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_learning",
+"r": [
+{
+"t": "unl",
+"id": "farmCropExp"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_wateringCan",
+"r": [
+{
+"t": "unl",
+"id": "farmCare"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_manure",
+"r": [
+{
+"t": "unl",
+"id": "farmFertilizer"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_seedBag",
+"r": [
+{
+"t": "crop",
+"id": "fern"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_seedBag",
+"r": [
+{
+"t": "crop",
+"id": "reed"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_seedBag",
+"r": [
+{
+"t": "crop",
+"id": "wildflower"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_sprinkler",
+"r": [
+{
+"t": "fbuild",
+"id": "sprinkler"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_lectern",
+"r": [
+{
+"t": "fbuild",
+"id": "lectern"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_pinwheel",
+"r": [
+{
+"t": "fbuild",
+"id": "pinwheel"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_fertilizerBag",
+"r": [
+{
+"t": "cons",
+"id": "farm_weedKiller"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_fertilizerBag",
+"r": [
+{
+"t": "cons",
+"id": "farm_turboGrow"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_fertilizerBag",
+"r": [
+{
+"t": "cons",
+"id": "farm_premium"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_fertilizerBag",
+"r": [
+{
+"t": "cons",
+"id": "farm_supplementsL"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_potOfSand",
+"r": [
+{
+"t": "crop",
+"id": "cactus"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_flag",
+"r": [
+{
+"t": "fbuild",
+"id": "flag"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_bigFertilizerBag",
+"r": [
+{
+"t": "cons",
+"id": "farm_analyzing"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_bigFertilizerBag",
+"r": [
+{
+"t": "cons",
+"id": "farm_superJuicy"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_bigFertilizerBag",
+"r": [
+{
+"t": "cons",
+"id": "farm_pellets"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_bigFertilizerBag",
+"r": [
+{
+"t": "cons",
+"id": "farm_supplementsXL"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_prettyFlowerPot",
+"r": [
+{
+"t": "crop",
+"id": "cress"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_ancientFlowerPot",
+"r": [
+{
+"t": "crop",
+"id": "ancientFern"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_premiumGardenGnome",
+"r": [
+{
+"t": "fbuild",
+"id": "gardenGnome"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_premiumSprinkler",
+"r": [
+{
+"t": "fbuild",
+"id": "sprinkler"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_premiumLectern",
+"r": [
+{
+"t": "fbuild",
+"id": "lectern"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_premiumPinwheel",
+"r": [
+{
+"t": "fbuild",
+"id": "pinwheel"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "farm_premiumFlag",
+"r": [
+{
+"t": "fbuild",
+"id": "flag"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "wheat"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "tulip"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "potato"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "raspberry"
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "barley"
+}
+]
+},
+{
+"need": 7,
+"show": 7,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "dandelion"
+}
+]
+},
+{
+"need": 8,
+"show": 8,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "corn"
+}
+]
+},
+{
+"need": 9,
+"show": 9,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "watermelon"
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "rice"
+}
+]
+},
+{
+"need": 11,
+"show": 11,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "rose"
+}
+]
+},
+{
+"need": 12,
+"show": 12,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "leek"
+}
+]
+},
+{
+"need": 13,
+"show": 13,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "honeymelon"
+}
+]
+},
+{
+"need": 14,
+"show": 14,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "rye"
+}
+]
+},
+{
+"need": 15,
+"show": 15,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "daisy"
+}
+]
+},
+{
+"need": 16,
+"show": 16,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "cucumber"
+}
+]
+},
+{
+"need": 17,
+"show": 17,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "grapes"
+}
+]
+},
+{
+"need": 18,
+"show": 18,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "hops"
+}
+]
+},
+{
+"need": 19,
+"show": 19,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "violet"
+}
+]
+},
+{
+"need": 20,
+"show": 20,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "sweetPotato"
+}
+]
+},
+{
+"need": 21,
+"show": 21,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "strawberry"
+}
+]
+},
+{
+"need": 22,
+"show": 22,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "sesame"
+}
+]
+},
+{
+"need": 23,
+"show": 23,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "sunflower"
+}
+]
+},
+{
+"need": 24,
+"show": 24,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "spinach"
+}
+]
+},
+{
+"need": 25,
+"show": 25,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "currant"
+}
+]
+},
+{
+"need": 26,
+"show": 26,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "redwheat"
+}
+]
+},
+{
+"need": 27,
+"show": 27,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "poppy"
+}
+]
+},
+{
+"need": 28,
+"show": 28,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "pumpkin"
+}
+]
+},
+{
+"need": 29,
+"show": 29,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "blackberry"
+}
+]
+},
+{
+"need": 30,
+"show": 30,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "millet"
+}
+]
+},
+{
+"need": 31,
+"show": 31,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "petunia"
+}
+]
+},
+{
+"need": 32,
+"show": 32,
+"upg": "farm_seedBox",
+"r": [
+{
+"t": "crop",
+"id": "chili"
+}
+]
+}
+]
+},
+{
+"key": "opens",
+"label": "What opens upgrades",
+"live": {
+"kind": "opens"
+},
+"items": [
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "farm_learning",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "farm_wateringCan",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_manure",
+"x": null
+},
+{
+"t": "upg",
+"id": "farm_seedBag",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "farm_seedBox",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "farm_biggerBerries",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "farm_seedBox",
+"need": 2
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "farm_biggerGrain",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "farm_seedBox",
+"need": 3
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "farm_biggerFlowers",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "farmCropExp"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "farm_moreExperience",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "farm_gardenGnome",
+"need": 1,
+"each": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "farm_premiumGardenGnome",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "farm_sprinkler",
+"need": 1,
+"each": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "farm_premiumSprinkler",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "farm_lectern",
+"need": 1,
+"each": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "farm_premiumLectern",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "farm_pinwheel",
+"need": 1,
+"each": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "farm_premiumPinwheel",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "farm_flag",
+"need": 1,
+"each": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "farm_premiumFlag",
+"x": "gem upgrade"
+}
+]
+}
+]
+},
+{
+"key": "books",
+"label": "This part of your Global level",
+"live": {
+"kind": "glPart",
+"key": "farm_0"
+},
+"items": [
+{
+"need": 10,
+"show": 10,
+"r": [
+{
+"t": "book",
+"id": "farm_vegetableGain",
+"x": "School book shows up"
+},
+{
+"t": "book",
+"id": "farm_berryGain",
+"x": "School book shows up"
+},
+{
+"t": "book",
+"id": "farm_grainGain",
+"x": "School book shows up"
+},
+{
+"t": "book",
+"id": "farm_flowerGain",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 30,
+"show": 30,
+"r": [
+{
+"t": "book",
+"id": "farm_grassCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "book",
+"id": "farm_seedHullCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "book",
+"id": "farm_bugCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "book",
+"id": "farm_petalCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 140,
+"show": 140,
+"r": [
+{
+"t": "book",
+"id": "farm_butterflyCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 180,
+"show": 180,
+"r": [
+{
+"t": "book",
+"id": "farm_ladybugCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 220,
+"show": 220,
+"r": [
+{
+"t": "book",
+"id": "farm_spiderCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 260,
+"show": 260,
+"r": [
+{
+"t": "book",
+"id": "farm_beeCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 320,
+"show": 320,
+"r": [
+{
+"t": "book",
+"id": "farm_smallSeedCap",
+"x": "School book shows up"
+}
+]
+}
+]
+}
+]
+},
+"gallery.0": {
+"tracks": [
+{
+"key": "galleryFirst",
+"label": "First time you\u2026",
+"live": {
+"kind": "flags"
+},
+"items": [
+{
+"need": null,
+"show": "first teal",
+"r": [
+{
+"t": "unl",
+"id": "galleryAdvancedCardPack",
+"x": "convert to {{cur:gallery_teal}} once",
+"flag": "galleryAdvancedCardPack"
+}
+]
+}
+]
+},
+{
+"key": "upgLevels",
+"label": "Upgrade and building levels",
+"live": {
+"kind": "upgLevel"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"upg": "gallery_recycling",
+"r": [
+{
+"t": "unl",
+"id": "galleryConversion"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "gallery_epiphany",
+"r": [
+{
+"t": "unl",
+"id": "galleryInspiration"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "gallery_auctionHouse",
+"r": [
+{
+"t": "unl",
+"id": "galleryAuction"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "gallery_paintDrumStorage",
+"r": [
+{
+"t": "unl",
+"id": "galleryDrums"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "gallery_emptyCanvas",
+"r": [
+{
+"t": "unl",
+"id": "galleryCanvas"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "gallery_creativity",
+"r": [
+{
+"t": "shape",
+"id": "bomb"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "carvePumpkins"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "unl",
+"id": "galleryShape"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "cons",
+"id": "gallery_surpriseParty"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "gallery_biggerShapes",
+"r": [
+{
+"t": "cons",
+"id": "gallery_surpriseParty"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "gallery_creativity",
+"r": [
+{
+"t": "shape",
+"id": "dice"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "makeLemonade"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "shape",
+"id": "rectangle"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "gallery_creativity",
+"r": [
+{
+"t": "shape",
+"id": "accelerator"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "growATree"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "shape",
+"id": "triangle"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "gallery_creativity",
+"r": [
+{
+"t": "shape",
+"id": "sparkles"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "drawOcean"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "shape",
+"id": "star"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "gallery_creativity",
+"r": [
+{
+"t": "shape",
+"id": "hourglass"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "makeWine"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "shape",
+"id": "ellipse"
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"upg": "gallery_creativity",
+"r": [
+{
+"t": "shape",
+"id": "chest"
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "harvestOranges"
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "shape",
+"id": "heart"
+}
+]
+},
+{
+"need": 7,
+"show": 7,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "pulverizeGold"
+}
+]
+},
+{
+"need": 7,
+"show": 7,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "shape",
+"id": "square"
+}
+]
+},
+{
+"need": 8,
+"show": 8,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "cutGrass"
+}
+]
+},
+{
+"need": 8,
+"show": 8,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "shape",
+"id": "octagon"
+}
+]
+},
+{
+"need": 9,
+"show": 9,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "shapeClay"
+}
+]
+},
+{
+"need": 9,
+"show": 9,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "shape",
+"id": "pentagon"
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "lookAtTheSky"
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"upg": "gallery_shapes",
+"r": [
+{
+"t": "shape",
+"id": "hexagon"
+}
+]
+},
+{
+"need": 11,
+"show": 11,
+"upg": "gallery_rainbowJar",
+"r": [
+{
+"t": "idea",
+"id": "chewBubblegum"
+}
+]
+}
+]
+},
+{
+"key": "opens",
+"label": "What opens upgrades",
+"live": {
+"kind": "opens"
+},
+"items": [
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_red",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_redPower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_redConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_filters",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_orange",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_orangePower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_epiphany",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_trashCan",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_orangeConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_brush",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_auctionHouse",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_redCrayon",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_orange",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_redLuck",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_yellow",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_yellowPower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_yellowConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_paintDrumStorage",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_orangeCrayon",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_shapes",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_yellow",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_orangeLuck",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_green",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_greenPower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_greenConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_yellowCrayon",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_inspiringBooks",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_green",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_yellowLuck",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_redRage",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_expressDelivery",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_orangeCrate",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_blue",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_bluePower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_blueConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_greenCrayon",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_sortingSystem",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_redTruck",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_blue",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_greenLuck",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_yellowCrate",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_purple",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_purplePower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_purpleConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_blueCrayon",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_orangeTruck",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_investment",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_purple",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_blueLuck",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_greenCrate",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_deep-orange",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_deepOrangePower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_deepOrangeConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_emptyCanvas",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_purpleCrayon",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_yellowTruck",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_deep-orange",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_purpleLuck",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_blueCrate",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryCanvas"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_linen",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_artClass",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_preparation",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_prettyCanvas",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_amber",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_amberPower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_amberConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_deepOrangeCrayon",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_greenTruck",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_amber",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_deepOrangeLuck",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_purpleCrate",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_light-green",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_lightGreenPower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_lightGreenConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_amberCrayon",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_truckConvoy",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_light-green",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_amberLuck",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_teal",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_tealPower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_tealConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_lightGreenCrayon",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_teal",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_lightGreenLuck",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_light-blue",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_lightBluePower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_lightBlueConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_tealCrayon",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_light-blue",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_tealLuck",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_pink",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_pinkPower",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_pinkConversion",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_lightBlueCrayon",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+},
+{
+"k": "stat",
+"id": "gallery_pink",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_lightBlueLuck",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "shape",
+"id": "rectangle"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_bigRectangle",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_wellDrawnRectangle",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "shape",
+"id": "triangle"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_creativity",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_wellDrawnTriangle",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "shape",
+"id": "star"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_luckyStar",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_wellDrawnStar",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "shape",
+"id": "ellipse"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_bigEllipse",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_wellDrawnEllipse",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "shape",
+"id": "heart"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_bigHeart",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_wellDrawnHeart",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "shape",
+"id": "square"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_bigSquare",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_wellDrawnSquare",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "shape",
+"id": "octagon"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_bigOctagon",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_wellDrawnOctagon",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "shape",
+"id": "pentagon"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_bigPentagon",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_wellDrawnPentagon",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "shape",
+"id": "hexagon"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_bigHexagon",
+"x": null
+},
+{
+"t": "upg",
+"id": "gallery_wellDrawnHexagon",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryDrums"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_forklift",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "gallery_redCrate",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryShape"
+},
+{
+"k": "stat",
+"id": "gallery_green",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_biggerShapes",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_brown",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_pinkCrayon",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryConversion"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyConverter",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryAuction"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyCash",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "galleryShape"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyShapes",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_redDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyRed",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_orangeDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyOrange",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_yellowDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyYellow",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_greenDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyGreen",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_blueDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyBlue",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_purpleDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyPurple",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_deep-orangeDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyDeep-orange",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_amberDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyAmber",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_light-greenDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyLight-green",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_tealDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyTeal",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_light-blueDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyLight-blue",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "gallery_pinkDrum",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "gallery_prettyPink",
+"x": "gem upgrade"
+}
+]
+}
+]
+},
+{
+"key": "books",
+"label": "This part of your Global level",
+"live": {
+"kind": "glPart",
+"key": "gallery_0"
+},
+"items": [
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "book",
+"id": "gallery_redGain",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "book",
+"id": "gallery_converterCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "book",
+"id": "gallery_shapeGain",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "book",
+"id": "gallery_packageCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "book",
+"id": "gallery_drumCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 120,
+"show": 120,
+"r": [
+{
+"t": "book",
+"id": "gallery_canvasSpeed",
+"x": "School book shows up"
+}
+]
+}
+]
+}
+]
+},
+"village.0": {
+"tracks": [
+{
+"key": "village_faith",
+"label": "Faith gained in total",
+"live": {
+"kind": "stat",
+"key": "village_faith"
+},
+"items": [
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "unl",
+"id": "villagePrestige"
+}
+]
+}
+]
+},
+{
+"key": "villageFirst",
+"label": "First time you\u2026",
+"live": {
+"kind": "flags"
+},
+"items": [
+{
+"need": null,
+"show": "first loot",
+"r": [
+{
+"t": "unl",
+"id": "villageLoot",
+"x": "get loot from an explorer once",
+"flag": "villageLoot"
+}
+]
+}
+]
+},
+{
+"key": "upgLevels",
+"label": "Upgrade and building levels",
+"live": {
+"kind": "upgLevel"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"upg": "village_campfire",
+"r": [
+{
+"t": "unl",
+"id": "villageBuildings1"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_farm",
+"r": [
+{
+"t": "job",
+"id": "farmer"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_plantation",
+"r": [
+{
+"t": "job",
+"id": "harvester"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_mine",
+"r": [
+{
+"t": "job",
+"id": "miner"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_communityCenter",
+"r": [
+{
+"t": "unl",
+"id": "villageBuildings2"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_treasury",
+"r": [
+{
+"t": "unl",
+"id": "villageCoinUpgrades"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_well",
+"r": [
+{
+"t": "job",
+"id": "wellWorker"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_townHall",
+"r": [
+{
+"t": "unl",
+"id": "villageBuildings3"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_shed",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeScythe"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_library",
+"r": [
+{
+"t": "job",
+"id": "librarian"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_glassBlowery",
+"r": [
+{
+"t": "job",
+"id": "glassblower"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_school",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeBasics"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_localGovernment",
+"r": [
+{
+"t": "unl",
+"id": "villageBuildings4"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_offeringPedestal",
+"r": [
+{
+"t": "unl",
+"id": "villageOffering1"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_theater",
+"r": [
+{
+"t": "job",
+"id": "entertainer"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_lumberjackHut",
+"r": [
+{
+"t": "job",
+"id": "lumberjack"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_deepMine",
+"r": [
+{
+"t": "job",
+"id": "blastMiner"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_lake",
+"r": [
+{
+"t": "job",
+"id": "fisherman"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_government",
+"r": [
+{
+"t": "unl",
+"id": "villageBuildings5"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_laboratory",
+"r": [
+{
+"t": "job",
+"id": "scientist"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_greenhouse",
+"r": [
+{
+"t": "job",
+"id": "gardener"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_bioLab",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeModifiedPlants"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_steamEngine",
+"r": [
+{
+"t": "unl",
+"id": "villageBuildings6"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_oilRig",
+"r": [
+{
+"t": "job",
+"id": "oilWorker"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_artGallery",
+"r": [
+{
+"t": "job",
+"id": "sculptor"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_oldLibrary",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeSprinkler"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_ecoCouncil",
+"r": [
+{
+"t": "unl",
+"id": "villageBuildings7"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_pyramid",
+"r": [
+{
+"t": "job",
+"id": "explorer"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_antiquarian",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeAmbition"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_recipeBook",
+"r": [
+{
+"t": "craft",
+"id": "arrows"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_hireExplorers",
+"r": [
+{
+"t": "unl",
+"id": "villageSpecialIngredient"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_hireExplorers",
+"r": [
+{
+"t": "craft",
+"id": "poisonedArrows"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_hireExplorers",
+"r": [
+{
+"t": "cons",
+"id": "village_ingredientBox"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "village_shed",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeHatchet"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "village_school",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeProcessing"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "village_offeringPedestal",
+"r": [
+{
+"t": "unl",
+"id": "villageOffering2"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "village_lostPages",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeAxe"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "village_laboratory",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeBreakthrough"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "village_oldLibrary",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeGreed"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "village_antiquarian",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeUnderstanding"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "village_recipeBook",
+"r": [
+{
+"t": "craft",
+"id": "bowl"
+}
+]
+},
+{
+"need": 2,
+"show": 2,
+"upg": "village_hireExplorers",
+"r": [
+{
+"t": "craft",
+"id": "frostSpear"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "village_shed",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradePickaxe"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "village_school",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradePump"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "village_offeringPedestal",
+"r": [
+{
+"t": "unl",
+"id": "villageOffering3"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "village_bioLab",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeDopamine"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "village_antiquarian",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeCuriosity"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "village_recipeBook",
+"r": [
+{
+"t": "craft",
+"id": "smallChest"
+}
+]
+},
+{
+"need": 3,
+"show": 3,
+"upg": "village_hireExplorers",
+"r": [
+{
+"t": "craft",
+"id": "spicySoup"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "village_shed",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeWateringCan"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "village_school",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeSand"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "village_offeringPedestal",
+"r": [
+{
+"t": "unl",
+"id": "villageOffering4"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "village_lostPages",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeBomb"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "village_antiquarian",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeWorship"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "village_recipeBook",
+"r": [
+{
+"t": "craft",
+"id": "chain"
+}
+]
+},
+{
+"need": 4,
+"show": 4,
+"upg": "village_hireExplorers",
+"r": [
+{
+"t": "craft",
+"id": "stopwatch"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "village_shed",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeInvestment"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "village_school",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeBook"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "village_bioLab",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeAdrenaline"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "village_antiquarian",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeBartering"
+}
+]
+},
+{
+"need": 5,
+"show": 5,
+"upg": "village_recipeBook",
+"r": [
+{
+"t": "craft",
+"id": "spear"
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"upg": "village_lostPages",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeToll"
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"upg": "village_antiquarian",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeSparks"
+}
+]
+},
+{
+"need": 6,
+"show": 6,
+"upg": "village_recipeBook",
+"r": [
+{
+"t": "craft",
+"id": "goldenRing"
+}
+]
+},
+{
+"need": 8,
+"show": 8,
+"upg": "village_lostPages",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeFishingRod"
+}
+]
+},
+{
+"need": 10,
+"show": 10,
+"upg": "village_lostPages",
+"r": [
+{
+"t": "unl",
+"id": "villageUpgradeHolyBook"
+}
+]
+}
+]
+},
+{
+"key": "opens",
+"label": "What opens upgrades",
+"live": {
+"kind": "opens"
+},
+"items": [
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageBuildings1"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_hut",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_farm",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_plantation",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_mine",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_communityCenter",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageBuildings2"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_smallHouse",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_crane",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_treasury",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_storage",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_forge",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_safe",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_well",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_garden",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_townHall",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageBuildings3"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_house",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_shed",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_tunnel",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_sawmill",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_library",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_aquarium",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_glassBlowery",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_knowledgeTower",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_miniatureSmith",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_church",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_school",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_localGovernment",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageBuildings4"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_apartment",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_temple",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_obelisk",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_offeringPedestal",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_theater",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_lumberjackHut",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_deepMine",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_bigStorage",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_luxuryHouse",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_lake",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_gemSawBlade",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_miniatureGlassblowery",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_lostPages",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_playground",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_government",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_cityPlanning",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_managers",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_warehouse",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_sandstone",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_holyForest",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_holyGem",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageBuildings5"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_modernHouse",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_fountain",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_laboratory",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_court",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_greenhouse",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_fullBasket",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_storageHall",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_bioLab",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_festival",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_cemetery",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_mosque",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_waterTower",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_outdoorPump",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_bankVault",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_steamEngine",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_deeperWorship",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_holyLab",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_charity",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageBuildings5"
+},
+{
+"k": "upg",
+"id": "village_court",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_taxOffice",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageBuildings6"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_mansion",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_oilRig",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_generator",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_lighthouse",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_lobby",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_oilStorage",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_artGallery",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_excavator",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_oilTruck",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_oldLibrary",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_marbleStatue",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_slaughterhouse",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_ecoCouncil",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_holyOil",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_holyMarble",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_calmingSpeech",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageBuildings6"
+},
+{
+"k": "upg",
+"id": "village_court",
+"need": 2
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_immigrationOffice",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_darkCult",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageBuildings7"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_treehouse",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_rainforest",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_luxuryStorage",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_pyramid",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_trophyCase",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_antiquarian",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_windTurbine",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_waterTurbine",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_solarPanel",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_holyLoot",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_holyChisel",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageBuildings7"
+},
+{
+"k": "upg",
+"id": "village_court",
+"need": 2
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_radar",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageCoinUpgrades"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_wallet",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_resourceBag",
+"x": null
+},
+{
+"t": "upg",
+"id": "village_metalBag",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeScythe"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_scythe",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeHatchet"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_hatchet",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradePickaxe"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_pickaxe",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeWateringCan"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_wateringCan",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeInvestment"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_investment",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeBasics"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_basics",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeProcessing"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_processing",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradePump"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_pump",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeSand"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_sand",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeBook"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_book",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeAxe"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_axe",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeBomb"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_bomb",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeToll"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_toll",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeFishingRod"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_fishingRod",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeHolyBook"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_holyBook",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeBreakthrough"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_breakthrough",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeModifiedPlants"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_modifiedPlants",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeDopamine"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_dopamine",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeAdrenaline"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_adrenaline",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeSprinkler"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_sprinkler",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeGreed"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_greed",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeAmbition"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_ambition",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeUnderstanding"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_understanding",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeCuriosity"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_curiosity",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeWorship"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_worship",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeBartering"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_bartering",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageUpgradeSparks"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_sparks",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "unl",
+"id": "villageCraftingSubfeature"
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_hireArtisans",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_hireWorkers",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_hireAccountants",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_recipeBook",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_adCampaign",
+"x": "prestige upgrade"
+},
+{
+"t": "upg",
+"id": "village_hireExplorers",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_woodBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_hireGardeners",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_metalBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_hireMiners",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_glassBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_hireBartenders",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_gemBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_hireExperts",
+"x": "prestige upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_coin",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_goldenThrone",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_faith",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreFaith",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_plantFiber",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_morePlantFiber",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_wood",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreWood",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_stone",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreStone",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_metal",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreMetal",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_water",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreWater",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_glass",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreGlass",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_hardwood",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreHardwood",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_gem",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreGem",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_knowledge",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreKnowledge",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_science",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreScience",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_oil",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreOil",
+"x": "gem upgrade"
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "stat",
+"id": "village_marble",
+"need": 0,
+"first": true
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_moreMarble",
+"x": "gem upgrade"
+}
+]
+}
+]
+},
+{
+"key": "books",
+"label": "This part of your Global level",
+"live": {
+"kind": "glPart",
+"key": "village_0"
+},
+"items": [
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "book",
+"id": "village_coinCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "book",
+"id": "village_plantFiberCap",
+"x": "School book shows up"
+},
+{
+"t": "book",
+"id": "village_woodCap",
+"x": "School book shows up"
+},
+{
+"t": "book",
+"id": "village_stoneCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "book",
+"id": "village_metalCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "book",
+"id": "village_taxRate",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "book",
+"id": "village_waterCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 90,
+"show": 90,
+"r": [
+{
+"t": "book",
+"id": "village_glassCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "book",
+"id": "village_knowledgeCap",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 150,
+"show": 150,
+"r": [
+{
+"t": "book",
+"id": "village_hardwoodCap",
+"x": "School book shows up"
+},
+{
+"t": "book",
+"id": "village_gemCap",
+"x": "School book shows up"
+}
+]
+}
+]
+}
+],
+"unobtainable": [
+{
+"unl": "villageOffering5",
+"id": "offer:oil"
+},
+{
+"unl": "villageOffering5",
+"id": "offer:marble"
+}
+]
+},
+"village.1": {
+"tracks": [
+{
+"key": "craft_rope",
+"label": "Crafted: rope",
+"live": {
+"kind": "crafted",
+"key": "rope"
+},
+"items": [
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "craft",
+"id": "pouch"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 750,
+"show": 750,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 40 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 4800,
+"show": 4800,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 14"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 27000,
+"show": 27000,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 30 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "rope"
+},
+{
+"key": "craft_woodenPlanks",
+"label": "Crafted: woodenPlanks",
+"live": {
+"kind": "crafted",
+"key": "woodenPlanks"
+},
+"items": [
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 90 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 450,
+"show": 450,
+"r": [
+{
+"t": "craft",
+"id": "cupboard"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 3200,
+"show": 3200,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 30"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 16500,
+"show": 16500,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 75 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "woodenPlanks"
+},
+{
+"key": "craft_brick",
+"label": "Crafted: brick",
+"live": {
+"kind": "crafted",
+"key": "brick"
+},
+"items": [
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 66"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 300,
+"show": 300,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 180 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 2000,
+"show": 2000,
+"r": [
+{
+"t": "craft",
+"id": "weight"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 12000,
+"show": 12000,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 84"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "brick"
+},
+{
+"key": "craft_screws",
+"label": "Crafted: screws",
+"live": {
+"kind": "crafted",
+"key": "screws"
+},
+"items": [
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 34"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 550,
+"show": 550,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 100 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 4400,
+"show": 4400,
+"r": [
+{
+"t": "craft",
+"id": "scissors"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 21000,
+"show": 21000,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 44"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "screws"
+},
+{
+"key": "craft_waterBottle",
+"label": "Crafted: waterBottle",
+"live": {
+"kind": "crafted",
+"key": "waterBottle"
+},
+"items": [
+{
+"need": 300,
+"show": 300,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 50 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 1700,
+"show": 1700,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 35 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 9250,
+"show": 9250,
+"r": [
+{
+"t": "craft",
+"id": "herbTea"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 53000,
+"show": 53000,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 25 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "waterBottle"
+},
+{
+"key": "craft_cocktailGlass",
+"label": "Crafted: cocktailGlass",
+"live": {
+"kind": "crafted",
+"key": "cocktailGlass"
+},
+"items": [
+{
+"need": 45,
+"show": 45,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 67"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 360,
+"show": 360,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 180 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 2500,
+"show": 2500,
+"r": [
+{
+"t": "craft",
+"id": "glasses"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 14500,
+"show": 14500,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 86"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "cocktailGlass"
+},
+{
+"key": "craft_boomerang",
+"label": "Crafted: boomerang",
+"live": {
+"kind": "crafted",
+"key": "boomerang"
+},
+"items": [
+{
+"need": 45,
+"show": 45,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 51"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 360,
+"show": 360,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 120 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 14500,
+"show": 14500,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 65"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "boomerang"
+},
+{
+"key": "craft_polishedGem",
+"label": "Crafted: polishedGem",
+"live": {
+"kind": "crafted",
+"key": "polishedGem"
+},
+"items": [
+{
+"need": 55,
+"show": 55,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 47"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 380,
+"show": 380,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 140 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 13500,
+"show": 13500,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 60"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "polishedGem"
+},
+{
+"key": "craft_oilLamp",
+"label": "Crafted: oilLamp",
+"live": {
+"kind": "crafted",
+"key": "oilLamp"
+},
+"items": [
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 65"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 330,
+"show": 330,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 225 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 12400,
+"show": 12400,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 82"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "oilLamp"
+},
+{
+"key": "craft_shower",
+"label": "Crafted: shower",
+"live": {
+"kind": "crafted",
+"key": "shower"
+},
+"items": [
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 300 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 330,
+"show": 330,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 90"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 12400,
+"show": 12400,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 250 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "shower"
+},
+{
+"key": "craft_pouch",
+"label": "Crafted: pouch",
+"live": {
+"kind": "crafted",
+"key": "pouch"
+},
+"items": [
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 26"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 600,
+"show": 600,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 70 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 4000,
+"show": 4000,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 35"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 22000,
+"show": 22000,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 60 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "pouch"
+},
+{
+"key": "craft_cupboard",
+"label": "Crafted: cupboard",
+"live": {
+"kind": "crafted",
+"key": "cupboard"
+},
+"items": [
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 42"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 400,
+"show": 400,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 125 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 2800,
+"show": 2800,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 52"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 15000,
+"show": 15000,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 100 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "cupboard"
+},
+{
+"key": "craft_weight",
+"label": "Crafted: weight",
+"live": {
+"kind": "crafted",
+"key": "weight"
+},
+"items": [
+{
+"need": 50,
+"show": 50,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 87"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 400,
+"show": 400,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 255 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 2800,
+"show": 2800,
+"r": [
+{
+"t": "craft",
+"id": "handSaw"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 15000,
+"show": 15000,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 210 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "weight"
+},
+{
+"key": "craft_scissors",
+"label": "Crafted: scissors",
+"live": {
+"kind": "crafted",
+"key": "scissors"
+},
+"items": [
+{
+"need": 55,
+"show": 55,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 110 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 420,
+"show": 420,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 40"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 3100,
+"show": 3100,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 100 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 17000,
+"show": 17000,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 50"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "scissors"
+},
+{
+"key": "craft_herbTea",
+"label": "Crafted: herbTea",
+"live": {
+"kind": "crafted",
+"key": "herbTea"
+},
+"items": [
+{
+"need": 48,
+"show": 48,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 78"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 380,
+"show": 380,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 106"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 2600,
+"show": 2600,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 170 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 14000,
+"show": 14000,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 140"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "herbTea"
+},
+{
+"key": "craft_glasses",
+"label": "Crafted: glasses",
+"live": {
+"kind": "crafted",
+"key": "glasses"
+},
+"items": [
+{
+"need": 100,
+"show": 100,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 65 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 750,
+"show": 750,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 28"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 5400,
+"show": 5400,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 55 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 30000,
+"show": 30000,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 45 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "glasses"
+},
+{
+"key": "craft_arrows",
+"label": "Crafted: arrows",
+"live": {
+"kind": "crafted",
+"key": "arrows"
+},
+"items": [
+{
+"need": 85,
+"show": 85,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 85 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 400,
+"show": 400,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 70 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 10000,
+"show": 10000,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 60 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "arrows"
+},
+{
+"key": "craft_bowl",
+"label": "Crafted: bowl",
+"live": {
+"kind": "crafted",
+"key": "bowl"
+},
+"items": [
+{
+"need": 90,
+"show": 90,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 100 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 675,
+"show": 675,
+"r": [
+{
+"t": "craft",
+"id": "bush"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 4800,
+"show": 4800,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 34"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 25000,
+"show": 25000,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 80 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "bowl"
+},
+{
+"key": "craft_chain",
+"label": "Crafted: chain",
+"live": {
+"kind": "crafted",
+"key": "chain"
+},
+"items": [
+{
+"need": 140,
+"show": 140,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 60 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 875,
+"show": 875,
+"r": [
+{
+"t": "craft",
+"id": "garage"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 4300,
+"show": 4300,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 25"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 23000,
+"show": 23000,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 50 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "chain"
+},
+{
+"key": "craft_spear",
+"label": "Crafted: spear",
+"live": {
+"kind": "crafted",
+"key": "spear"
+},
+"items": [
+{
+"need": 110,
+"show": 110,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 95 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 800,
+"show": 800,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 35"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 5750,
+"show": 5750,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 75 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 28000,
+"show": 28000,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 45"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "spear"
+},
+{
+"key": "craft_goldenRing",
+"label": "Crafted: goldenRing",
+"live": {
+"kind": "crafted",
+"key": "goldenRing"
+},
+"items": [
+{
+"need": 30,
+"show": 30,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 188"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 225,
+"show": 225,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 239"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 1800,
+"show": 1800,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 295"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "goldenRing"
+},
+{
+"key": "craft_poisonedArrows",
+"label": "Crafted: poisonedArrows",
+"live": {
+"kind": "crafted",
+"key": "poisonedArrows"
+},
+"items": [
+{
+"need": 120,
+"show": 120,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 1100"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 700,
+"show": 700,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 1400"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 5000,
+"show": 5000,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 300 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "poisonedArrows"
+},
+{
+"key": "craft_frostSpear",
+"label": "Crafted: frostSpear",
+"live": {
+"kind": "crafted",
+"key": "frostSpear"
+},
+"items": [
+{
+"need": 55,
+"show": 55,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 3000"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 300,
+"show": 300,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 3950"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 2350,
+"show": 2350,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 5100"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "frostSpear"
+},
+{
+"key": "craft_spicySoup",
+"label": "Crafted: spicySoup",
+"live": {
+"kind": "crafted",
+"key": "spicySoup"
+},
+"items": [
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 3400"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 240,
+"show": 240,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 4500"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 1900,
+"show": 1900,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 5750"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "spicySoup"
+},
+{
+"key": "craft_stopwatch",
+"label": "Crafted: stopwatch",
+"live": {
+"kind": "crafted",
+"key": "stopwatch"
+},
+"items": [
+{
+"need": 65,
+"show": 65,
+"r": [
+{
+"t": "text",
+"x": "craft time becomes 1800 s"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+},
+{
+"need": 335,
+"show": 335,
+"r": [
+{
+"t": "text",
+"x": "sell value becomes 12500"
+},
+{
+"t": "text",
+"x": "+1 Global level"
+}
+]
+}
+],
+"craft": "stopwatch"
+},
+{
+"key": "upgLevels",
+"label": "Upgrade and building levels",
+"live": {
+"kind": "upgLevel"
+},
+"items": [
+{
+"need": 1,
+"show": 1,
+"upg": "village_plantFiberBin",
+"r": [
+{
+"t": "craft",
+"id": "rope"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_woodBin",
+"r": [
+{
+"t": "craft",
+"id": "woodenPlanks"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_stoneBin",
+"r": [
+{
+"t": "craft",
+"id": "brick"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_metalBin",
+"r": [
+{
+"t": "craft",
+"id": "screws"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_waterBin",
+"r": [
+{
+"t": "craft",
+"id": "waterBottle"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_glassBin",
+"r": [
+{
+"t": "craft",
+"id": "cocktailGlass"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_hardwoodBin",
+"r": [
+{
+"t": "craft",
+"id": "boomerang"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_gemBin",
+"r": [
+{
+"t": "craft",
+"id": "polishedGem"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_oilBin",
+"r": [
+{
+"t": "craft",
+"id": "oilLamp"
+}
+]
+},
+{
+"need": 1,
+"show": 1,
+"upg": "village_marbleBin",
+"r": [
+{
+"t": "craft",
+"id": "shower"
+}
+]
+}
+]
+},
+{
+"key": "opens",
+"label": "What opens upgrades",
+"live": {
+"kind": "opens"
+},
+"items": [
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_plantFiberBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_woodBin",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_woodBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_stoneBin",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_stoneBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_metalBin",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_metalBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_waterBin",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_waterBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_glassBin",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_glassBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_hardwoodBin",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_hardwoodBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_gemBin",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_gemBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_oilBin",
+"x": null
+}
+]
+},
+{
+"need": null,
+"show": null,
+"conds": [
+{
+"k": "upg",
+"id": "village_oilBin",
+"need": 1
+}
+],
+"r": [
+{
+"t": "upg",
+"id": "village_marbleBin",
+"x": null
+}
+]
+}
+]
+},
+{
+"key": "books",
+"label": "This part of your Global level",
+"live": {
+"kind": "glPart",
+"key": "village_1"
+},
+"items": [
+{
+"need": 20,
+"show": 20,
+"r": [
+{
+"t": "book",
+"id": "village_plantFiberCap2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 25,
+"show": 25,
+"r": [
+{
+"t": "book",
+"id": "village_woodCap2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 30,
+"show": 30,
+"r": [
+{
+"t": "book",
+"id": "village_stoneCap2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 40,
+"show": 40,
+"r": [
+{
+"t": "book",
+"id": "village_metalCap2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 60,
+"show": 60,
+"r": [
+{
+"t": "book",
+"id": "village_waterCap2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 80,
+"show": 80,
+"r": [
+{
+"t": "book",
+"id": "village_glassCap2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 110,
+"show": 110,
+"r": [
+{
+"t": "book",
+"id": "village_hardwoodCap2",
+"x": "School book shows up"
+}
+]
+},
+{
+"need": 140,
+"show": 140,
+"r": [
+{
+"t": "book",
+"id": "village_gemCap2",
+"x": "School book shows up"
+}
+]
+}
+]
+}
+]
+}
+},
+"ach": {
+"mining": [
+"mining_maxDepth0",
+"mining_maxDepth1",
+"mining_maxDepthSpeedrun",
+"mining_maxDamage",
+"mining_scrap",
+"mining_oreTotal",
+"mining_oreVariety",
+"mining_depthDwellerCap0",
+"mining_depthDwellerCap1",
+"mining_coal",
+"mining_enhancementHighest",
+"mining_resin",
+"mining_gasTotal",
+"mining_smoke",
+"mining_craftingWasted",
+"mining_dwellerCapHit",
+"mining_craftingLuck"
+],
+"village": [
+"village_maxBuilding",
+"village_basicResources",
+"village_metal",
+"village_coin",
+"village_water",
+"village_knowledge",
+"village_advancedResources",
+"village_blessing",
+"village_offering",
+"village_sacrifice",
+"village_oil",
+"village_highestPower",
+"village_minHappiness"
+],
+"horde": [
+"horde_maxZone",
+"horde_maxZoneSpeedrun",
+"horde_maxDamage",
+"horde_bone",
+"horde_monsterPart",
+"horde_soulCorrupted",
+"horde_maxCorruptionKill",
+"horde_maxMastery",
+"horde_totalMastery",
+"horde_blood",
+"horde_courage",
+"horde_trinket",
+"horde_infiniteScore",
+"horde_unlucky"
+],
+"farm": [
+"farm_harvests",
+"farm_maxOvergrow",
+"farm_bestPrestige",
+"farm_vegetable",
+"farm_berry",
+"farm_grain",
+"farm_flower",
+"farm_gold",
+"farm_care"
+],
+"gallery": [
+"gallery_beauty",
+"gallery_converter",
+"gallery_colorVariety",
+"gallery_highestTierIdea",
+"gallery_cash",
+"gallery_packageMax",
+"gallery_redDrumMax",
+"gallery_shapeComboTotal",
+"gallery_shapeComboHighest",
+"gallery_canvasLevelTotal",
+"gallery_hourglassHighest"
+]
+}
+}
