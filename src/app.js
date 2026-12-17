@@ -14,7 +14,7 @@ const BY = Object.fromEntries(DATA.map(e => [e.id, e]));
 const FEAT_NAMES = {};
 DATA.filter(e => e.c === 'Feature').forEach(e => FEAT_NAMES[e.k] = e.n);
 const FEAT_VAR = {mining:'--mining',village:'--village',horde:'--horde',farm:'--farm',gallery:'--gallery'};
-const CAT_ORDER = ['Guide','Concept','Feature','Prestige','Event','Currency','Gem','Stat','Upgrade','Building','Prestige upgrade','Premium upgrade','Shape upgrade','Unlock','Relic','Glyph','Card','Card collection','Card pack','Achievement','Book','General','Questline','Note','Enhancement','Beacon','Smeltery','Job','Policy','Offering','Recipe','Equipment','Heirloom','Trinket','Sigil','Class','Area','Tower','Crop','Gene','Farm building','Idea','Shape','Subject','Treasure effect','Consumable','Event upgrade'];
+const CAT_ORDER = ['Guide','Concept','Feature','Subfeature','Prestige','Event','Currency','Gem','Stat','Upgrade','Building','Prestige upgrade','Premium upgrade','Shape upgrade','Unlock','Relic','Glyph','Card','Card collection','Card pack','Achievement','Book','General','Questline','Note','Enhancement','Beacon','Smeltery','Job','Policy','Offering','Recipe','Equipment','Heirloom','Trinket','Sigil','Class','Area','Tower','Crop','Gene','Farm building','Idea','Shape','Subject','Treasure effect','Consumable','Event upgrade'];
 const cats = [...new Set(DATA.map(e => e.c))].sort((a,b) => (CAT_ORDER.indexOf(a)+1||99) - (CAT_ORDER.indexOf(b)+1||99));
 const tok = id => id.replace(/:/g, '~');
 const untok = t => decodeURIComponent(t).replace(/~/g, ':');
@@ -85,6 +85,9 @@ function search(q){
   const scored = [];
   for (const r of rows) {
     let sc = 0, hit = null;
+    // subfeature pages: "horde equipment", "mining 2", "gas giant" (aliases in the key, name without the ·)
+    const subA = r.e.c === 'Subfeature' ? [norm(r.e.n).replace(/\s*·\s*/g, ' '), ...(r.e.al || []).map(norm)] : null;
+    if (subA && (subA.includes(nq) || subA.some(x => x.replace(/\s+/g, '') === nq.replace(/\s+/g, '')))) sc = 110; else if (subA && subA.some(a => a.startsWith(nq) && nq.length >= 3)) sc = 85; else
     if (r.n === nq) sc = 100; else if (r.n.startsWith(nq)) sc = 80; else if (r.n.includes(nq)) sc = 60;
     else if (r.a && (() => { const c = cardNum(r.e); const m = nq.match(/^([a-z]{2})?[\s-]*#?0*(\d+)$/); return m && c && +m[2] === c.n && (!m[1] || m[1] === c.p); })()) sc = 90;
     else if (r.k.includes(nq)) sc = 40;
@@ -231,6 +234,8 @@ function renderHome(){
     <div class="start" style="margin-top:14px"><a href="#missing">What's missing in each feature (notes, unlocks, upgrades, cards…)</a></div>
     <h3 style="font:800 20px var(--f-display);margin:20px 0 6px">Plan the next run</h3>
     <div class="start">${['mining','village','horde','farm','gallery'].map(f => `<a href="#feat~${f}">${esc(FEAT_NAMES[f] || f)}</a>`).join('')}</div>
+    <h3 style="font:800 20px var(--f-display);margin:20px 0 6px">Each part of a feature</h3>
+    <div class="start">${DATA.filter(x => x.c === 'Subfeature').map(x => `<a href="#${tok(x.id)}">${esc(x.n)}</a>`).join('')}</div>
     <h3 style="font:800 20px var(--f-display);margin:20px 0 6px">Start with</h3>
     <div class="start">${starts.map(id => `<a href="#${tok(id)}">${esc(BY[id].n)}</a>`).join('')}</div>
     <div class="grid">${cats.map(c => `<button type="button" class="tile" data-c="${esc(c)}"><b>${esc(c)}</b><span>${counts[c]} entries</span></button>`).join('')}</div></div>`;

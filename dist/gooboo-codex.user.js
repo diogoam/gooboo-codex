@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Gooboo Codex
 // @namespace    gooboo-assist
-// @version      1.12.0
+// @version      1.13.0
 // @description  Fan wiki clicável do Gooboo dentro do jogo: todo termo com o nome da interface, de onde vem, como destrava, calculadoras ligadas ao seu jogo ao vivo, planejador de run e "o que falta" por feature. Só lê o jogo.
 // @author       diogoam
 // @icon         https://tendsty.github.io/gooboo/favicon-32x32.png
@@ -383,8 +383,8 @@
   GA.every(20000, () => { try { HISTORY.tick(); } catch (e) { console.warn('[Codex] history', e); } });
   setTimeout(() => { try { HISTORY.tick(); } catch (e) { /* ignore */ } }, 8000);
 
-  const VERSION = '1.12.0';
-  const DATA_HASH = '7b9a460c0f2b';
+  const VERSION = '1.13.0';
+  const DATA_HASH = 'f1d762cd4d26';
   const DATA_URLS = [
     'https://raw.githubusercontent.com/diogoam/gooboo-codex/main/data/codex-data.json',
     'https://cdn.jsdelivr.net/gh/diogoam/gooboo-codex@main/data/codex-data.json',
@@ -429,7 +429,7 @@
   const FEAT_NAMES = {};
   DATA.filter(e => e.c === 'Feature').forEach(e => FEAT_NAMES[e.k] = e.n);
   const FEAT_VAR = {mining:'--mining',village:'--village',horde:'--horde',farm:'--farm',gallery:'--gallery'};
-  const CAT_ORDER = ['Guide','Concept','Feature','Prestige','Event','Currency','Gem','Stat','Upgrade','Building','Prestige upgrade','Premium upgrade','Shape upgrade','Unlock','Relic','Glyph','Card','Card collection','Card pack','Achievement','Book','General','Questline','Note','Enhancement','Beacon','Smeltery','Job','Policy','Offering','Recipe','Equipment','Heirloom','Trinket','Sigil','Class','Area','Tower','Crop','Gene','Farm building','Idea','Shape','Subject','Treasure effect','Consumable','Event upgrade'];
+  const CAT_ORDER = ['Guide','Concept','Feature','Subfeature','Prestige','Event','Currency','Gem','Stat','Upgrade','Building','Prestige upgrade','Premium upgrade','Shape upgrade','Unlock','Relic','Glyph','Card','Card collection','Card pack','Achievement','Book','General','Questline','Note','Enhancement','Beacon','Smeltery','Job','Policy','Offering','Recipe','Equipment','Heirloom','Trinket','Sigil','Class','Area','Tower','Crop','Gene','Farm building','Idea','Shape','Subject','Treasure effect','Consumable','Event upgrade'];
   const cats = [...new Set(DATA.map(e => e.c))].sort((a,b) => (CAT_ORDER.indexOf(a)+1||99) - (CAT_ORDER.indexOf(b)+1||99));
   const tok = id => id.replace(/:/g, '~');
   const untok = t => decodeURIComponent(t).replace(/~/g, ':');
@@ -977,6 +977,24 @@
     }
 
 
+    // ---------- subfeature pages (1.13.0): live state and this part's upgrades ----------
+    function subPage(f, sub) {
+      const F0 = S.system.features[f]; if (!F0) return '';
+      const name = s2 => GB.en?.subfeature?.[f]?.[s2] || String(s2);
+      const unl = sub ? F0.subfeatures[sub - 1] : null;
+      const open = (F0.currentSubfeature ?? 0) === sub;
+      const unlocked = !unl || !!S.unlock[unl]?.use;
+      const ups = Object.entries(S.upgrade.item).filter(([, u]) => u.feature === f && (u.subfeature || 0) === sub && !['prestige', 'premium'].includes(u.type));
+      const bought = ups.filter(([, u]) => u.level > 0).length, maxed = ups.filter(([, u]) => u.cap !== null && u.level >= u.cap).length, kept = ups.filter(([, u]) => u.persistent).length;
+      const rows = ups.map(([k, u]) => { const req = tryv(() => u.requirement(u.level), true); return `<tr class="${!req ? 'dim' : ''}"><td>${link('upg:' + k)}</td><td class="num">${u.level}${u.cap !== null ? ' / ' + u.cap : ''}</td><td class="num">${u.highestLevel || 0}</td><td>${u.persistent ? '✓' : '—'}</td><td>${req ? (u.cap !== null && u.level >= u.cap ? 'maxed' : 'available') : 'locked'}</td></tr>`; });
+      const cryo = S.cryolab?.[f]?.level?.[sub];
+      return `<section class="lab"><h3>${esc(name(sub))} in your game (live)</h3>
+        <div class="kpis"><div><small>State</small><b>${!unlocked ? 'Locked' : open ? 'Open now' : 'Not open'}</b><span>${unlocked && !open ? `you are in ${esc(name(F0.currentSubfeature ?? 0))}; pick it at your next ${esc(nm('feat:' + f))} prestige` : ''}</span></div>
+        <div><small>Upgrades bought this run</small><b>${bought} / ${ups.length}</b><span>${maxed} maxed · ${kept} kept when you prestige</span></div>
+        ${cryo !== undefined ? `<div><small>Cryo lab level</small><b>${cryo}</b></div>` : ''}</div>
+        ${ups.length ? `<h4>Upgrades of this part</h4><div class="tbl tall"><table><thead><tr><th>Upgrade</th><th>Level</th><th>Best</th><th>Kept</th><th>Now</th></tr></thead><tbody>${rows.join('')}</tbody></table></div><p class="hint">Levels are this run's${open ? '' : ' (this part is not open, so most are 0)'}. Prestige and gem upgrades belong to the whole feature: see ${link('feat:' + f)}.</p>` : ''}</section>`;
+    }
+
     // ---------- which calculators go where ----------
     let DATA_GBF = {};
     const forEntry = (e) => {
@@ -999,6 +1017,7 @@
       if (special[id]) parts.unshift(special[id]());
       if (id.startsWith('prestige:')) { const [f, sb] = e.k.split('.'); const sub = +(sb || 0); parts.push(F.prestige(f, sub)); const more = { mining: () => F.dweller(sub), village: () => sub ? '' : F.faith(), horde: () => sub ? F.classes() : F.souls(), farm: F.crops, gallery: F.cash }[f]; if (more) parts.push(more()); }
       if (id.startsWith('class:')) parts.unshift(F.classes());
+      if (id.startsWith('sub:')) { const [f, sb] = e.k.split('.'); const sub = +sb; parts.push(subPage(f, sub)); if (S.system.features[f]?.subfeatures?.length || f === 'farm' || f === 'gallery') parts.push(F.prestige(f, sub)); const more = { mining: () => F.dweller(sub), village: () => sub ? '' : F.faith(), horde: () => sub ? F.classes() : F.souls(), farm: F.crops, gallery: F.cash }[f]; if (more) parts.push(more()); }
       if (id.startsWith('crop:')) parts.push(F.crops());
       if (id.startsWith('feat:') && PLAN[e.k]) parts.unshift(planner(e.k));
       return parts.join('');
@@ -1430,6 +1449,7 @@
       try {
         switch (p) {
           case 'unl': { const u = S.unlock[k]; if (!u) return null; return u.use ? yes('Unlocked') : no('Not unlocked yet'); }
+          case 'sub': { const [f, sb] = String(k).split('.'); const F0 = S.system.features[f]; if (!F0) return null; const i = +sb; const un = i ? F0.subfeatures[i - 1] : null; if (un && !S.unlock[un]?.use) return no('Not unlocked yet'); return (F0.currentSubfeature ?? 0) === i ? yes('Unlocked · open now') : part('Unlocked · not open now', 'You pick it when you prestige this feature.'); }
           case 'feat': { const f = S.system.features[k]; if (!f) return null; return U(f.unlock) ? yes('Unlocked') : no('Not unlocked yet'); }
           case 'pack': { const pk = S.card.pack[k]; if (!pk) return null; return U(pk.unlock) ? yes('You can buy it') : no('Locked', 'See “How to get it” below for the unlock condition.'); }
           case 'card': { const c = S.card.card[k]; if (!c) return null; return c.amount > 0 ? yes(`You have it (${fx(c.amount)} cop${c.amount === 1 ? 'y' : 'ies'})`, c.foundShiny ? 'Shiny version found too.' : 'Shiny version not found yet.') : no("You don't have it yet"); }
@@ -1587,6 +1607,9 @@
     const scored = [];
     for (const r of rows) {
       let sc = 0, hit = null;
+      // subfeature pages: "horde equipment", "mining 2", "gas giant" (aliases in the key, name without the ·)
+      const subA = r.e.c === 'Subfeature' ? [norm(r.e.n).replace(/\s*·\s*/g, ' '), ...(r.e.al || []).map(norm)] : null;
+      if (subA && (subA.includes(nq) || subA.some(x => x.replace(/\s+/g, '') === nq.replace(/\s+/g, '')))) sc = 110; else if (subA && subA.some(a => a.startsWith(nq) && nq.length >= 3)) sc = 85; else
       if (r.n === nq) sc = 100; else if (r.n.startsWith(nq)) sc = 80; else if (r.n.includes(nq)) sc = 60;
       else if (r.a && (() => { const c = cardNum(r.e); const m = nq.match(/^([a-z]{2})?[\s-]*#?0*(\d+)$/); return m && c && +m[2] === c.n && (!m[1] || m[1] === c.p); })()) sc = 90;
       else if (r.k.includes(nq)) sc = 40;
@@ -1733,6 +1756,8 @@
       <div class="start" style="margin-top:14px"><a href="#missing">What's missing in each feature (notes, unlocks, upgrades, cards…)</a></div>
       <h3 style="font:800 20px var(--f-display);margin:20px 0 6px">Plan the next run</h3>
       <div class="start">${['mining','village','horde','farm','gallery'].map(f => `<a href="#feat~${f}">${esc(FEAT_NAMES[f] || f)}</a>`).join('')}</div>
+      <h3 style="font:800 20px var(--f-display);margin:20px 0 6px">Each part of a feature</h3>
+      <div class="start">${DATA.filter(x => x.c === 'Subfeature').map(x => `<a href="#${tok(x.id)}">${esc(x.n)}</a>`).join('')}</div>
       <h3 style="font:800 20px var(--f-display);margin:20px 0 6px">Start with</h3>
       <div class="start">${starts.map(id => `<a href="#${tok(id)}">${esc(BY[id].n)}</a>`).join('')}</div>
       <div class="grid">${cats.map(c => `<button type="button" class="tile" data-c="${esc(c)}"><b>${esc(c)}</b><span>${counts[c]} entries</span></button>`).join('')}</div></div>`;

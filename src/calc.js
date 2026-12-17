@@ -521,6 +521,24 @@ const LAB = (() => {
   }
 
 
+  // ---------- subfeature pages (1.13.0): live state and this part's upgrades ----------
+  function subPage(f, sub) {
+    const F0 = S.system.features[f]; if (!F0) return '';
+    const name = s2 => GB.en?.subfeature?.[f]?.[s2] || String(s2);
+    const unl = sub ? F0.subfeatures[sub - 1] : null;
+    const open = (F0.currentSubfeature ?? 0) === sub;
+    const unlocked = !unl || !!S.unlock[unl]?.use;
+    const ups = Object.entries(S.upgrade.item).filter(([, u]) => u.feature === f && (u.subfeature || 0) === sub && !['prestige', 'premium'].includes(u.type));
+    const bought = ups.filter(([, u]) => u.level > 0).length, maxed = ups.filter(([, u]) => u.cap !== null && u.level >= u.cap).length, kept = ups.filter(([, u]) => u.persistent).length;
+    const rows = ups.map(([k, u]) => { const req = tryv(() => u.requirement(u.level), true); return `<tr class="${!req ? 'dim' : ''}"><td>${link('upg:' + k)}</td><td class="num">${u.level}${u.cap !== null ? ' / ' + u.cap : ''}</td><td class="num">${u.highestLevel || 0}</td><td>${u.persistent ? '✓' : '—'}</td><td>${req ? (u.cap !== null && u.level >= u.cap ? 'maxed' : 'available') : 'locked'}</td></tr>`; });
+    const cryo = S.cryolab?.[f]?.level?.[sub];
+    return `<section class="lab"><h3>${esc(name(sub))} in your game (live)</h3>
+      <div class="kpis"><div><small>State</small><b>${!unlocked ? 'Locked' : open ? 'Open now' : 'Not open'}</b><span>${unlocked && !open ? `you are in ${esc(name(F0.currentSubfeature ?? 0))}; pick it at your next ${esc(nm('feat:' + f))} prestige` : ''}</span></div>
+      <div><small>Upgrades bought this run</small><b>${bought} / ${ups.length}</b><span>${maxed} maxed · ${kept} kept when you prestige</span></div>
+      ${cryo !== undefined ? `<div><small>Cryo lab level</small><b>${cryo}</b></div>` : ''}</div>
+      ${ups.length ? `<h4>Upgrades of this part</h4><div class="tbl tall"><table><thead><tr><th>Upgrade</th><th>Level</th><th>Best</th><th>Kept</th><th>Now</th></tr></thead><tbody>${rows.join('')}</tbody></table></div><p class="hint">Levels are this run's${open ? '' : ' (this part is not open, so most are 0)'}. Prestige and gem upgrades belong to the whole feature: see ${link('feat:' + f)}.</p>` : ''}</section>`;
+  }
+
   // ---------- which calculators go where ----------
   let DATA_GBF = {};
   const forEntry = (e) => {
@@ -543,6 +561,7 @@ const LAB = (() => {
     if (special[id]) parts.unshift(special[id]());
     if (id.startsWith('prestige:')) { const [f, sb] = e.k.split('.'); const sub = +(sb || 0); parts.push(F.prestige(f, sub)); const more = { mining: () => F.dweller(sub), village: () => sub ? '' : F.faith(), horde: () => sub ? F.classes() : F.souls(), farm: F.crops, gallery: F.cash }[f]; if (more) parts.push(more()); }
     if (id.startsWith('class:')) parts.unshift(F.classes());
+    if (id.startsWith('sub:')) { const [f, sb] = e.k.split('.'); const sub = +sb; parts.push(subPage(f, sub)); if (S.system.features[f]?.subfeatures?.length || f === 'farm' || f === 'gallery') parts.push(F.prestige(f, sub)); const more = { mining: () => F.dweller(sub), village: () => sub ? '' : F.faith(), horde: () => sub ? F.classes() : F.souls(), farm: F.crops, gallery: F.cash }[f]; if (more) parts.push(more()); }
     if (id.startsWith('crop:')) parts.push(F.crops());
     if (id.startsWith('feat:') && PLAN[e.k]) parts.unshift(planner(e.k));
     return parts.join('');
@@ -974,6 +993,7 @@ const LAB = (() => {
     try {
       switch (p) {
         case 'unl': { const u = S.unlock[k]; if (!u) return null; return u.use ? yes('Unlocked') : no('Not unlocked yet'); }
+        case 'sub': { const [f, sb] = String(k).split('.'); const F0 = S.system.features[f]; if (!F0) return null; const i = +sb; const un = i ? F0.subfeatures[i - 1] : null; if (un && !S.unlock[un]?.use) return no('Not unlocked yet'); return (F0.currentSubfeature ?? 0) === i ? yes('Unlocked · open now') : part('Unlocked · not open now', 'You pick it when you prestige this feature.'); }
         case 'feat': { const f = S.system.features[k]; if (!f) return null; return U(f.unlock) ? yes('Unlocked') : no('Not unlocked yet'); }
         case 'pack': { const pk = S.card.pack[k]; if (!pk) return null; return U(pk.unlock) ? yes('You can buy it') : no('Locked', 'See “How to get it” below for the unlock condition.'); }
         case 'card': { const c = S.card.card[k]; if (!c) return null; return c.amount > 0 ? yes(`You have it (${fx(c.amount)} cop${c.amount === 1 ? 'y' : 'ies'})`, c.foundShiny ? 'Shiny version found too.' : 'Shiny version not found yet.') : no("You don't have it yet"); }
