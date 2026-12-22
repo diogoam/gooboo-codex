@@ -1,0 +1,1047 @@
+{
+"version": "1.6.3",
+"fert": {
+"speedGrow": {
+"type": "all",
+"effect": {
+"farmGrow": 0.6666666666666666,
+"farmOvergrow": 2.5
+},
+"found": true,
+"price": {
+"gem_sapphire": 1
+},
+"from": [],
+"drops": []
+},
+"richSoil": {
+"type": "all",
+"effect": {
+"farmGrow": 0.8,
+"farmOvergrow": 1.25,
+"farmCropGain": 1.4
+},
+"found": true,
+"price": {
+"gem_sapphire": 1
+},
+"from": [],
+"drops": []
+},
+"shiny": {
+"type": "all",
+"effect": {
+"farmGrow": 0.8,
+"farmOvergrow": 1.25,
+"farmGoldChance": 1.3,
+"farmRareDropChance": 1.4
+},
+"found": true,
+"price": {
+"gem_sapphire": 1
+},
+"from": [],
+"drops": []
+},
+"juicy": {
+"type": "all",
+"effect": {
+"farmCropGain": 1.25,
+"farmRareDropChance": 1.25
+},
+"found": true,
+"price": {
+"farm_grass": 16
+},
+"from": [],
+"drops": []
+},
+"dissolving": {
+"type": "all",
+"effect": {
+"farmExperience": 1.4,
+"farmCropGain": 0,
+"farmRareDropChance": 0,
+"farmGoldChance": 0
+},
+"found": true,
+"price": {
+"farm_grass": 22
+},
+"from": [],
+"drops": []
+},
+"supplementsS": {
+"type": "special",
+"effect": {
+"farmGrow": 0.8
+},
+"found": true,
+"price": {
+"farm_grass": 25,
+"farm_gold": 3
+},
+"from": [],
+"drops": []
+},
+"supplementsM": {
+"type": "special",
+"effect": {
+"farmGrow": 0.6666666666666666
+},
+"found": true,
+"price": {
+"gem_sapphire": 4
+},
+"from": [],
+"drops": []
+},
+"potatoWater": {
+"type": "vegetable",
+"effect": {
+"farmGrow": 0.8,
+"farmOvergrow": 1.25,
+"farmCropGain": 1.3
+},
+"found": false,
+"price": null,
+"from": [],
+"drops": [
+{
+"crop": "potato",
+"chance": 0.15,
+"value": 3
+}
+]
+},
+"roseWater": {
+"type": "flower",
+"effect": {
+"farmGrow": 0.8,
+"farmOvergrow": 1.25,
+"farmCropGain": 1.2,
+"farmGoldChance": 1.1
+},
+"found": false,
+"price": null,
+"from": [],
+"drops": [
+{
+"crop": "rose",
+"chance": -0.12,
+"value": 8
+}
+]
+},
+"weedKiller": {
+"type": "grain",
+"effect": {
+"farmGrow": 0.8333333333333334,
+"farmOvergrow": 1,
+"farmCropGain": 1.8,
+"farmRareDropChance": 0.6666666666666666
+},
+"found": false,
+"price": {
+"gem_sapphire": 1
+},
+"from": [
+{
+"upg": "farm_fertilizerBag",
+"lvl": 1
+}
+],
+"drops": []
+},
+"turboGrow": {
+"type": "all",
+"effect": {
+"farmGrow": 0.5714285714285714,
+"farmOvergrow": 3.75,
+"farmExperience": 0.6666666666666666
+},
+"found": false,
+"price": {
+"gem_sapphire": 2
+},
+"from": [
+{
+"upg": "farm_fertilizerBag",
+"lvl": 1
+}
+],
+"drops": []
+},
+"premium": {
+"type": "all",
+"effect": {
+"farmGrow": 0.6666666666666666,
+"farmOvergrow": 2.5,
+"farmCropGain": 1.35,
+"farmGoldChance": 1.2,
+"farmRareDropChance": 1.2
+},
+"found": false,
+"price": {
+"gem_sapphire": 2
+},
+"from": [
+{
+"upg": "farm_fertilizerBag",
+"lvl": 1
+}
+],
+"drops": []
+},
+"supplementsL": {
+"type": "special",
+"effect": {
+"farmGrow": 0.5
+},
+"found": false,
+"price": {
+"gem_sapphire": 10
+},
+"from": [
+{
+"upg": "farm_fertilizerBag",
+"lvl": 1
+}
+],
+"drops": []
+},
+"analyzing": {
+"type": "all",
+"effect": {
+"farmExperience": 1.35
+},
+"found": false,
+"price": {
+"gem_sapphire": 5
+},
+"from": [
+{
+"upg": "farm_bigFertilizerBag",
+"lvl": 1
+}
+],
+"drops": []
+},
+"superJuicy": {
+"type": "berry",
+"effect": {
+"farmGrow": 0.5714285714285714,
+"farmOvergrow": 3.75,
+"farmCropGain": 1.5,
+"farmRareDropChance": 1.2
+},
+"found": false,
+"price": {
+"gem_sapphire": 3
+},
+"from": [
+{
+"upg": "farm_bigFertilizerBag",
+"lvl": 1
+}
+],
+"drops": []
+},
+"pellets": {
+"type": "vegetable",
+"effect": {
+"farmGoldChance": 1.2,
+"farmRareDropChance": 1.2,
+"farmExperience": 1.1
+},
+"found": false,
+"price": {
+"farm_smallSeed": 20
+},
+"from": [
+{
+"upg": "farm_bigFertilizerBag",
+"lvl": 1
+}
+],
+"drops": []
+},
+"supplementsXL": {
+"type": "special",
+"effect": {
+"farmGrow": 0.3333333333333333
+},
+"found": false,
+"price": {
+"gem_sapphire": 25
+},
+"from": [
+{
+"upg": "farm_bigFertilizerBag",
+"lvl": 1
+}
+],
+"drops": []
+},
+"supplementsXXL": {
+"type": "special",
+"effect": {
+"farmGrow": 0.2
+},
+"found": false,
+"price": null,
+"from": [],
+"drops": []
+}
+},
+"crops": {
+"carrot": {
+"type": "vegetable",
+"grow": 60,
+"giantGrow": 1200,
+"giantMult": 12.48522222888002,
+"baseExp": 17.117698594097053,
+"cost": {},
+"fc": 1,
+"fcGiant": 6,
+"special": [],
+"expNext": [
+18,
+31,
+311,
+5622
+]
+},
+"blueberry": {
+"type": "berry",
+"grow": 120,
+"giantGrow": 1873,
+"giantMult": 10.293916938092309,
+"baseExp": 16.121884629985207,
+"cost": {},
+"fc": 1,
+"fcGiant": 7,
+"special": [],
+"expNext": [
+17,
+29,
+293,
+5295
+]
+},
+"wheat": {
+"type": "grain",
+"grow": 240,
+"giantGrow": 2922,
+"giantMult": 8.429634887586333,
+"baseExp": 15.184001669020134,
+"cost": {},
+"fc": 2,
+"fcGiant": 8,
+"special": [],
+"expNext": [
+16,
+28,
+276,
+4987
+]
+},
+"tulip": {
+"type": "flower",
+"grow": 480,
+"giantGrow": 4560,
+"giantMult": 6.865774692682712,
+"baseExp": 14.300679602681027,
+"cost": {},
+"fc": 2,
+"fcGiant": 8,
+"special": [],
+"expNext": [
+15,
+26,
+260,
+4697
+]
+},
+"potato": {
+"type": "vegetable",
+"grow": 1200,
+"giantGrow": 8212,
+"giantMult": 5.194780147513826,
+"baseExp": 11.52099800497921,
+"cost": {},
+"fc": 3,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+12,
+21,
+209,
+3784
+]
+},
+"raspberry": {
+"type": "berry",
+"grow": 360,
+"giantGrow": 3791,
+"giantMult": 7.481083224973289,
+"baseExp": 40.944602000254335,
+"cost": {},
+"fc": 2,
+"fcGiant": 8,
+"special": [],
+"expNext": [
+41,
+74,
+742,
+13446
+]
+},
+"barley": {
+"type": "grain",
+"grow": 600,
+"giantGrow": 5262,
+"giantMult": 6.41937151354131,
+"baseExp": 43.81208887848007,
+"cost": {},
+"fc": 2,
+"fcGiant": 8,
+"special": [],
+"expNext": [
+44,
+79,
+794,
+14388
+]
+},
+"dandelion": {
+"type": "flower",
+"grow": 90,
+"giantGrow": 1557,
+"giantMult": 11.161581717139734,
+"baseExp": 252.94232692346267,
+"cost": {},
+"fc": 1,
+"fcGiant": 7,
+"special": [],
+"expNext": [
+253,
+452,
+4584,
+83063
+]
+},
+"corn": {
+"type": "vegetable",
+"grow": 1800,
+"giantGrow": 10654,
+"giantMult": 4.580552404387173,
+"baseExp": 47.53264080250595,
+"cost": {},
+"fc": 3,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+48,
+85,
+862,
+15609
+]
+},
+"watermelon": {
+"type": "berry",
+"grow": 720,
+"giantGrow": 5916,
+"giantMult": 6.074815102714736,
+"baseExp": 138.11516934136708,
+"cost": {},
+"fc": 2,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+139,
+247,
+2503,
+45355
+]
+},
+"rice": {
+"type": "grain",
+"grow": 1440,
+"giantGrow": 9232,
+"giantMult": 4.909921520741435,
+"baseExp": 130.0803851366005,
+"cost": {},
+"fc": 3,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+131,
+233,
+2358,
+42717
+]
+},
+"rose": {
+"type": "flower",
+"grow": 2880,
+"giantGrow": 14406,
+"giantMult": 3.9519619047123506,
+"baseExp": 122.51302067671085,
+"cost": {},
+"fc": 3,
+"fcGiant": 10,
+"special": [],
+"expNext": [
+123,
+219,
+2221,
+40232
+]
+},
+"leek": {
+"type": "vegetable",
+"grow": 180,
+"giantGrow": 2429,
+"giantMult": 9.16359424802461,
+"baseExp": 1305.4422569333367,
+"cost": {},
+"fc": 1,
+"fcGiant": 7,
+"special": [],
+"expNext": [
+1306,
+2331,
+23657,
+428687
+]
+},
+"honeymelon": {
+"type": "berry",
+"grow": 2520,
+"giantGrow": 13222,
+"giantMult": 4.121779297013333,
+"baseExp": 314.89043761266305,
+"cost": {},
+"fc": 3,
+"fcGiant": 10,
+"special": [],
+"expNext": [
+315,
+563,
+5707,
+103406
+]
+},
+"rye": {
+"type": "grain",
+"grow": 420,
+"giantGrow": 4185,
+"giantMult": 7.145076811801374,
+"baseExp": 1688.7166235542247,
+"cost": {},
+"fc": 2,
+"fcGiant": 8,
+"special": [],
+"expNext": [
+1689,
+3015,
+30602,
+554548
+]
+},
+"daisy": {
+"type": "flower",
+"grow": 840,
+"giantGrow": 6531,
+"giantMult": 5.795776682484143,
+"baseExp": 1590.4763381607775,
+"cost": {},
+"fc": 2,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+1591,
+2840,
+28822,
+522288
+]
+},
+"cucumber": {
+"type": "vegetable",
+"grow": 150,
+"giantGrow": 2161,
+"giantMult": 9.657969963426773,
+"baseExp": 8127.374315214912,
+"cost": {},
+"fc": 1,
+"fcGiant": 7,
+"special": [],
+"expNext": [
+8128,
+14508,
+147280,
+2668902
+]
+},
+"grapes": {
+"type": "berry",
+"grow": 300,
+"giantGrow": 3372,
+"giantMult": 7.895129330053863,
+"baseExp": 7654.56818475495,
+"cost": {},
+"fc": 2,
+"fcGiant": 8,
+"special": [],
+"expNext": [
+7655,
+13664,
+138712,
+2513639
+]
+},
+"hops": {
+"type": "grain",
+"grow": 75,
+"giantGrow": 1385,
+"giantMult": 11.742362624638178,
+"baseExp": 30906.805616404083,
+"cost": {},
+"fc": 1,
+"fcGiant": 7,
+"special": [],
+"expNext": [
+30907,
+55169,
+560074,
+10149306
+]
+},
+"violet": {
+"type": "flower",
+"grow": 2160,
+"giantGrow": 11976,
+"giantMult": 4.326278786503915,
+"baseExp": 4499.567902699576,
+"cost": {},
+"fc": 3,
+"fcGiant": 10,
+"special": [],
+"expNext": [
+4500,
+8032,
+81539,
+1477587
+]
+},
+"sweetPotato": {
+"type": "vegetable",
+"grow": 690,
+"giantGrow": 5756,
+"giantMult": 6.1533596342502594,
+"baseExp": 15303.314487530868,
+"cost": {},
+"fc": 2,
+"fcGiant": 8,
+"special": [],
+"expNext": [
+15304,
+27317,
+277318,
+5025367
+]
+},
+"strawberry": {
+"type": "berry",
+"grow": 1620,
+"giantGrow": 9957,
+"giantMult": 4.733395354476783,
+"baseExp": 12882.815507216459,
+"cost": {},
+"fc": 3,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+12883,
+22996,
+233455,
+4230513
+]
+},
+"sesame": {
+"type": "grain",
+"grow": 270,
+"giantGrow": 3152,
+"giantMult": 8.144815517179003,
+"baseExp": 69088.87062483381,
+"cost": {},
+"fc": 2,
+"fcGiant": 8,
+"special": [],
+"expNext": [
+69089,
+123324,
+1251986,
+22687691
+]
+},
+"sunflower": {
+"type": "flower",
+"grow": 1680,
+"giantGrow": 10192,
+"giantMult": 4.680008792830874,
+"baseExp": 29399.34549310653,
+"cost": {},
+"fc": 3,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+29400,
+52478,
+532757,
+9654280
+]
+},
+"spinach": {
+"type": "vegetable",
+"grow": 345,
+"giantGrow": 3689,
+"giantMult": 7.576412120183233,
+"baseExp": 136229.83275599903,
+"cost": {},
+"fc": 2,
+"fcGiant": 8,
+"special": [],
+"expNext": [
+136230,
+243171,
+2468672,
+44735720
+]
+},
+"currant": {
+"type": "berry",
+"grow": 1080,
+"giantGrow": 7675,
+"giantMult": 5.3662929857913735,
+"baseExp": 93764.92098517991,
+"cost": {},
+"fc": 2,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+93765,
+167371,
+1699150,
+30790916
+]
+},
+"redwheat": {
+"type": "grain",
+"grow": 4080,
+"giantGrow": 18016,
+"giantMult": 3.5387146983566833,
+"baseExp": 56580.442219498436,
+"cost": {},
+"fc": 4,
+"fcGiant": 12,
+"special": [],
+"expNext": [
+56581,
+100997,
+1025316,
+18580122
+]
+},
+"poppy": {
+"type": "flower",
+"grow": 210,
+"giantGrow": 2682,
+"giantMult": 8.764261245138462,
+"baseExp": 690663.2948675773,
+"cost": {},
+"fc": 2,
+"fcGiant": 7,
+"special": [],
+"expNext": [
+690664,
+1232834,
+12515768,
+226802889
+]
+},
+"pumpkin": {
+"type": "vegetable",
+"grow": 3600,
+"giantGrow": 16625,
+"giantMult": 3.68237365193773,
+"baseExp": 144577.1178227182,
+"cost": {},
+"fc": 4,
+"fcGiant": 11,
+"special": [],
+"expNext": [
+144578,
+258071,
+2619936,
+47476836
+]
+},
+"blackberry": {
+"type": "berry",
+"grow": 1320,
+"giantGrow": 8730,
+"giantMult": 5.043892411387191,
+"baseExp": 446478.9542000952,
+"cost": {},
+"fc": 3,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+446479,
+796965,
+8090812,
+146616618
+]
+},
+"millet": {
+"type": "grain",
+"grow": 960,
+"giantGrow": 7116,
+"giantMult": 5.563982932467697,
+"baseExp": 853698.093968796,
+"cost": {},
+"fc": 2,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+853699,
+1523852,
+15470182,
+280340935
+]
+},
+"petunia": {
+"type": "flower",
+"grow": 1260,
+"giantGrow": 8473,
+"giantMult": 5.116925213982898,
+"baseExp": 1079757.48708565,
+"cost": {},
+"fc": 3,
+"fcGiant": 9,
+"special": [],
+"expNext": [
+1079758,
+1927368,
+19566689,
+354575259
+]
+},
+"chili": {
+"type": "vegetable",
+"grow": 2400,
+"giantGrow": 12815,
+"giantMult": 4.185747933972377,
+"baseExp": 1052274.7936053663,
+"cost": {},
+"fc": 3,
+"fcGiant": 10,
+"special": [],
+"expNext": [
+1052275,
+1878311,
+19068665,
+345550378
+]
+},
+"fern": {
+"type": "special",
+"grow": 600,
+"giantGrow": 5520,
+"giantMult": 7,
+"baseExp": 10,
+"cost": {
+"farm_grass": 15
+},
+"fc": 2,
+"fcGiant": 11,
+"special": [
+{
+"name": "currencyFarmVegetableGain",
+"type": "mult",
+"v1": 1.2100000000000002,
+"v10": 5.187484920200005
+},
+{
+"name": "currencyFarmBerryGain",
+"type": "mult",
+"v1": 1.2100000000000002,
+"v10": 5.187484920200005
+}
+],
+"expNext": [
+10,
+15,
+46,
+142
+]
+},
+"reed": {
+"type": "special",
+"grow": 1200,
+"giantGrow": 8400,
+"giantMult": 6,
+"baseExp": 12,
+"cost": {
+"farm_gold": 10
+},
+"fc": 3,
+"fcGiant": 13,
+"special": [
+{
+"name": "currencyFarmGrainGain",
+"type": "mult",
+"v1": 1.2100000000000002,
+"v10": 5.187484920200005
+},
+{
+"name": "currencyFarmFlowerGain",
+"type": "mult",
+"v1": 1.2100000000000002,
+"v10": 5.187484920200005
+}
+],
+"expNext": [
+12,
+18,
+55,
+170
+]
+},
+"wildflower": {
+"type": "special",
+"grow": 300,
+"giantGrow": 4080,
+"giantMult": 10,
+"baseExp": 25,
+"cost": {
+"farm_mixedSeeds": 1
+},
+"fc": 2,
+"fcGiant": 12,
+"special": [
+{
+"name": "farmCropGain",
+"type": "mult",
+"v1": 1.04,
+"v10": 1.4
+}
+],
+"expNext": [
+25,
+36,
+114,
+354
+]
+},
+"cactus": {
+"type": "special",
+"grow": 7200,
+"giantGrow": 34560,
+"giantMult": 4,
+"baseExp": 7,
+"cost": {
+"farm_cactusSeed": 1
+},
+"fc": 7,
+"fcGiant": 27,
+"special": [
+{
+"name": "farmExperience",
+"type": "mult",
+"v1": 1.03,
+"v10": 1.3
+}
+],
+"expNext": [
+7,
+11,
+32,
+100
+]
+},
+"cress": {
+"type": "special",
+"grow": 90,
+"giantGrow": 1200,
+"giantMult": 10,
+"baseExp": 80,
+"cost": {
+"farm_smallSeed": 2
+},
+"fc": 1,
+"fcGiant": 8,
+"special": [
+{
+"name": "farmRareDropChance",
+"type": "base",
+"v1": 0.01,
+"v10": 0.1
+}
+],
+"expNext": [
+80,
+115,
+363,
+1133
+]
+},
+"goldenRose": {
+"type": "special",
+"grow": 20160,
+"giantGrow": 69120,
+"giantMult": 3,
+"baseExp": 4,
+"cost": {
+"farm_gold": 250
+},
+"fc": 17,
+"fcGiant": 51,
+"special": [
+{
+"name": "currencyFarmPetalCap",
+"type": "base",
+"v1": 50,
+"v10": 500
+}
+],
+"expNext": [
+4,
+6,
+19,
+57
+]
+},
+"ancientFern": {
+"type": "special",
+"grow": 43200,
+"giantGrow": 144000,
+"giantMult": 3,
+"baseExp": 1,
+"cost": {
+"farm_ancientSeed": 1
+},
+"fc": 34,
+"fcGiant": 100,
+"special": [],
+"expNext": [
+1,
+2,
+5,
+15
+]
+}
+}
+}

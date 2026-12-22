@@ -1070,7 +1070,7 @@ const LAB = (() => {
   }
   // farm rare drops: is your base Rare drop chance above the crop's (negative) base chance?
   function dropCheck(e){
-    if (!ok || !S || !e || !e.id.startsWith('cur:farm_')) return '';
+    if (!ok || !S || !e || !/^(cur|cons):farm_/.test(e.id)) return '';
     const crops = Object.entries(S.farm.crop).map(([n, c]) => [n, c, (c.rareDrop || []).find(r => r.name === e.k)]).filter(x => x[2]);
     if (!crops.length) return '';
     const base = S.mult.items.farmRareDropChance?.baseCache ?? 0;

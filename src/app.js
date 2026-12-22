@@ -86,7 +86,7 @@ function search(q){
   for (const r of rows) {
     let sc = 0, hit = null;
     // subfeature pages: "horde equipment", "mining 2", "gas giant" (aliases in the key, name without the ·)
-    const subA = r.e.c === 'Subfeature' ? [norm(r.e.n).replace(/\s*·\s*/g, ' '), ...(r.e.al || []).map(norm)] : null;
+    const subA = (r.e.c === 'Subfeature' || (r.e.al && r.e.al.length)) ? [norm(r.e.n).replace(/\s*·\s*/g, ' '), ...(r.e.al || []).map(norm)] : null;
     if (subA && (subA.includes(nq) || subA.some(x => x.replace(/\s+/g, '') === nq.replace(/\s+/g, '')))) sc = 110; else if (subA && subA.some(a => a.startsWith(nq) && nq.length >= 3)) sc = 85; else
     if (r.n === nq) sc = 100; else if (r.n.startsWith(nq)) sc = 80; else if (r.n.includes(nq)) sc = 60;
     else if (r.a && (() => { const c = cardNum(r.e); const m = nq.match(/^([a-z]{2})?[\s-]*#?0*(\d+)$/); return m && c && +m[2] === c.n && (!m[1] || m[1] === c.p); })()) sc = 90;
@@ -223,7 +223,7 @@ function labHTML(e){ try { return LAB.forEntry(e); } catch (err) { console.warn(
 function rerenderCurrent(){ if (!currentId) return; const y = mainEl.scrollTop; renderEntry(BY[currentId]); mainEl.scrollTop = y; }
 function renderHome(){
   const counts = {}; DATA.forEach(e => counts[e.c] = (counts[e.c] || 0) + 1);
-  const starts = ['concept:tick','concept:gl','concept:prestige','concept:events','concept:mult','concept:overcap','concept:dweller','concept:cards','concept:general','concept:cryolab','concept:keep','concept:saving','feat:mining','feat:village','feat:horde','feat:farm','feat:gallery'].filter(id => BY[id]);
+  const starts = ['concept:tick','concept:gl','concept:prestige','concept:events','concept:mult','concept:overcap','concept:dweller','concept:cards','concept:general','concept:cryolab','concept:keep','concept:fertilizer','concept:saving','feat:mining','feat:village','feat:horde','feat:farm','feat:gallery'].filter(id => BY[id]);
   const info = LAB.info();
   pageEl.innerHTML = `<div class="home">
     <button type="button" class="back-btn" id="toList">← Index</button>
