@@ -32,6 +32,22 @@
       o.shiny = Object.keys(S.card?.card || {}).filter(k => S.card.card[k].foundShiny);
       o.book = Object.keys(S.school?.book || {}).filter(k => S.school.book[k].owned);
       o.unl = Object.keys(S.unlock || {}).filter(k => S.unlock[k].use);
+      // 1.16.1: itens (o que o jogador acha ou sobe de nível fora do Global level)
+      const keysIf = (obj, f) => Object.keys(obj || {}).filter(k => { try { return f(obj[k]); } catch { return false; } });
+      const lvls = (obj, f) => { const r = {}; for (const [k, x] of Object.entries(obj || {})) { let v = 0; try { v = f(x); } catch { /* ignore */ } if (v > 0) r[k] = v; } return r; };
+      o.equip = keysIf(S.horde?.items, x => x.found);
+      o.mast = lvls(S.horde?.items, x => x.found ? x.masteryLevel : 0);
+      o.heir = keysIf(S.horde?.heirloom, x => x.amount > 0);
+      o.trink = keysIf(S.horde?.trinket, x => x.amount > 0);
+      o.tower = lvls(S.horde?.tower, x => x.highest);
+      o.idea = keysIf(S.gallery?.idea, x => x.owned);
+      o.shape = keysIf(S.gallery?.shape, x => x.unlocked);
+      o.seed = keysIf(S.farm?.crop, x => x.found);
+      o.fbuild = keysIf(S.farm?.building, x => x.max > 0);
+      o.cons = keysIf(S.consumable, x => x.found);
+      o.craft = keysIf(S.village?.crafting, x => x.unlocked);
+      o.glyph = lvls(S.relic?.glyph, x => Math.floor(x.progress));
+      o.cryo = {}; for (const [f, c] of Object.entries(S.cryolab || {})) (c.level || []).forEach((l, i) => { if (l > 0) o.cryo[f + '.' + i] = l; });
       o.pres = {}; for (const k of Object.keys(S.stat || {})) if (/_prestigeCount$/.test(k)) o.pres[k] = st(k);
       o.off = S.system.offlineTime ?? 0; // muda a cada save carregado (abrir o jogo ou importar)
       o.tot = {}; for (const [k, v] of Object.entries(S.stat || {})) if (v.total > 0) o.tot[k] = v.total; // totais só sobem numa mesma linha do tempo
@@ -57,6 +73,11 @@
       for (const [k, v] of Object.entries(b.pres)) { const u = a.pres?.[k] ?? 0; if (v > u) add('pres', null, k, u, v); }
       const news = (kind, key) => { const old = new Set(a[key] || []); for (const k of b[key] || []) if (!old.has(k)) add(kind, null, k); };
       news('relic', 'relic'); news('note', 'note'); news('card', 'card'); news('shiny', 'shiny'); news('book', 'book'); news('unl', 'unl');
+      // itens: listas que só crescem e níveis que só sobem (snapshots antigos sem o campo não geram nada)
+      const newsIf = (kind, key) => { if (a[key]) news(kind, key); };
+      newsIf('equip', 'equip'); newsIf('heir', 'heir'); newsIf('trink', 'trink'); newsIf('idea', 'idea'); newsIf('shape', 'shape'); newsIf('seed', 'seed'); newsIf('fbuild', 'fbuild'); newsIf('cons', 'cons'); newsIf('craft', 'craft');
+      const ups = (kind, key) => { if (!a[key]) return; for (const [k, v] of Object.entries(b[key] || {})) { const u = a[key][k] ?? 0; if (v > u) add(kind, null, k, u, v); } };
+      ups('mast', 'mast'); ups('tower', 'tower'); ups('glyph', 'glyph'); ups('cryo', 'cryo');
       return { parts, items };
     }
     // ── um log por save (playerId). Formato: gcodex_hist2 = { pid: { since, ev: [...] } }, gcodex_hsnap2 = { pid: última foto }

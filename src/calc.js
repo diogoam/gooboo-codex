@@ -1095,7 +1095,10 @@ const LAB = (() => {
     const day = t => D(t, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
     const featOf = k => k.replace(/_prestigeCount$/, '');
     const nm = (id, k) => BY[id] ? link(id) : esc(k);
-    const cause = it => {
+    // 1.16.1: cada linha leva o ícone do jogo do verbete citado
+    const ICON_OF = { depth: () => 'feat:mining', zone: () => 'feat:horde', beauty: () => 'cur:gallery_beauty', crop: id => 'crop:' + id, house: id => 'upg:' + id, mile: id => 'craft:' + id, bp: id => 'class:' + id.split('.')[0], ach: id => 'ach:' + id, pres: id => 'feat:' + featOf(id), relic: id => 'relic:' + id, note: id => 'note:' + id, card: id => 'card:' + id, shiny: id => 'card:' + id, book: id => 'book:' + id, unl: id => 'unl:' + id, equip: id => 'equip:' + id, mast: id => 'equip:' + id, heir: id => 'heir:' + id, trink: id => 'trinket:' + id, tower: id => 'tower:' + id, idea: id => 'idea:' + id, shape: id => 'shape:' + id, seed: id => 'crop:' + id, fbuild: id => 'fbuild:' + id, cons: id => 'cons:' + id, craft: id => 'craft:' + id, glyph: id => 'glyph:' + id, cryo: id => 'feat:' + id.split('.')[0] };
+    const itIcon = it => { const f = ICON_OF[it.k]; let h = ''; try { h = f ? iconHTML(BY[f(it.id)]) : ''; } catch (err) { /* ignore */ } return h ? h + ' ' : ''; };
+    const cause0 = it => {
       const ab = it.a !== undefined ? ` <span class="num">${fmt(it.a, 0)} → ${fmt(it.b, 0)}</span>` : '';
       switch (it.k) {
         case 'depth': return `Record depth in ${link('feat:mining', it.id.endsWith('1') ? 'Mining (2nd mine)' : 'Mining')}${ab}`;
@@ -1113,18 +1116,35 @@ const LAB = (() => {
         case 'shiny': return `Shiny card: ${nm('card:' + it.id, it.id)}`;
         case 'book': return `New book: ${nm('book:' + it.id, it.id)}`;
         case 'unl': return `Unlocked: ${nm('unl:' + it.id, it.id)}`;
+        case 'equip': return `New equipment: ${nm('equip:' + it.id, it.id)}`;
+        case 'mast': return `${nm('equip:' + it.id, it.id)} mastery${ab}`;
+        case 'heir': return `New heirloom: ${nm('heir:' + it.id, it.id)}`;
+        case 'trink': return `New trinket: ${nm('trinket:' + it.id, it.id)}`;
+        case 'tower': return `${nm('tower:' + it.id, it.id)} highest floor${ab}`;
+        case 'idea': return `New idea: ${nm('idea:' + it.id, it.id)}`;
+        case 'shape': return `New shape: ${nm('shape:' + it.id, it.id)}`;
+        case 'seed': return `New seed: ${nm('crop:' + it.id, it.id)}`;
+        case 'fbuild': return `New farm building: ${nm('fbuild:' + it.id, it.id)}`;
+        case 'cons': return `Unlocked: ${nm('cons:' + it.id, it.id)}`;
+        case 'craft': return `New recipe: ${nm('craft:' + it.id, it.id)}`;
+        case 'glyph': return `Glyph ${nm('glyph:' + it.id, it.id)} level${ab}`;
+        case 'cryo': { const [f, i] = it.id.split('.'); return `${link('concept:cryolab', 'Cryo lab')} ${esc(GB.en?.subfeature?.[f]?.[i] || nm('feat:' + f, f))} level${ab}`; }
         default: return esc(it.k + ' ' + it.id);
       }
     };
+    const cause = it => itIcon(it) + cause0(it);
     // somas por janela de tempo
     const now = Date.now();
     const win = ms => { const o = {}; let tot = 0; for (const e of ev) if (e.t >= now - ms && !e.gone && !e.mark && !unsaved(e)) for (const [p, [a, b]] of Object.entries(e.parts)) { o[p] = (o[p] || 0) + (b - a); tot += b - a; } return { o, tot }; };
-    const kpi = (lbl, ms) => { const w = win(ms); const top = Object.entries(w.o).sort((x, y) => y[1] - x[1]).map(([p, n]) => `${glName(p)} +${n}`).join(', '); return `<div><small>${lbl}</small><b>+${w.tot} GL</b><span>${top || 'nothing yet'}</span></div>`; };
+    // 1.16.1: além do GL, o que entrou de itens na janela (achievements, relics, cards, equipamentos…)
+    const KIND_N = { ach: ['achievement level', 'achievement levels'], relic: ['relic', 'relics'], note: ['note', 'notes'], card: ['card', 'cards'], shiny: ['shiny card', 'shiny cards'], book: ['book', 'books'], unl: ['unlock', 'unlocks'], pres: ['prestige', 'prestiges'], equip: ['equipment', 'equipment'], mast: ['mastery level', 'mastery levels'], heir: ['heirloom', 'heirlooms'], trink: ['trinket', 'trinkets'], tower: ['tower floor', 'tower floors'], idea: ['idea', 'ideas'], shape: ['shape', 'shapes'], seed: ['seed', 'seeds'], fbuild: ['farm building', 'farm buildings'], cons: ['consumable', 'consumables'], craft: ['recipe', 'recipes'], glyph: ['glyph level', 'glyph levels'], cryo: ['Cryo lab level', 'Cryo lab levels'] };
+    const winItems = ms => { const c = {}; for (const e of ev) if (e.t >= now - ms && !e.gone && !e.mark && !unsaved(e)) for (const it of e.items || []) if (KIND_N[it.k]) c[it.k] = (c[it.k] || 0) + (it.a !== undefined && it.b !== undefined && it.k !== 'pres' ? Math.max(1, it.b - it.a) : 1); return Object.entries(c).sort((x, y) => y[1] - x[1]).map(([k, n]) => `${n} ${KIND_N[k][n === 1 ? 0 : 1]}`); };
+    const kpi = (lbl, ms) => { const w = win(ms); const top = Object.entries(w.o).sort((x, y) => y[1] - x[1]).map(([p, n]) => `${glName(p)} +${n}`).join(', '); const its = winItems(ms); return `<div><small>${lbl}</small><b>+${w.tot} GL</b><span>${top || (its.length ? 'no Global level' : 'nothing yet')}</span>${its.length ? `<span class="hist-items">Also: ${its.join(', ')}</span>` : ''}</div>`; };
     const since = H.since();
     let body = '';
     if (hs.summarySince && Date.now() - hs.summarySince > tolS) body += `<div class="banner own">⚠ <b>The game is not saving.</b> The offline summary has been open since ${hm(hs.summarySince)}; the game does not save on that screen, even while the helpers play. Close it.</div>`;
     if (hs.lastSave && hs.savePid === hs.pid) body += `<p class="hint">Last game save: ${esc(day(hs.lastSave) + ' ' + hm(hs.lastSave))}. Entries newer than that are marked "not saved" after 2 minutes and do not count in the totals until the game saves.</p>`;
-    if (!ev.length) body = `<div class="banner">Nothing recorded yet. The Codex checks your game every 20 seconds (also with the panel closed and the game minimized) and lists here every change: each Global level point with what caused it, plus new achievements, relics, notes, cards, books, unlocks and prestiges.</div>`;
+    if (!ev.length) body = `<div class="banner">Nothing recorded yet. The Codex checks your game every 20 seconds (also with the panel closed and the game minimized) and lists here every change: each Global level point with what caused it, plus new achievements, relics, notes, cards, books, unlocks, prestiges and items (equipment and mastery, heirlooms, trinkets, tower floors, ideas, shapes, seeds, farm buildings, fertilizers, recipes, glyph and Cryo lab levels).</div>`;
     let lastDay = '';
     for (const e of ev.slice(0, 300)) {
       const dd = day(e.t); if (dd !== lastDay) { body += `<h3 class="mh">${esc(dd)}</h3>`; lastDay = dd; }

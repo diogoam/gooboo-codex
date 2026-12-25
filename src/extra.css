@@ -71,3 +71,5 @@ details.back ul.men{columns:1;margin-bottom:8px}
 .cardart .gi{position:absolute;color:var(--ink)}
 ul.where li{margin:4px 0}
 ul.where .gi{color:var(--muted)}
+
+.kpis .hist-items{display:block;margin-top:4px}
