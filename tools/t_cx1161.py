@@ -21,8 +21,8 @@ with sync_playwright() as p:
     pg.wait_for_function("(()=>{try{const o=JSON.parse(localStorage.gcodex_hsnap2||'{}');return Object.values(o).some(x=>x.equip)}catch{return false}})()",timeout=40000); pg.wait_for_timeout(500)  # 1ª foto (base)
     base=pg.evaluate("JSON.parse(localStorage.gcodex_hsnap2||'{}')"); snap=list(base.values())[0] if base else {}
     ok('snapshot now has the item lists', all(k in snap for k in ['equip','mast','heir','trink','tower','idea','shape','seed','fbuild','cons','craft','glyph','cryo']), list(snap.keys())[-15:])
-    # simula achados no jogo (só no teste, direto no estado)
-    pg.evaluate(f"""()=>{{const S={APP}.state;S.horde.items.natureStone.found=true;S.horde.items.dagger.masteryLevel+=1;S.horde.trinket.toxins.amount=Math.max(1,S.horde.trinket.toxins.amount);S.horde.tower.brick.highest+=2;const c=Object.keys(S.farm.crop).find(k=>!S.farm.crop[k].found);S.farm.crop[c].found=true;window.__seed=c;}}""")
+    # simula achados no jogo (o equipamento é um que ainda não foi achado: o tempo offline do save pode achar algum antes) (só no teste, direto no estado)
+    pg.evaluate(f"""()=>{{const S={APP}.state;const q=Object.keys(S.horde.items).find(k=>!S.horde.items[k].found);if(q)S.horde.items[q].found=true;window.__eq=q;S.horde.items.dagger.masteryLevel+=1;S.horde.trinket.toxins.amount=Math.max(1,S.horde.trinket.toxins.amount);S.horde.tower.brick.highest+=2;const c=Object.keys(S.farm.crop).find(k=>!S.farm.crop[k].found);S.farm.crop[c].found=true;window.__seed=c;}}""")
     pg.wait_for_timeout(22000)
     ev=pg.evaluate("Object.values(JSON.parse(localStorage.gcodex_hist2||'{}'))[0]?.ev||[]")
     items=[i for e in ev for i in e.get('items',[])]
