@@ -1,0 +1,4269 @@
+{
+"mult": {
+"currencyEventSaplingGain": null,
+"currencyEventYarnGain": null,
+"currencyEventDoughGain": null,
+"currencyEventSnowGain": null,
+"snowdownPetAttack": "Pet attack",
+"snowdownPetHealth": "Pet health",
+"snowdownCritRating": "Crit rating",
+"snowdownPetCritRating": "Pet crit rating",
+"snowdownPetBlockRating": "Pet block rating",
+"snowdownDefense": "Defense",
+"snowdownBlockRating": "Block rating",
+"snowdownHealth": "Health",
+"snowdownAttack": "Attack",
+"weatherChaosFishingTime": "Fishing time",
+"weatherChaosFishSizeAverage": "Average fish size",
+"weatherChaosTrashGain": "Trash gain",
+"weatherChaosFishChance": "Fish chance",
+"currencyEventAlgaeGain": null,
+"weatherChaosFishSizeMax": "Maximum fish size",
+"weatherChaosFishingPower": "Fishing power",
+"currencyEventDriftwoodGain": null,
+"currencyEventSlimeGain": null,
+"weatherChaosTreasureChance": "Treasure chance",
+"currencyEventPlasticGain": null,
+"weatherChaosIgnoreWeather": "Ignore weather",
+"weatherChaosFishDoubleChance": "Double fish chance",
+"weatherChaosAlgaeWeight": "Algae weight",
+"weatherChaosDriftwoodWeight": "Driftwood weight",
+"weatherChaosPlasticWeight": "Plastic weight",
+"currencyEventEssenceGain": null,
+"nightHuntRitualHintChance": "Ritual hint chance",
+"nightHuntRitualStability": "Ritual stability",
+"nightHuntRitualSuccessChance": "Ritual success chance",
+"nightHuntRitualFamiliarity": "Ritual familiarity",
+"autocollectMult": null,
+"currencyEventMusicGain": null,
+"currencyEventVegetableGain": null,
+"currencyEventRawMeatGain": null,
+"currencyEventSandGain": null,
+"currencyEventSaltGain": null,
+"currencyEventCoalGain": null,
+"summerFestivalTerraform": null,
+"pearlChance": null,
+"currencyEventFreshWaterGain": null,
+"currencyEventRawFishGain": null,
+"summerFestivalBuildQueueSpeed": "Build queue speed",
+"summerFestivalMaterialGain": "Material gain",
+"summerFestivalMaterialStackCap": "Material stack capacity",
+"currencyEventPepperGain": null,
+"currencyEventHoneyGain": null,
+"currencyEventCitrusFruitGain": null
+},
+"sd": {
+"forest": {
+"type": "producer",
+"icon": "mdi-forest",
+"max": null,
+"name": "Forest",
+"desc": "",
+"effect": [
+{
+"name": "currencyEventSaplingGain",
+"type": "base",
+"v": [
+0.08,
+0.36,
+1.28,
+11.52,
+1239.04
+]
+}
+],
+"lvls": [
+1,
+2,
+3,
+5,
+10
+],
+"pet": null,
+"petName": null
+},
+"shepherd": {
+"type": "producer",
+"icon": "mdi-sheep",
+"max": null,
+"name": "Shepherd",
+"desc": "",
+"effect": [
+{
+"name": "currencyEventYarnGain",
+"type": "base",
+"v": [
+0.08,
+0.36,
+1.28,
+11.52,
+1239.04
+]
+}
+],
+"lvls": [
+1,
+2,
+3,
+5,
+10
+],
+"pet": null,
+"petName": null
+},
+"rollingPin": {
+"type": "producer",
+"icon": "mdi-arrow-top-right-bottom-left-bold",
+"max": null,
+"name": "Rolling pin",
+"desc": "",
+"effect": [
+{
+"name": "currencyEventDoughGain",
+"type": "base",
+"v": [
+0.08,
+0.36,
+1.28,
+11.52,
+1239.04
+]
+}
+],
+"lvls": [
+1,
+2,
+3,
+5,
+10
+],
+"pet": null,
+"petName": null
+},
+"snowCannon": {
+"type": "producer",
+"icon": "mdi-snowflake-alert",
+"max": null,
+"name": "Snow cannon",
+"desc": "",
+"effect": [
+{
+"name": "currencyEventSnowGain",
+"type": "base",
+"v": [
+0.08,
+0.36,
+1.28,
+11.52,
+1239.04
+]
+}
+],
+"lvls": [
+1,
+2,
+3,
+5,
+10
+],
+"pet": null,
+"petName": null
+},
+"snowOwl": {
+"type": "pet",
+"icon": "mdi-owl",
+"max": 1,
+"name": null,
+"desc": "",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": {
+"attack": 3,
+"health": 15,
+"defense": 0,
+"critRating": 0,
+"blockRating": 0
+},
+"petName": "Snow owl"
+},
+"dog": {
+"type": "pet",
+"icon": "mdi-dog",
+"max": 1,
+"name": null,
+"desc": "",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": {
+"attack": 2.5,
+"health": 15,
+"defense": 1,
+"critRating": 0,
+"blockRating": 0
+},
+"petName": "Dog"
+},
+"cat": {
+"type": "pet",
+"icon": "mdi-cat",
+"max": 1,
+"name": null,
+"desc": "",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": {
+"attack": 2.75,
+"health": 12,
+"defense": 0,
+"critRating": 20,
+"blockRating": 0
+},
+"petName": "Cat"
+},
+"penguin": {
+"type": "pet",
+"icon": "mdi-penguin",
+"max": 1,
+"name": null,
+"desc": "",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": {
+"attack": 2.25,
+"health": 24,
+"defense": 0,
+"critRating": 0,
+"blockRating": 0
+},
+"petName": "Penguin"
+},
+"rabbit": {
+"type": "pet",
+"icon": "mdi-rabbit",
+"max": 1,
+"name": null,
+"desc": "",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": {
+"attack": 2.75,
+"health": 10,
+"defense": 0,
+"critRating": 30,
+"blockRating": 30
+},
+"petName": "Rabbit"
+},
+"turtle": {
+"type": "pet",
+"icon": "mdi-tortoise",
+"max": 1,
+"name": null,
+"desc": "",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": {
+"attack": 1.75,
+"health": 20,
+"defense": 3,
+"critRating": 0,
+"blockRating": 25
+},
+"petName": "Turtle"
+},
+"animalTooth": {
+"type": "petBoost",
+"icon": "mdi-tooth",
+"max": null,
+"name": "Animal tooth",
+"desc": "",
+"effect": [
+{
+"name": "snowdownPetAttack",
+"type": "base",
+"v": [
+0.5,
+1,
+1.5
+]
+},
+{
+"name": "snowdownPetAttack",
+"type": "mult",
+"v": [
+1.1,
+1.2,
+1.3
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"collar": {
+"type": "petBoost",
+"icon": "mdi-dog-service",
+"max": null,
+"name": "Collar",
+"desc": "",
+"effect": [
+{
+"name": "snowdownPetHealth",
+"type": "base",
+"v": [
+5,
+10,
+15
+]
+},
+{
+"name": "snowdownPetHealth",
+"type": "mult",
+"v": [
+1.1,
+1.2,
+1.3
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"chili": {
+"type": "petBoost",
+"icon": "mdi-chili-mild",
+"max": null,
+"name": "Chili",
+"desc": "",
+"effect": [
+{
+"name": "snowdownCritRating",
+"type": "base",
+"v": [
+8,
+16,
+24
+]
+},
+{
+"name": "snowdownPetCritRating",
+"type": "base",
+"v": [
+10,
+20,
+30
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"drumstick": {
+"type": "petBoost",
+"icon": "mdi-food-drumstick",
+"max": null,
+"name": "Drumstick",
+"desc": "",
+"effect": [
+{
+"name": "snowdownPetAttack",
+"type": "mult",
+"v": [
+1.1,
+1.2,
+1.3
+]
+},
+{
+"name": "snowdownPetHealth",
+"type": "mult",
+"v": [
+1.1,
+1.2,
+1.3
+]
+},
+{
+"name": "snowdownPetBlockRating",
+"type": "base",
+"v": [
+5,
+10,
+15
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"mouse": {
+"type": "petBoost",
+"icon": "mdi-rodent",
+"max": 5,
+"name": "Mouse",
+"desc": "Heal the player 1 when one of your pets attack",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"bone": {
+"type": "petBoost",
+"icon": "mdi-bone",
+"max": 5,
+"name": "Bone",
+"desc": "Your pets heal 1 when they attack",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"gravestone": {
+"type": "petBoost",
+"icon": "mdi-grave-stone",
+"max": 3,
+"name": "Gravestone",
+"desc": "Pet freezes heal the player and other pets 15",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"spikedCollar": {
+"type": "petBoost",
+"icon": "mdi-decagram-outline",
+"max": 1,
+"name": "Spiked collar",
+"desc": "30 crit and block rating on a random pet, this bonus transfers to another random pet on freeze",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"heartCollar": {
+"type": "petBoost",
+"icon": "mdi-heart-outline",
+"max": 3,
+"name": "Heart collar",
+"desc": "A random pet gets revived once",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"treatBag": {
+"type": "petBoost",
+"icon": "mdi-sack",
+"max": null,
+"name": "Treat bag",
+"desc": "Pets can choose to heal for 50% max health instead of attacking. 3 treats per bag",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"tennisBall": {
+"type": "petBoost",
+"icon": "mdi-tennis-ball",
+"max": 1,
+"name": "Tennis ball",
+"desc": "All pets get revived when the player freezes",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"appleJuice": {
+"type": "tank",
+"icon": "mdi-cup",
+"max": null,
+"name": "Apple juice",
+"desc": "The player can choose to heal for 50% max health instead of attacking. Single use",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"hotWater": {
+"type": "tank",
+"icon": "mdi-needle",
+"max": 1,
+"name": "Hot water",
+"desc": "The player gets revived once with 25% health",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"dumbbell": {
+"type": "tank",
+"icon": "mdi-dumbbell",
+"max": 5,
+"name": "Dumbbell",
+"desc": "The player gets 0.5 attack on attack",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"target": {
+"type": "tank",
+"icon": "mdi-bullseye",
+"max": 5,
+"name": "Target",
+"desc": "The player gets 4 crit rating on attack",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"gloves": {
+"type": "tank",
+"icon": "mdi-hand-back-left",
+"max": 5,
+"name": "Gloves",
+"desc": "The player gets 0.2 attack and 1 crit rating when attacked",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"snowboard": {
+"type": "crit",
+"icon": "mdi-snowboard",
+"max": 1,
+"name": "Snowboard",
+"desc": "First 5 player attacks crit",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"tea": {
+"type": "crit",
+"icon": "mdi-tea",
+"max": 3,
+"name": "Tea",
+"desc": "The player heals 25 and crits on the next attack after an enemy freezes",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"starShield": {
+"type": "crit",
+"icon": "mdi-shield-star",
+"max": 1,
+"name": "Star shield",
+"desc": "The player gets 5 defense in the first 3 turns",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"coffee": {
+"type": "crit",
+"icon": "mdi-coffee",
+"max": 3,
+"name": "Coffee",
+"desc": "The player heals 8 on crit",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"pebbles": {
+"type": "crit",
+"icon": "mdi-chart-bubble",
+"max": 1,
+"name": "Pebbles",
+"desc": "The player stuns targets on crit for 1 turn",
+"effect": [],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"sunShield": {
+"type": "regular",
+"icon": "mdi-shield-sun",
+"max": null,
+"name": "Sun shield",
+"desc": "",
+"effect": [
+{
+"name": "snowdownDefense",
+"type": "base",
+"v": [
+2,
+4,
+6
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"moonShield": {
+"type": "regular",
+"icon": "mdi-shield-moon",
+"max": null,
+"name": "Moon shield",
+"desc": "",
+"effect": [
+{
+"name": "snowdownDefense",
+"type": "base",
+"v": [
+1,
+2,
+3
+]
+},
+{
+"name": "snowdownBlockRating",
+"type": "base",
+"v": [
+5,
+10,
+15
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"fireplace": {
+"type": "regular",
+"icon": "mdi-fireplace",
+"max": null,
+"name": "Fireplace",
+"desc": "",
+"effect": [
+{
+"name": "snowdownHealth",
+"type": "base",
+"v": [
+10,
+20,
+30
+]
+},
+{
+"name": "snowdownHealth",
+"type": "mult",
+"v": [
+1.1,
+1.2,
+1.3
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"sharpSnowflake": {
+"type": "regular",
+"icon": "mdi-snowflake-variant",
+"max": null,
+"name": "Sharp snowflake",
+"desc": "",
+"effect": [
+{
+"name": "snowdownAttack",
+"type": "mult",
+"v": [
+1.1,
+1.2,
+1.3
+]
+},
+{
+"name": "snowdownCritRating",
+"type": "base",
+"v": [
+5,
+10,
+15
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"candyCane": {
+"type": "regular",
+"icon": "mdi-candycane",
+"max": null,
+"name": "Candy cane",
+"desc": "",
+"effect": [
+{
+"name": "snowdownHealth",
+"type": "base",
+"v": [
+15,
+30,
+45
+]
+},
+{
+"name": "snowdownBlockRating",
+"type": "base",
+"v": [
+5,
+10,
+15
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"shovel": {
+"type": "regular",
+"icon": "mdi-shovel",
+"max": null,
+"name": "Shovel",
+"desc": "",
+"effect": [
+{
+"name": "snowdownAttack",
+"type": "base",
+"v": [
+1,
+2,
+3
+]
+},
+{
+"name": "snowdownAttack",
+"type": "mult",
+"v": [
+1.1,
+1.2,
+1.3
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+},
+"turkey": {
+"type": "regular",
+"icon": "mdi-food-turkey",
+"max": null,
+"name": "Turkey",
+"desc": "",
+"effect": [
+{
+"name": "snowdownAttack",
+"type": "base",
+"v": [
+1,
+2,
+3
+]
+},
+{
+"name": "snowdownHealth",
+"type": "mult",
+"v": [
+1.1,
+1.2,
+1.3
+]
+}
+],
+"lvls": [
+1,
+2,
+3
+],
+"pet": null,
+"petName": null
+}
+},
+"sdConst": {
+"fightCost": 8,
+"rerollCost": 30
+},
+"bf": {
+"daisy": {
+"icon": "mdi-flower",
+"color": "pale-yellow",
+"baseValue": 10,
+"humusPrice": 1,
+"tokens": 2,
+"unlock": null,
+"name": "Daisy"
+},
+"poppy": {
+"icon": "mdi-flower-tulip",
+"color": "pale-red",
+"baseValue": 30000,
+"humusPrice": 5,
+"tokens": 5,
+"unlock": "bloomPoppyFlower",
+"name": "Poppy"
+},
+"iris": {
+"icon": "mdi-flower",
+"color": "purple",
+"baseValue": 10000000,
+"humusPrice": 10,
+"tokens": 9,
+"unlock": "bloomIrisFlower",
+"name": "Iris"
+},
+"lily": {
+"icon": "mdi-flower",
+"color": "white",
+"baseValue": 3000000000,
+"humusPrice": 15,
+"tokens": 14,
+"unlock": "bloomLilyFlower",
+"name": "Lily"
+},
+"orchid": {
+"icon": "mdi-flower",
+"color": "pink",
+"baseValue": 1000000000000,
+"humusPrice": 20,
+"tokens": 20,
+"unlock": "bloomOrchidFlower",
+"name": "Orchid"
+},
+"cornflower": {
+"icon": "mdi-flower",
+"color": "blue",
+"baseValue": 300000000000000,
+"humusPrice": 25,
+"tokens": 27,
+"unlock": "bloomCornflowerFlower",
+"name": "Cornflower"
+}
+},
+"bg": {
+"valuable": {
+"icon": "mdi-shimmer",
+"name": "Valuable",
+"desc": "3x blossom value"
+},
+"mutating": {
+"icon": "mdi-multiplication",
+"name": "Mutating",
+"desc": "2x gene chance"
+},
+"splitting": {
+"icon": "mdi-call-split",
+"name": "Splitting",
+"desc": "25% chance to breed 2 new flowers"
+},
+"resistant": {
+"icon": "mdi-shield-bug",
+"name": "Resistant",
+"desc": "+10% tier chance"
+},
+"huge": {
+"icon": "mdi-resize",
+"name": "Huge",
+"desc": "+1 tier and consume this gene on merge"
+}
+},
+"cc": {
+"tealight": {
+"icon": "mdi-light-recessed",
+"cost": 15,
+"duration": 30,
+"soot": 5,
+"lightMult": 25,
+"name": "Tealight"
+},
+"regular": {
+"icon": "mdi-candle",
+"cost": 36,
+"duration": 3600,
+"soot": 25,
+"lightMult": 1.25,
+"name": "Candle"
+},
+"aroma": {
+"icon": "mdi-candle",
+"cost": 48,
+"duration": 14400,
+"soot": 20,
+"lightMult": 1.5,
+"name": "Scented candle"
+},
+"chandelier": {
+"icon": "mdi-candelabra-fire",
+"cost": 75,
+"duration": 900,
+"soot": 30,
+"lightMult": 7,
+"name": "Chandelier"
+}
+},
+"sfb": {
+"collector": {
+"icon": "mdi-warehouse",
+"shape": {
+"0": "land"
+},
+"name": "Collector",
+"desc": "Automatically collects resources from adjacent tiles",
+"price": [
+{
+"event_log": 750
+},
+{
+"event_log": 4500
+},
+{
+"event_log": 27000
+}
+],
+"time": [
+180,
+243,
+328
+],
+"effect": [
+{
+"name": "autocollectMult",
+"type": "summerFestivalBuildingMult",
+"v": [
+1.3,
+1.9,
+2.8
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 0,
+"action": {}
+},
+"mainStage": {
+"icon": "mdi-boombox",
+"shape": {
+"0": "land",
+"1": "land",
+"2": "land",
+"3": "land",
+"4": "land"
+},
+"name": "Main stage",
+"desc": "Produces music and unlocks more buildings",
+"price": [
+{
+"event_log": 4500,
+"event_coconut": 3000
+},
+{
+"event_log": 500000,
+"event_shell": 200000,
+"event_solidPlate": 750
+},
+{
+"event_log": 200000000,
+"event_solidPlate": 10000,
+"event_sandstone": 30000
+}
+],
+"time": [
+900,
+2700,
+8100
+],
+"effect": [
+{
+"name": "currencyEventMusicGain",
+"type": "base",
+"v": [
+1,
+2,
+4
+]
+}
+],
+"maxLevel": null,
+"maxAmount": 1,
+"stageLevel": 0,
+"action": {}
+},
+"speaker": {
+"icon": "mdi-speaker",
+"shape": {
+"0": "land"
+},
+"name": "Speaker",
+"desc": "",
+"price": [
+{
+"event_log": 10000,
+"event_coconut": 3000
+},
+{
+"event_log": 250000,
+"event_coconut": 75000
+},
+{
+"event_log": 6250000,
+"event_coconut": 1875000
+}
+],
+"time": [
+600,
+1200,
+2400
+],
+"effect": [
+{
+"name": "currencyEventMusicGain",
+"type": "base",
+"v": [
+0.5,
+1,
+2
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 1,
+"action": {}
+},
+"vegetablePatch": {
+"icon": "mdi-sprout",
+"shape": {
+"0": "land",
+"1": "land",
+"4": "land"
+},
+"name": "Vegetable patch",
+"desc": "",
+"price": [
+{
+"event_log": 37500
+},
+{
+"event_log": 450000
+},
+{
+"event_log": 5400000
+}
+],
+"time": [
+1500,
+2250,
+3375
+],
+"effect": [
+{
+"name": "currencyEventVegetableGain",
+"type": "base",
+"v": [
+0.05,
+0.08750000000000001,
+0.153125
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 1,
+"action": {}
+},
+"sawmill": {
+"icon": "mdi-saw-blade",
+"shape": {
+"0": "land",
+"1": "land"
+},
+"name": "Sawmill",
+"desc": "Cut building materials into components",
+"price": [
+{
+"event_stoneBlock": 440000
+},
+{
+"event_stoneBlock": 7040000
+},
+{
+"event_stoneBlock": 112640000
+}
+],
+"time": [
+1800,
+2700,
+4050
+],
+"effect": [],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 1,
+"action": {
+"cutPlates": {
+"icon": "mdi-layers",
+"name": "Cut plates",
+"input": {
+"event_log": 1000,
+"event_stoneBlock": 800
+},
+"output": {
+"event_solidPlate": 1
+},
+"minLevel": 1,
+"speed": [
+0.01,
+0.02,
+0.04
+]
+},
+"cutSandstone": {
+"icon": "mdi-wall",
+"name": "Cut sandstone",
+"input": {
+"event_sand": 400,
+"event_stoneBlock": 600
+},
+"output": {
+"event_sandstone": 1
+},
+"minLevel": 3,
+"speed": [
+0.02,
+0.04,
+0.08
+]
+},
+"smeltSteel": {
+"icon": "mdi-gold",
+"name": "Smelt steel",
+"input": {
+"event_metalPart": 20,
+"event_freshWater": 500
+},
+"output": {
+"event_hardSteel": 1
+},
+"minLevel": 5,
+"speed": [
+0.016,
+0.032,
+0.064
+]
+},
+"combineMaterial": {
+"icon": "mdi-pillar",
+"name": "Combine material",
+"input": {
+"event_solidPlate": 10,
+"event_sandstone": 10,
+"event_hardSteel": 10
+},
+"output": {
+"event_compositePlate": 1
+},
+"minLevel": 7,
+"speed": [
+0.002,
+0.004,
+0.008
+]
+}
+}
+},
+"kitchen": {
+"icon": "mdi-countertop",
+"shape": {
+"0": "land",
+"1": "land",
+"3": "land",
+"5": "land"
+},
+"name": "Kitchen",
+"desc": "Produces meals using ingredients",
+"price": [
+{
+"event_solidPlate": 80,
+"event_coconut": 1200000
+},
+{
+"event_solidPlate": 800,
+"event_coconut": 36000000
+},
+{
+"event_solidPlate": 8000,
+"event_coconut": 1080000000
+}
+],
+"time": [
+2700,
+4050,
+6075
+],
+"effect": [],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 1,
+"action": {
+"coconutSalad": {
+"icon": "mdi-bowl-mix",
+"name": "Coconut salad",
+"input": {
+"event_coconut": 4000,
+"event_vegetable": 50
+},
+"output": {
+"event_coconutSalad": 1
+},
+"minLevel": 1,
+"speed": [
+0.004,
+0.008,
+0.016
+]
+},
+"saltyShell": {
+"icon": "mdi-set-all",
+"name": "Salty shell",
+"input": {
+"event_shell": 60000,
+"event_salt": 75
+},
+"output": {
+"event_saltyShell": 1
+},
+"minLevel": 3,
+"speed": [
+0.003,
+0.006,
+0.012
+]
+},
+"lemonCandy": {
+"icon": "mdi-candy",
+"name": "Lemon candy",
+"input": {
+"event_citrusFruit": 30,
+"event_honey": 20
+},
+"output": {
+"event_lemonCandy": 1
+},
+"minLevel": 5,
+"speed": [
+0.016,
+0.032,
+0.064
+]
+},
+"steak": {
+"icon": "mdi-food-steak",
+"name": "Steak",
+"input": {
+"event_cookedMeat": 10,
+"event_salt": 250,
+"event_pepper": 250
+},
+"output": {
+"event_steak": 1
+},
+"minLevel": 7,
+"speed": [
+0.002,
+0.004,
+0.008
+]
+},
+"fishSticks": {
+"icon": "mdi-tally-mark-4",
+"name": "Fish sticks",
+"input": {
+"event_cookedFish": 5,
+"event_citrusFruit": 250,
+"event_vegetable": 300
+},
+"output": {
+"event_fishSticks": 1
+},
+"minLevel": 9,
+"speed": [
+0.006,
+0.012,
+0.024
+]
+}
+}
+},
+"huntingArea": {
+"icon": "mdi-bow-arrow",
+"shape": {
+"0": "forest",
+"1": "land",
+"2": "land",
+"3": "land"
+},
+"name": "Hunting area",
+"desc": "",
+"price": [
+{
+"event_log": 6600000,
+"event_shell": 2400000
+},
+{
+"event_log": 165000000,
+"event_shell": 60000000
+},
+{
+"event_log": 4125000000,
+"event_shell": 1500000000
+}
+],
+"time": [
+5400,
+8100,
+12150
+],
+"effect": [
+{
+"name": "currencyEventRawMeatGain",
+"type": "base",
+"v": [
+0.004,
+0.007,
+0.01225
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 2,
+"action": {}
+},
+"hugeSpade": {
+"icon": "mdi-spade",
+"shape": {
+"0": "beach"
+},
+"name": "Huge spade",
+"desc": "Digs up sand from a beach",
+"price": [
+{
+"event_solidPlate": 12000
+},
+{
+"event_solidPlate": 72000
+},
+{
+"event_solidPlate": 432000
+}
+],
+"time": [
+9600,
+14400,
+21600
+],
+"effect": [
+{
+"name": "currencyEventSandGain",
+"type": "base",
+"v": [
+2,
+3.5,
+6.125
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 2,
+"action": {}
+},
+"mine": {
+"icon": "mdi-tunnel",
+"shape": {
+"0": "mountain"
+},
+"name": "Mine",
+"desc": "Extracts resoures from the mountain",
+"price": [
+{
+"event_log": 30000000,
+"event_solidPlate": 37500,
+"event_sandstone": 3300
+},
+{
+"event_log": 750000000,
+"event_solidPlate": 300000,
+"event_sandstone": 26400
+},
+{
+"event_log": 18750000000,
+"event_solidPlate": 2400000,
+"event_sandstone": 211200
+}
+],
+"time": [
+10800,
+16200,
+24300
+],
+"effect": [
+{
+"name": "currencyEventSaltGain",
+"type": "base",
+"v": [
+0.06,
+0.105,
+0.18375
+]
+},
+{
+"name": "currencyEventCoalGain",
+"type": "base",
+"v": [
+0.005,
+0.00875,
+0.0153125
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 2,
+"action": {}
+},
+"grill": {
+"icon": "mdi-grill",
+"shape": {
+"0": "land"
+},
+"name": "Grill",
+"desc": "Cooks food using coal",
+"price": [
+{
+"event_coconut": 100000000,
+"event_stoneBlock": 60000000
+},
+{
+"event_coconut": 2500000000,
+"event_stoneBlock": 1500000000
+},
+{
+"event_coconut": 62500000000,
+"event_stoneBlock": 37500000000
+}
+],
+"time": [
+7200,
+10800,
+16200
+],
+"effect": [],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 2,
+"action": {
+"cookMeat": {
+"icon": "mdi-food-steak",
+"name": "Cook meat",
+"input": {
+"event_rawMeat": 1,
+"event_coal": 1
+},
+"output": {
+"event_cookedMeat": 1
+},
+"minLevel": 1,
+"speed": [
+0.02,
+0.04,
+0.08
+]
+},
+"cookFish": {
+"icon": "mdi-fish",
+"name": "Cook fish",
+"input": {
+"event_rawFish": 1,
+"event_coal": 1
+},
+"output": {
+"event_cookedFish": 1
+},
+"minLevel": 2,
+"speed": [
+0.02,
+0.04,
+0.08
+]
+}
+}
+},
+"excavator": {
+"icon": "mdi-excavator",
+"shape": {
+"0": "land"
+},
+"name": "Excavator",
+"desc": "",
+"price": [
+{
+"event_solidPlate": 120000,
+"event_sandstone": 10000,
+"event_cocktail": 25
+},
+{
+"event_solidPlate": 120000,
+"event_sandstone": 10000,
+"event_cocktail": 25
+},
+{
+"event_solidPlate": 120000,
+"event_sandstone": 10000,
+"event_cocktail": 25
+}
+],
+"time": [
+3600,
+3600,
+3600
+],
+"effect": [
+{
+"name": "summerFestivalTerraform",
+"type": "unlock",
+"v": [
+true,
+true,
+true
+]
+}
+],
+"maxLevel": 1,
+"maxAmount": 1,
+"stageLevel": 2,
+"action": {}
+},
+"shellOpener": {
+"icon": "mdi-filter",
+"shape": {
+"0": "land",
+"1": "land",
+"3": "land"
+},
+"name": "Shell opener",
+"desc": "Opens shells for metal parts and rare items",
+"price": [
+{
+"event_coconut": 8500000000,
+"event_sandstone": 50000
+},
+{
+"event_coconut": 340000000000,
+"event_sandstone": 600000
+},
+{
+"event_coconut": 13600000000000,
+"event_sandstone": 7200000
+}
+],
+"time": [
+14400,
+21600,
+32400
+],
+"effect": [
+{
+"name": "pearlChance",
+"type": "summerFestivalBuildingBase",
+"v": [
+0.001,
+0.0012000000000000001,
+0.0014
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 3,
+"action": {
+"openShell": {
+"icon": "mdi-filter",
+"name": "Open shell",
+"input": {
+"event_shell": 20000
+},
+"output": {
+"event_metalPart": 3
+},
+"minLevel": 1,
+"speed": [
+0.02,
+0.04,
+0.08
+]
+}
+}
+},
+"waterPurifier": {
+"icon": "mdi-air-filter",
+"shape": {
+"0": "land",
+"1": "water"
+},
+"name": "Water purifier",
+"desc": "Cleans the salty ocean water and extracts salt",
+"price": [
+{
+"event_stoneBlock": 60000000000
+},
+{
+"event_stoneBlock": 1500000000000
+},
+{
+"event_stoneBlock": 37500000000000
+}
+],
+"time": [
+21600,
+32400,
+48600
+],
+"effect": [
+{
+"name": "currencyEventFreshWaterGain",
+"type": "base",
+"v": [
+0.08,
+0.14,
+0.245
+]
+},
+{
+"name": "currencyEventSaltGain",
+"type": "base",
+"v": [
+0.01,
+0.0175,
+0.030625
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 3,
+"action": {}
+},
+"fishingNet": {
+"icon": "mdi-spider-web",
+"shape": {
+"0": "water",
+"1": "water"
+},
+"name": "Fishing net",
+"desc": "Catches fish from the ocean",
+"price": [
+{
+"event_solidPlate": 350000,
+"event_sandstone": 405000
+},
+{
+"event_solidPlate": 3150000,
+"event_sandstone": 2835000
+},
+{
+"event_solidPlate": 28350000,
+"event_sandstone": 19845000
+}
+],
+"time": [
+28800,
+43200,
+64800
+],
+"effect": [
+{
+"name": "currencyEventRawFishGain",
+"type": "base",
+"v": [
+0.03,
+0.0525,
+0.091875
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 3,
+"action": {}
+},
+"lighthouse": {
+"icon": "mdi-lighthouse",
+"shape": {
+"0": "mountain"
+},
+"name": "Lighthouse",
+"desc": "",
+"price": [
+{
+"event_pearl": 1
+},
+{
+"event_pearl": 1
+},
+{
+"event_pearl": 1
+}
+],
+"time": [
+43200,
+43200,
+43200
+],
+"effect": [
+{
+"name": "summerFestivalBuildQueueSpeed",
+"type": "mult",
+"v": [
+2,
+2,
+2
+]
+},
+{
+"name": "summerFestivalMaterialGain",
+"type": "mult",
+"v": [
+1.5,
+1.5,
+1.5
+]
+},
+{
+"name": "summerFestivalMaterialStackCap",
+"type": "mult",
+"v": [
+5,
+5,
+5
+]
+}
+],
+"maxLevel": 1,
+"maxAmount": null,
+"stageLevel": 3,
+"action": {}
+},
+"pepperField": {
+"icon": "mdi-flower-outline",
+"shape": {
+"0": "palm",
+"1": "land"
+},
+"name": "Pepper field",
+"desc": "Grow and harvest pepper plants",
+"price": [
+{
+"event_coconut": 975000000000,
+"event_sandstone": 2750000
+},
+{
+"event_coconut": 24375000000000,
+"event_sandstone": 22000000
+},
+{
+"event_coconut": 609375000000000,
+"event_sandstone": 176000000
+}
+],
+"time": [
+57600,
+86400,
+129600
+],
+"effect": [
+{
+"name": "currencyEventPepperGain",
+"type": "base",
+"v": [
+0.6,
+1.05,
+1.8375
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 4,
+"action": {}
+},
+"beehive": {
+"icon": "mdi-beehive-outline",
+"shape": {
+"0": "forest"
+},
+"name": "Beehive",
+"desc": "Take honey from hard-working bees",
+"price": [
+{
+"event_log": 7100000000000,
+"event_hardSteel": 75
+},
+{
+"event_log": 177500000000000,
+"event_hardSteel": 450
+},
+{
+"event_log": 4437500000000000,
+"event_hardSteel": 2700
+}
+],
+"time": [
+72000,
+108000,
+162000
+],
+"effect": [
+{
+"name": "currencyEventHoneyGain",
+"type": "base",
+"v": [
+0.04,
+0.07,
+0.1225
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 4,
+"action": {}
+},
+"citrusPlantation": {
+"icon": "mdi-tree",
+"shape": {
+"0": "palm",
+"1": "land",
+"2": "land"
+},
+"name": "Citrus plantation",
+"desc": "Cultivates citrus fruit and harvests them",
+"price": [
+{
+"event_stoneBlock": 63000000000000,
+"event_solidPlate": 5000000
+},
+{
+"event_stoneBlock": 1575000000000000,
+"event_solidPlate": 40000000
+},
+{
+"event_stoneBlock": 39375000000000000,
+"event_solidPlate": 320000000
+}
+],
+"time": [
+86400,
+129600,
+194400
+],
+"effect": [
+{
+"name": "currencyEventCitrusFruitGain",
+"type": "base",
+"v": [
+0.12,
+0.21,
+0.3675
+]
+}
+],
+"maxLevel": null,
+"maxAmount": null,
+"stageLevel": 4,
+"action": {}
+}
+},
+"sfEff": {
+"autocollectMult": "Autocollect amount",
+"pearlChance": "Pearl chance"
+},
+"sfPos": {
+"0": "center",
+"1": "right",
+"2": "bottom right",
+"3": "bottom left",
+"4": "left",
+"5": "top left",
+"6": "top right"
+},
+"sft": {
+"beach": {
+"icon": "mdi-umbrella-beach",
+"color": "beige",
+"produces": "shell",
+"isLand": true,
+"terraform": {},
+"name": "Beach"
+},
+"water": {
+"icon": null,
+"color": "blue",
+"produces": null,
+"isLand": false,
+"terraform": {},
+"name": "Water"
+},
+"palm": {
+"icon": "mdi-palm-tree",
+"color": "pale-green",
+"produces": "coconut",
+"isLand": true,
+"terraform": {
+"plain": {
+"price": {},
+"reward": {
+"event_coal": 400
+}
+}
+},
+"name": "Palm tree"
+},
+"forest": {
+"icon": "mdi-tree",
+"color": "green",
+"produces": "log",
+"isLand": true,
+"terraform": {
+"plain": {
+"price": {},
+"reward": {
+"event_coal": 400
+}
+}
+},
+"name": "Forest"
+},
+"mountain": {
+"icon": "mdi-image-filter-hdr",
+"color": "grey",
+"produces": "stoneBlock",
+"isLand": false,
+"terraform": {},
+"name": "Mountain"
+},
+"plain": {
+"icon": null,
+"color": "light-green",
+"produces": null,
+"isLand": true,
+"terraform": {
+"forest": {
+"price": {
+"event_cocktail": 150
+},
+"reward": {}
+},
+"palm": {
+"price": {
+"event_cocktail": 175
+},
+"reward": {}
+}
+},
+"name": "Plains"
+}
+},
+"sftLand": "Land",
+"wf": {
+"bronzefish": {
+"icon": "mdi-fish",
+"iconSize": 1.1,
+"color": "pale-red",
+"size": 4.5,
+"location": "pond",
+"minPower": 0,
+"weight": 1.25,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Bronzefish"
+},
+"snail": {
+"icon": "mdi-snail",
+"iconSize": 0.6,
+"color": "green",
+"size": 2.7,
+"location": "pond",
+"minPower": 0,
+"weight": 3.7,
+"sun": null,
+"rain": true,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Snail"
+},
+"cablebiter": {
+"icon": "mdi-fish",
+"iconSize": 0.75,
+"color": "dark-grey",
+"size": 6,
+"location": "pond",
+"minPower": 5,
+"weight": 2.8,
+"sun": true,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Cablebiter"
+},
+"blueshimmer": {
+"icon": "mdi-fish",
+"iconSize": 1,
+"color": "pale-blue",
+"size": 7.8,
+"location": "pond",
+"minPower": 8,
+"weight": 2.2,
+"sun": null,
+"rain": null,
+"snow": true,
+"thunder": null,
+"wind": null,
+"name": "Blueshimmer"
+},
+"introvero": {
+"icon": "mdi-fish",
+"iconSize": 0.6,
+"color": "skyblue",
+"size": 6.2,
+"location": "pond",
+"minPower": 14,
+"weight": 0.1,
+"sun": false,
+"rain": true,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Introvero"
+},
+"zapling": {
+"icon": "mdi-fish",
+"iconSize": 0.7,
+"color": "yellow",
+"size": 4.1,
+"location": "pond",
+"minPower": 17,
+"weight": 1.6,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": true,
+"wind": null,
+"name": "Zapling"
+},
+"starcone": {
+"icon": "mdi-snail",
+"iconSize": 0.7,
+"color": "brown",
+"size": 2.4,
+"location": "pond",
+"minPower": 26,
+"weight": 3.1,
+"sun": null,
+"rain": null,
+"snow": true,
+"thunder": null,
+"wind": null,
+"name": "Starcone"
+},
+"phelaria": {
+"icon": "mdi-fish",
+"iconSize": 1.7,
+"color": "orange",
+"size": 6.4,
+"location": "pond",
+"minPower": 38,
+"weight": 0.55,
+"sun": null,
+"rain": false,
+"snow": false,
+"thunder": false,
+"wind": null,
+"name": "Phelaria"
+},
+"coldgil": {
+"icon": "mdi-fish",
+"iconSize": 0.9,
+"color": "teal",
+"size": 3.7,
+"location": "pond",
+"minPower": 50,
+"weight": 0.8,
+"sun": null,
+"rain": true,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Coldgil"
+},
+"silverbrass": {
+"icon": "mdi-fish",
+"iconSize": 1.15,
+"color": "light-grey",
+"size": 7.1,
+"location": "lake",
+"minPower": 0,
+"weight": 1.35,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Silverbrass"
+},
+"circlejelly": {
+"icon": "mdi-jellyfish",
+"iconSize": 0.85,
+"color": "light-blue",
+"size": 5.5,
+"location": "lake",
+"minPower": 42,
+"weight": 1.1,
+"sun": true,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Circlejelly"
+},
+"woodcrawler": {
+"icon": "mdi-bug",
+"iconSize": 0.7,
+"color": "wooden",
+"size": 2.8,
+"location": "lake",
+"minPower": 55,
+"weight": 2.3,
+"sun": false,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Woodcrawler"
+},
+"longdano": {
+"icon": "mdi-fish",
+"iconSize": 1.1,
+"color": "light-green",
+"size": 4,
+"location": "lake",
+"minPower": 61,
+"weight": 1.9,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": true,
+"name": "Longdano"
+},
+"legabara": {
+"icon": "mdi-fish",
+"iconSize": 1.8,
+"color": "dark-blue",
+"size": 9.2,
+"location": "lake",
+"minPower": 78,
+"weight": 0.05,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Legabara"
+},
+"biggiesnail": {
+"icon": "mdi-snail",
+"iconSize": 1.25,
+"color": "pale-purple",
+"size": 4.7,
+"location": "lake",
+"minPower": 90,
+"weight": 0.9,
+"sun": null,
+"rain": true,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Biggiesnail"
+},
+"sunshine": {
+"icon": "mdi-fish",
+"iconSize": 1,
+"color": "orange",
+"size": 5.1,
+"location": "lake",
+"minPower": 115,
+"weight": 0.2,
+"sun": true,
+"rain": null,
+"snow": null,
+"thunder": true,
+"wind": null,
+"name": "Sunshine"
+},
+"platiglob": {
+"icon": "mdi-fish",
+"iconSize": 1.2,
+"color": "blue-grey",
+"size": 10.3,
+"location": "river",
+"minPower": 0,
+"weight": 1.45,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Platiglob"
+},
+"stormdazer": {
+"icon": "mdi-fish",
+"iconSize": 0.9,
+"color": "yellow",
+"size": 9.3,
+"location": "river",
+"minPower": 104,
+"weight": 2.2,
+"sun": null,
+"rain": true,
+"snow": null,
+"thunder": true,
+"wind": null,
+"name": "Stormdazer"
+},
+"riverTurtle": {
+"icon": "mdi-turtle",
+"iconSize": 1.15,
+"color": "pale-green",
+"size": 12,
+"location": "river",
+"minPower": 128,
+"weight": 1.1,
+"sun": null,
+"rain": null,
+"snow": false,
+"thunder": false,
+"wind": false,
+"name": "River turtle"
+},
+"streamsnail": {
+"icon": "mdi-snail",
+"iconSize": 0.8,
+"color": "lime",
+"size": 7.2,
+"location": "river",
+"minPower": 145,
+"weight": 1.1,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": true,
+"name": "Streamsnail"
+},
+"ralmon": {
+"icon": "mdi-fish",
+"iconSize": 1.5,
+"color": "red",
+"size": 11.6,
+"location": "river",
+"minPower": 170,
+"weight": 2.15,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Ralmon"
+},
+"wonelle": {
+"icon": "mdi-fish",
+"iconSize": 1.3,
+"color": "light-grey",
+"size": 10.8,
+"location": "river",
+"minPower": 202,
+"weight": 1.4,
+"sun": null,
+"rain": null,
+"snow": true,
+"thunder": null,
+"wind": null,
+"name": "Wonelle"
+},
+"grillgil": {
+"icon": "mdi-fish",
+"iconSize": 0.95,
+"color": "darker-grey",
+"size": 10,
+"location": "river",
+"minPower": 217,
+"weight": 1.6,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": true,
+"wind": null,
+"name": "Grillgil"
+},
+"sleepysoo": {
+"icon": "mdi-fish",
+"iconSize": 0.7,
+"color": "cherry",
+"size": 8.5,
+"location": "river",
+"minPower": 244,
+"weight": 0.8,
+"sun": null,
+"rain": true,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Sleepysoo"
+},
+"oozior": {
+"icon": "mdi-fish",
+"iconSize": 1.8,
+"color": "purple",
+"size": 14,
+"location": "river",
+"minPower": 290,
+"weight": 0.1,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Oozior"
+},
+"paleblob": {
+"icon": "mdi-fish",
+"iconSize": 1.25,
+"color": "lighter-grey",
+"size": 14.6,
+"location": "ocean",
+"minPower": 0,
+"weight": 1.55,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Paleblob"
+},
+"crystakin": {
+"icon": "mdi-fish",
+"iconSize": 1.3,
+"color": "light-blue",
+"size": 18.1,
+"location": "mountain",
+"minPower": 0,
+"weight": 1.65,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Crystakin"
+},
+"shadowbiter": {
+"icon": "mdi-fish",
+"iconSize": 1.35,
+"color": "darker-grey",
+"size": 24.5,
+"location": "cave",
+"minPower": 0,
+"weight": 1.75,
+"sun": null,
+"rain": null,
+"snow": null,
+"thunder": null,
+"wind": null,
+"name": "Shadowbiter"
+}
+},
+"wr": {
+"basic": {
+"icon": "mdi-sack",
+"ownedDefault": true,
+"effect": [],
+"name": "Basic"
+},
+"fast": {
+"icon": "mdi-run-fast",
+"ownedDefault": false,
+"effect": [
+{
+"name": "weatherChaosFishingTime",
+"type": "mult",
+"v": [
+0.7142857142857143
+]
+},
+{
+"name": "weatherChaosFishSizeAverage",
+"type": "mult",
+"v": [
+0.625
+]
+},
+{
+"name": "weatherChaosTrashGain",
+"type": "mult",
+"v": [
+0.6666666666666666
+]
+}
+],
+"name": "Fast"
+},
+"leafy": {
+"icon": "mdi-leaf",
+"ownedDefault": false,
+"effect": [
+{
+"name": "weatherChaosFishChance",
+"type": "base",
+"v": [
+-0.1
+]
+},
+{
+"name": "currencyEventAlgaeGain",
+"type": "mult",
+"v": [
+1.75
+]
+}
+],
+"name": "Leafy"
+},
+"heavy": {
+"icon": "mdi-weight",
+"ownedDefault": false,
+"effect": [
+{
+"name": "weatherChaosFishingTime",
+"type": "mult",
+"v": [
+1.1
+]
+},
+{
+"name": "weatherChaosFishSizeMax",
+"type": "base",
+"v": [
+1
+]
+},
+{
+"name": "weatherChaosFishSizeAverage",
+"type": "mult",
+"v": [
+0.9090909090909091
+]
+}
+],
+"name": "Heavy"
+},
+"hardwood": {
+"icon": "mdi-palm-tree",
+"ownedDefault": false,
+"effect": [
+{
+"name": "weatherChaosFishingPower",
+"type": "mult",
+"v": [
+0.9090909090909091
+]
+},
+{
+"name": "currencyEventDriftwoodGain",
+"type": "mult",
+"v": [
+1.75
+]
+}
+],
+"name": "Hardwood"
+},
+"master": {
+"icon": "mdi-trophy-award",
+"ownedDefault": false,
+"effect": [
+{
+"name": "weatherChaosFishingPower",
+"type": "base",
+"v": [
+12
+]
+},
+{
+"name": "weatherChaosFishingTime",
+"type": "mult",
+"v": [
+1.15
+]
+}
+],
+"name": "Master"
+},
+"smelly": {
+"icon": "mdi-scent",
+"ownedDefault": false,
+"effect": [
+{
+"name": "currencyEventSlimeGain",
+"type": "mult",
+"v": [
+2
+]
+},
+{
+"name": "weatherChaosFishingTime",
+"type": "mult",
+"v": [
+1.5
+]
+}
+],
+"name": "Smelly"
+},
+"turbo": {
+"icon": "mdi-truck-fast",
+"ownedDefault": false,
+"effect": [
+{
+"name": "weatherChaosFishingTime",
+"type": "mult",
+"v": [
+0.5
+]
+},
+{
+"name": "weatherChaosFishChance",
+"type": "base",
+"v": [
+-0.2
+]
+},
+{
+"name": "weatherChaosTreasureChance",
+"type": "base",
+"v": [
+-0.04
+]
+},
+{
+"name": "weatherChaosTrashGain",
+"type": "mult",
+"v": [
+0.5714285714285714
+]
+}
+],
+"name": "Turbo"
+},
+"golden": {
+"icon": "mdi-gold",
+"ownedDefault": false,
+"effect": [
+{
+"name": "weatherChaosFishChance",
+"type": "base",
+"v": [
+0.05
+]
+},
+{
+"name": "weatherChaosTreasureChance",
+"type": "base",
+"v": [
+0.025
+]
+},
+{
+"name": "weatherChaosTrashGain",
+"type": "mult",
+"v": [
+0.5714285714285714
+]
+}
+],
+"name": "Golden"
+},
+"dull": {
+"icon": "mdi-square-opacity",
+"ownedDefault": false,
+"effect": [
+{
+"name": "weatherChaosTreasureChance",
+"type": "base",
+"v": [
+-0.025
+]
+},
+{
+"name": "currencyEventPlasticGain",
+"type": "mult",
+"v": [
+1.75
+]
+}
+],
+"name": "Dull"
+},
+"mystical": {
+"icon": "mdi-auto-fix",
+"ownedDefault": false,
+"effect": [
+{
+"name": "weatherChaosIgnoreWeather",
+"type": "base",
+"v": [
+0.1
+]
+},
+{
+"name": "weatherChaosFishSizeMax",
+"type": "mult",
+"v": [
+0.8333333333333334
+]
+},
+{
+"name": "weatherChaosFishSizeAverage",
+"type": "mult",
+"v": [
+0.7142857142857143
+]
+}
+],
+"name": "Mystical"
+},
+"twins": {
+"icon": "mdi-call-split",
+"ownedDefault": false,
+"effect": [
+{
+"name": "weatherChaosFishingTime",
+"type": "mult",
+"v": [
+1.1
+]
+},
+{
+"name": "weatherChaosFishDoubleChance",
+"type": "base",
+"v": [
+0.2
+]
+},
+{
+"name": "weatherChaosTrashGain",
+"type": "mult",
+"v": [
+0.625
+]
+}
+],
+"name": "Twins"
+}
+},
+"wrLabel": "Fishing rod",
+"wb": {
+"juicyBait": {
+"icon": "mdi-fruit-grapes",
+"stackSize": 10,
+"effect": [
+{
+"name": "weatherChaosFishingTime",
+"type": "mult",
+"v": [
+0.1
+]
+},
+{
+"name": "weatherChaosFishChance",
+"type": "base",
+"v": [
+1
+]
+},
+{
+"name": "weatherChaosFishDoubleChance",
+"type": "base",
+"v": [
+0.35
+]
+},
+{
+"name": "weatherChaosTreasureChance",
+"type": "mult",
+"v": [
+0.1
+]
+}
+],
+"name": "Juicy bait"
+},
+"rainbowBait": {
+"icon": "mdi-looks",
+"stackSize": 3,
+"effect": [
+{
+"name": "weatherChaosFishChance",
+"type": "base",
+"v": [
+1
+]
+},
+{
+"name": "weatherChaosIgnoreWeather",
+"type": "base",
+"v": [
+0.25
+]
+},
+{
+"name": "weatherChaosFishSizeMax",
+"type": "mult",
+"v": [
+0.9090909090909091
+]
+},
+{
+"name": "weatherChaosFishSizeAverage",
+"type": "mult",
+"v": [
+0.8
+]
+}
+],
+"name": "Rainbow bait"
+},
+"trashNet": {
+"icon": "mdi-spider-web",
+"stackSize": 10,
+"effect": [
+{
+"name": "weatherChaosFishingTime",
+"type": "mult",
+"v": [
+0.1
+]
+},
+{
+"name": "weatherChaosFishChance",
+"type": "base",
+"v": [
+-1
+]
+},
+{
+"name": "weatherChaosTrashGain",
+"type": "mult",
+"v": [
+3
+]
+},
+{
+"name": "weatherChaosTreasureChance",
+"type": "mult",
+"v": [
+0.1
+]
+}
+],
+"name": "Trash net"
+},
+"magnet": {
+"icon": "mdi-magnet",
+"stackSize": 1,
+"effect": [
+{
+"name": "weatherChaosTreasureChance",
+"type": "base",
+"v": [
+1
+]
+}
+],
+"name": "Magnet"
+}
+},
+"wl": {
+"pond": {
+"ownedDefault": true,
+"next": {
+"minPower": 40,
+"name": "lake"
+},
+"effect": [],
+"name": "Pond"
+},
+"lake": {
+"ownedDefault": false,
+"next": {
+"minPower": 100,
+"name": "river"
+},
+"effect": [
+{
+"name": "weatherChaosFishSizeAverage",
+"type": "mult",
+"v": [
+1.2
+]
+},
+{
+"name": "weatherChaosAlgaeWeight",
+"type": "mult",
+"v": [
+3
+]
+},
+{
+"name": "currencyEventAlgaeGain",
+"type": "mult",
+"v": [
+2
+]
+}
+],
+"name": "Lake"
+},
+"river": {
+"ownedDefault": false,
+"next": {
+"minPower": 250,
+"name": "ocean"
+},
+"effect": [
+{
+"name": "weatherChaosFishSizeAverage",
+"type": "mult",
+"v": [
+1.4
+]
+},
+{
+"name": "weatherChaosDriftwoodWeight",
+"type": "mult",
+"v": [
+3
+]
+},
+{
+"name": "currencyEventDriftwoodGain",
+"type": "mult",
+"v": [
+2
+]
+}
+],
+"name": "River"
+},
+"ocean": {
+"ownedDefault": false,
+"next": {
+"minPower": 500,
+"name": "mountain"
+},
+"effect": [
+{
+"name": "weatherChaosFishSizeAverage",
+"type": "mult",
+"v": [
+1.6
+]
+},
+{
+"name": "weatherChaosPlasticWeight",
+"type": "mult",
+"v": [
+3
+]
+},
+{
+"name": "currencyEventPlasticGain",
+"type": "mult",
+"v": [
+2
+]
+}
+],
+"name": "Ocean"
+},
+"mountain": {
+"ownedDefault": false,
+"next": {
+"minPower": 1000,
+"name": "cave"
+},
+"effect": [
+{
+"name": "weatherChaosFishSizeAverage",
+"type": "mult",
+"v": [
+1.8
+]
+},
+{
+"name": "currencyEventAlgaeGain",
+"type": "mult",
+"v": [
+1.5
+]
+},
+{
+"name": "currencyEventDriftwoodGain",
+"type": "mult",
+"v": [
+1.5
+]
+},
+{
+"name": "currencyEventPlasticGain",
+"type": "mult",
+"v": [
+1.5
+]
+}
+],
+"name": "Mountain"
+},
+"cave": {
+"ownedDefault": false,
+"next": null,
+"effect": [
+{
+"name": "weatherChaosFishSizeAverage",
+"type": "mult",
+"v": [
+2
+]
+},
+{
+"name": "weatherChaosTreasureChance",
+"type": "mult",
+"v": [
+1.5
+]
+}
+],
+"name": "Cave"
+}
+},
+"ww": {
+"sunny": {
+"icon": "mdi-weather-sunny",
+"next": [
+"hazy",
+"partlyCloudy",
+"partlyLightning",
+"partlyRainy",
+"partlySnowy"
+],
+"sun": true,
+"rain": false,
+"snow": false,
+"thunder": false,
+"wind": false
+},
+"cloudy": {
+"icon": "mdi-weather-cloudy",
+"next": [
+"fog",
+"lightning",
+"partlyCloudy",
+"partlyLightning",
+"partlyRainy",
+"partlySnowy",
+"rainy",
+"snowy",
+"partlyWindy"
+],
+"sun": false,
+"rain": false,
+"snow": false,
+"thunder": false,
+"wind": false
+},
+"fog": {
+"icon": "mdi-weather-fog",
+"next": [
+"cloudy",
+"hazy",
+"rainy",
+"partlyWindy"
+],
+"sun": false,
+"rain": false,
+"snow": false,
+"thunder": false,
+"wind": false
+},
+"hail": {
+"icon": "mdi-weather-hail",
+"next": [
+"pouring",
+"rainy",
+"snowy",
+"snowstorm"
+],
+"sun": false,
+"rain": true,
+"snow": true,
+"thunder": false,
+"wind": false
+},
+"hazy": {
+"icon": "mdi-weather-hazy",
+"next": [
+"sunny",
+"fog",
+"partlyCloudy"
+],
+"sun": true,
+"rain": false,
+"snow": false,
+"thunder": false,
+"wind": false
+},
+"lightning": {
+"icon": "mdi-weather-lightning",
+"next": [
+"cloudy",
+"thunderstorm",
+"partlyLightning"
+],
+"sun": false,
+"rain": false,
+"snow": false,
+"thunder": true,
+"wind": false
+},
+"thunderstorm": {
+"icon": "mdi-weather-lightning-rainy",
+"next": [
+"lightning",
+"pouring",
+"rainy"
+],
+"sun": false,
+"rain": true,
+"snow": false,
+"thunder": true,
+"wind": false
+},
+"partlyCloudy": {
+"icon": "mdi-weather-partly-cloudy",
+"next": [
+"sunny",
+"cloudy",
+"hazy",
+"partlyLightning",
+"partlyRainy",
+"partlySnowy"
+],
+"sun": true,
+"rain": false,
+"snow": false,
+"thunder": false,
+"wind": false
+},
+"partlyLightning": {
+"icon": "mdi-weather-partly-lightning",
+"next": [
+"sunny",
+"cloudy",
+"lightning",
+"partlyCloudy"
+],
+"sun": true,
+"rain": false,
+"snow": false,
+"thunder": true,
+"wind": false
+},
+"partlyRainy": {
+"icon": "mdi-weather-partly-rainy",
+"next": [
+"sunny",
+"cloudy",
+"partlyCloudy",
+"rainy"
+],
+"sun": true,
+"rain": true,
+"snow": false,
+"thunder": false,
+"wind": false
+},
+"partlySnowy": {
+"icon": "mdi-weather-partly-snowy",
+"next": [
+"sunny",
+"cloudy",
+"partlyCloudy",
+"snowy"
+],
+"sun": true,
+"rain": false,
+"snow": true,
+"thunder": false,
+"wind": false
+},
+"pouring": {
+"icon": "mdi-weather-pouring",
+"next": [
+"hail",
+"thunderstorm",
+"rainy"
+],
+"sun": false,
+"rain": true,
+"snow": false,
+"thunder": false,
+"wind": false
+},
+"rainy": {
+"icon": "mdi-weather-rainy",
+"next": [
+"cloudy",
+"fog",
+"hail",
+"thunderstorm",
+"partlyRainy",
+"pouring",
+"snowyRainy"
+],
+"sun": false,
+"rain": true,
+"snow": false,
+"thunder": false,
+"wind": false
+},
+"snowy": {
+"icon": "mdi-weather-snowy",
+"next": [
+"cloudy",
+"hail",
+"partlySnowy",
+"snowstorm",
+"snowyRainy"
+],
+"sun": false,
+"rain": false,
+"snow": true,
+"thunder": false,
+"wind": false
+},
+"snowstorm": {
+"icon": "mdi-weather-snowy-heavy",
+"next": [
+"hail",
+"snowy"
+],
+"sun": false,
+"rain": false,
+"snow": true,
+"thunder": false,
+"wind": false
+},
+"snowyRainy": {
+"icon": "mdi-weather-snowy-rainy",
+"next": [
+"rainy",
+"snowy"
+],
+"sun": false,
+"rain": true,
+"snow": false,
+"thunder": false,
+"wind": false
+},
+"windy": {
+"icon": "mdi-weather-windy",
+"next": [
+"partlyWindy",
+"storm"
+],
+"sun": false,
+"rain": false,
+"snow": false,
+"thunder": false,
+"wind": true
+},
+"partlyWindy": {
+"icon": "mdi-weather-windy-variant",
+"next": [
+"cloudy",
+"fog",
+"windy"
+],
+"sun": false,
+"rain": false,
+"snow": false,
+"thunder": false,
+"wind": true
+},
+"storm": {
+"icon": "mdi-weather-tornado",
+"next": [
+"windy"
+],
+"sun": false,
+"rain": false,
+"snow": false,
+"thunder": false,
+"wind": true
+}
+},
+"wcond": {
+"sun": {
+"on": "mdi-weather-sunny",
+"off": "mdi-weather-sunny-off"
+},
+"rain": {
+"on": "mdi-water",
+"off": "mdi-water-off"
+},
+"snow": {
+"on": "mdi-snowflake",
+"off": "mdi-snowflake-off"
+},
+"thunder": {
+"on": "mdi-flash",
+"off": "mdi-flash-off"
+},
+"wind": {
+"on": "mdi-weather-windy",
+"off": "mdi-weather-cloudy"
+}
+},
+"wConst": {
+"baitCost": 90,
+"rodCostBase": 400,
+"rodCostStep": 150
+},
+"np": {
+"power": {
+"color": "red",
+"recipeSeed": [
+{
+"max": 3
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+2,
+4,
+6
+]
+}
+],
+"name": "Potion of power"
+},
+"insight": {
+"color": "cyan",
+"recipeSeed": [
+{
+"min": 5,
+"max": 6
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+1,
+2,
+3
+]
+},
+{
+"name": "nightHuntRitualHintChance",
+"type": "base",
+"v": [
+0.01,
+0.02,
+0.03
+]
+}
+],
+"name": "Potion of insight"
+},
+"rage": {
+"color": "orange-red",
+"recipeSeed": [
+{
+"max": 3
+},
+{
+"max": 3
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+6,
+12,
+18
+]
+}
+],
+"name": "Potion of rage"
+},
+"calming": {
+"color": "lime",
+"recipeSeed": [
+{
+"max": 3
+},
+{
+"max": 3
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+3,
+6,
+9
+]
+},
+{
+"name": "nightHuntRitualStability",
+"type": "base",
+"v": [
+0.025,
+0.05,
+0.07500000000000001
+]
+}
+],
+"name": "Potion of calming"
+},
+"sorrow": {
+"color": "skyblue",
+"recipeSeed": [
+{
+"max": 4
+},
+{
+"max": 4
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+3,
+6,
+9
+]
+},
+{
+"name": "nightHuntRitualSuccessChance",
+"type": "base",
+"v": [
+0.02,
+0.04,
+0.06
+]
+}
+],
+"name": "Potion of sorrow"
+},
+"energy": {
+"color": "amber",
+"recipeSeed": [
+{
+"max": 4
+},
+{
+"max": 4
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+3,
+6,
+9
+]
+},
+{
+"name": "currencyEventEssenceGain",
+"type": "mult",
+"v": [
+1.05,
+1.1,
+1.15
+]
+}
+],
+"name": "Potion of energy"
+},
+"nature": {
+"color": "light-green",
+"recipeSeed": [
+{
+"min": 5,
+"max": 6
+},
+{
+"max": 6
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+3,
+6,
+9
+]
+},
+{
+"name": "nightHuntRitualHintChance",
+"type": "base",
+"v": [
+0.02,
+0.04,
+0.06
+]
+}
+],
+"name": "Potion of nature"
+},
+"intensity": {
+"color": "pink",
+"recipeSeed": [
+{
+"min": 7,
+"max": 8
+},
+{
+"max": 8
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+3,
+6,
+9
+]
+},
+{
+"name": "nightHuntRitualFamiliarity",
+"type": "base",
+"v": [
+0.01,
+0.02,
+0.03
+]
+}
+],
+"name": "Potion of intensity"
+},
+"hysteria": {
+"color": "red-pink",
+"recipeSeed": [
+{
+"max": 5
+},
+{
+"max": 5
+},
+{
+"max": 5
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+8,
+16,
+24
+]
+},
+{
+"name": "nightHuntRitualStability",
+"type": "base",
+"v": [
+0.04,
+0.08,
+0.12
+]
+}
+],
+"name": "Potion of hysteria"
+},
+"insanity": {
+"color": "orange",
+"recipeSeed": [
+{
+"max": 5
+},
+{
+"max": 5
+},
+{
+"max": 5
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+8,
+16,
+24
+]
+},
+{
+"name": "nightHuntRitualSuccessChance",
+"type": "base",
+"v": [
+0.04,
+0.08,
+0.12
+]
+}
+],
+"name": "Potion of insanity"
+},
+"patience": {
+"color": "teal",
+"recipeSeed": [
+{
+"max": 6
+},
+{
+"max": 6
+},
+{
+"max": 6
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+8,
+16,
+24
+]
+},
+{
+"name": "nightHuntRitualFamiliarity",
+"type": "base",
+"v": [
+0.01,
+0.02,
+0.03
+]
+}
+],
+"name": "Potion of patience"
+},
+"transformation": {
+"color": "deep-purple",
+"recipeSeed": [
+{
+"max": 7
+},
+{
+"max": 7
+},
+{
+"max": 7
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+8,
+16,
+24
+]
+},
+{
+"name": "currencyEventEssenceGain",
+"type": "mult",
+"v": [
+1.075,
+1.15,
+1.225
+]
+}
+],
+"name": "Potion of transformation"
+},
+"silence": {
+"color": "blue",
+"recipeSeed": [
+{
+"min": 7,
+"max": 8
+},
+{
+"max": 8
+},
+{
+"max": 8
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+8,
+16,
+24
+]
+},
+{
+"name": "nightHuntRitualHintChance",
+"type": "base",
+"v": [
+0.02,
+0.04,
+0.06
+]
+}
+],
+"name": "Potion of silence"
+},
+"photosynthesis": {
+"color": "green",
+"recipeSeed": [
+{
+"min": 8,
+"max": 9
+},
+{
+"max": 9
+},
+{
+"max": 9
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+20,
+40,
+60
+]
+}
+],
+"name": "Potion of photosynthesis"
+},
+"sun": {
+"color": "yellow",
+"recipeSeed": [
+{
+"min": 9,
+"max": 10
+},
+{
+"max": 10
+},
+{
+"max": 10
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+8,
+16,
+24
+]
+},
+{
+"name": "nightHuntRitualStability",
+"type": "base",
+"v": [
+0.02,
+0.04,
+0.06
+]
+},
+{
+"name": "nightHuntRitualSuccessChance",
+"type": "base",
+"v": [
+0.02,
+0.04,
+0.06
+]
+}
+],
+"name": "Potion of sun"
+},
+"growth": {
+"color": "lime",
+"recipeSeed": [
+{
+"max": 7
+},
+{
+"max": 7
+},
+{
+"max": 7
+},
+{
+"max": 7
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "mult",
+"v": [
+1.12,
+1.24,
+1.3599999999999999
+]
+}
+],
+"name": "Potion of growth"
+},
+"solidification": {
+"color": "grey",
+"recipeSeed": [
+{
+"max": 7
+},
+{
+"max": 7
+},
+{
+"max": 7
+},
+{
+"max": 7
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "mult",
+"v": [
+1.05,
+1.1,
+1.15
+]
+},
+{
+"name": "nightHuntRitualSuccessChance",
+"type": "base",
+"v": [
+0.05,
+0.1,
+0.15000000000000002
+]
+}
+],
+"name": "Potion of solidification"
+},
+"liquification": {
+"color": "dark-blue",
+"recipeSeed": [
+{
+"max": 8
+},
+{
+"max": 8
+},
+{
+"max": 8
+},
+{
+"max": 8
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+22,
+44,
+66
+]
+},
+{
+"name": "currencyEventEssenceGain",
+"type": "mult",
+"v": [
+1.05,
+1.1,
+1.15
+]
+}
+],
+"name": "Potion of liquification"
+},
+"glowing": {
+"color": "yellow",
+"recipeSeed": [
+{
+"max": 8
+},
+{
+"max": 8
+},
+{
+"max": 8
+},
+{
+"max": 8
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "mult",
+"v": [
+1.05,
+1.1,
+1.15
+]
+},
+{
+"name": "nightHuntRitualStability",
+"type": "mult",
+"v": [
+1.01,
+1.02,
+1.03
+]
+}
+],
+"name": "Potion of glowing"
+},
+"stasis": {
+"color": "light-blue",
+"recipeSeed": [
+{
+"min": 7,
+"max": 8
+},
+{
+"max": 8
+},
+{
+"max": 8
+},
+{
+"max": 8
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "mult",
+"v": [
+1.05,
+1.1,
+1.15
+]
+},
+{
+"name": "nightHuntRitualSuccessChance",
+"type": "mult",
+"v": [
+1.01,
+1.02,
+1.03
+]
+}
+],
+"name": "Potion of stasis"
+},
+"creativity": {
+"color": "pink",
+"recipeSeed": [
+{
+"min": 8,
+"max": 9
+},
+{
+"max": 9
+},
+{
+"max": 9
+},
+{
+"max": 9
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "base",
+"v": [
+22,
+44,
+66
+]
+},
+{
+"name": "nightHuntRitualHintChance",
+"type": "base",
+"v": [
+0.02,
+0.04,
+0.06
+]
+}
+],
+"name": "Potion of creativity"
+},
+"poison": {
+"color": "green",
+"recipeSeed": [
+{
+"min": 9,
+"max": 10
+},
+{
+"max": 10
+},
+{
+"max": 10
+},
+{
+"max": 10
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "mult",
+"v": [
+1.05,
+1.1,
+1.15
+]
+},
+{
+"name": "nightHuntRitualStability",
+"type": "base",
+"v": [
+0.05,
+0.1,
+0.15000000000000002
+]
+}
+],
+"name": "Potion of poison"
+},
+"warmth": {
+"color": "orange",
+"recipeSeed": [
+{
+"min": 10,
+"max": 11
+},
+{
+"max": 11
+},
+{
+"max": 11
+},
+{
+"max": 11
+}
+],
+"effect": [
+{
+"name": "currencyEventEssenceGain",
+"type": "mult",
+"v": [
+1.05,
+1.1,
+1.15
+]
+},
+{
+"name": "nightHuntRitualFamiliarity",
+"type": "base",
+"v": [
+0.01,
+0.02,
+0.03
+]
+}
+],
+"name": "Potion of warmth"
+}
+},
+"curName": {
+"gem_ruby": "Ruby",
+"gem_emerald": "Emerald",
+"gem_sapphire": "Sapphire",
+"gem_amethyst": "Amethyst",
+"gem_topaz": "Topaz",
+"gem_diamond": "Diamond",
+"gem_onyx": "Onyx",
+"event_light": "Light",
+"event_soot": "Soot",
+"event_blossom": "Blossom",
+"event_algae": "Algae",
+"event_driftwood": "Driftwood",
+"event_plastic": "Plastic",
+"event_slime": "Slime",
+"event_log": "Log",
+"event_stoneBlock": "Stone block",
+"event_coconut": "Coconut",
+"event_shell": "Shell",
+"event_music": "Music",
+"event_sand": "Sand",
+"event_freshWater": "Fresh water",
+"event_coal": "Coal",
+"event_metalPart": "Metal part",
+"event_pearl": "Pearl",
+"event_salt": "Salt",
+"event_pepper": "Pepper",
+"event_honey": "Honey",
+"event_vegetable": "Vegetable",
+"event_citrusFruit": "Citrus fruit",
+"event_rawFish": "Raw fish",
+"event_cookedFish": "Cooked fish",
+"event_rawMeat": "Raw meat",
+"event_cookedMeat": "Cooked meat",
+"event_solidPlate": "Solid plate",
+"event_sandstone": "Sandstone",
+"event_hardSteel": "Hard steel",
+"event_compositePlate": "Composite plate",
+"event_coconutSalad": "Coconut salad",
+"event_saltyShell": "Salty shell",
+"event_lemonCandy": "Lemon candy",
+"event_steak": "Steak",
+"event_fishSticks": "Fish sticks",
+"event_essence": "Essence",
+"event_lavender": "Lavender",
+"event_mapleLeaf": "Maple leaf",
+"event_fourLeafClover": "Four-leaf clover",
+"event_charredSkull": "Charred skull",
+"event_mysticalWater": "Mystical water",
+"event_cheese": "Cheese",
+"event_spiderWeb": "Spider web",
+"event_strangeEgg": "Strange egg",
+"event_puzzlePiece": "Puzzle piece",
+"event_wizardHat": "Wizard hat",
+"event_cactus": "Cactus",
+"event_feather": "Feather",
+"event_sapling": "Sapling",
+"event_yarn": "Yarn",
+"event_dough": "Dough",
+"event_snow": "Snow",
+"event_wax": "Wax",
+"event_humus": "Humus",
+"event_cloud": "Cloud",
+"event_cocktail": "Cocktail",
+"event_magic": "Magic",
+"event_snowball": "Snowball",
+"event_cindersToken": "Cinders token",
+"event_bloomToken": "Bloom token",
+"event_weatherChaosToken": "Weather chaos token",
+"event_summerFestivalToken": "Summer festival token",
+"event_nightHuntToken": "Night hunt token",
+"event_snowdownToken": "Snowdown token"
+}
+}

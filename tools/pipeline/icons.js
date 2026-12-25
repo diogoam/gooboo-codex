@@ -94,8 +94,9 @@ const PAGES = ' (maxed upgrades leave the list; the list can have more than one 
 let nIc = 0, nWh = 0;
 const setIc = (e, i, c) => { if (!i) return; e.ic = { i, ...(c ? { c } : {}) }; nIc++; };
 for (const e of G) {
-  delete e.ic; delete e.wh;
   const [p, ...rest] = e.id.split(':'); const k = rest.join(':');
+  if (['sditem', 'bflower', 'bgene', 'candle', 'sfbuild', 'sftile', 'fish', 'rod', 'bait', 'fishloc', 'weather', 'potion'].includes(p)) continue; // feitos pelo events.js
+  delete e.ic; delete e.wh;
   try {
     switch (p) {
       case 'feat': { const F = D.feats[k]; if (!F) break; setIc(e, F.icon); add(e, both(`${FP(k)}.`)); break; }

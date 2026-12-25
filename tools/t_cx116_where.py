@@ -3,7 +3,9 @@
 import json, re, sys
 from playwright.sync_api import sync_playwright
 W = int(sys.argv[1]) if len(sys.argv) > 1 else 1500
-SAVE = open('/mnt/user-data/uploads/7b56db8e-Gooboo_261103.txt').read().strip()
+import os
+SAVE = open(os.environ.get('SAVE', '/mnt/user-data/uploads/7b56db8e-Gooboo_261103.txt')).read().strip()
+ONLY = os.environ.get('ONLY', '').split(',') if os.environ.get('ONLY') else None
 D = json.load(open('/home/claude/gooboo-codex/data/codex-data.json'))
 I = json.load(open('/home/claude/gooboo-codex/data/icon-index.json'))
 SCREEN = {v['icon']: k for k, v in I['feats'].items()}
@@ -39,6 +41,7 @@ with sync_playwright() as p:
         cache[k] = (s, tabsHere); return cache[k]
     for e in D['glossary']:
         if not e.get('ic') or not e.get('wh') or not e['ic'].get('i'): continue
+        if ONLY and e['id'].split(':')[0] not in ONLY: continue
         line = e['wh'][key][0]; feat, tabs = parse(line)
         if not feat: rows.append((e['id'], 'nofeat', line)); continue
         s, th = icons_on(feat, tabs[0] if tabs else None)

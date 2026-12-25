@@ -1063,6 +1063,14 @@ const LAB = (() => {
         case 'ach': { const a = S.achievement[k]; if (!a) return null; const cap = a.cap ?? null; return cap !== null && a.level >= cap ? yes(`Complete (level ${a.level} of ${cap})`) : a.level > 0 ? part(`Level ${a.level}${cap !== null ? ` of ${cap}` : ''}`) : no('Not started (level 0)'); }
         case 'quest': { const [g, q] = k.split('.'); const Q = S.general[g]?.quests?.[q]; if (!Q) return null; const n = (Q.stages || []).length; return Q.stage >= n ? yes(`Complete (${n} of ${n} steps)`) : Q.stage > 0 ? part(`Step ${Q.stage + 1} of ${n}`) : no(`Not started (${n} steps)`); }
         case 'upg': { const u = S.upgrade.item[k]; if (!u) return null; const cap = u.cap ?? null; if (cap !== null && u.level >= cap) return yes(`Maxed (level ${u.level})`); if (u.level > 0) return yes(`Level ${u.level}${cap !== null ? ` of ${cap}` : ''}`, u.persistent ? 'Kept when you prestige.' : ''); if ((u.highestLevel || 0) > 0) return part('Not bought this run', `Your best was level ${u.highestLevel}. ${u.persistent ? 'Kept when you prestige.' : 'It resets when you prestige.'}`); return no('Never bought'); }
+        // 1.17.0: coisas de evento (estado da edição atual do evento; zera quando o evento acaba)
+        case 'sditem': { const i = S.snowdown?.item?.[k]; if (!i) return null; return i.amount > 0 ? yes(`You have ${fx(i.amount)} (this event)`) : no('Not owned in this event'); }
+        case 'rod': { const r = S.weatherChaos?.fishingRod?.[k]; if (!r) return null; return r.owned ? yes('Owned (this event)') : no('Not owned in this event'); }
+        case 'bait': { const r = S.weatherChaos?.bait?.[k]; if (!r) return null; return r.owned > 0 ? yes(`You have ${fx(r.owned)} (this event)`) : no('None in this event'); }
+        case 'fishloc': { const r = S.weatherChaos?.location?.[k]; if (!r) return null; return r.owned ? yes('Open (this event)') : no('Not open in this event'); }
+        case 'fish': { const r = S.weatherChaos?.fish?.[k]; if (!r) return null; return r.catchRecord ? yes(`Caught (record size ${fx(r.catchRecord)}, this event)`) : no('Not caught in this event'); }
+        case 'potion': { const r = S.nightHunt?.potion?.[k]; if (!r) return null; return r.level > 0 ? yes(`Recipe found (level ${r.level}, this event)`) : no('Recipe not found in this event'); }
+        case 'bflower': { const f = S.bloom?.flower?.[k]; if (!f) return null; return U(f.unlock) ? yes('Unlocked') : no('Not unlocked yet'); }
         case 'cur': { const c = S.currency[k]; if (!c) return null; const t = S.stat[k]?.total ?? 0; return t > 0 || c.value > 0 ? yes(`You have ${fmt(c.value)}`, t > 0 ? `${fmt(t)} gained in total.` : '') : no('Never gained yet'); }
         default: return null;
       }
@@ -1173,6 +1181,8 @@ const LAB = (() => {
     idea: k => S.gallery.idea[k], shape: k => S.gallery.shape[k], area: k => S.horde.area[k], class: k => S.horde.fighterClass[k], heir: k => S.horde.heirloom[k],
     equip: k => S.horde.items[k], sigil: k => S.horde.sigil[k], trinket: k => S.horde.trinket[k], glyph: k => S.relic.glyph[k], relic: k => S.relic.item[k],
     tre: k => S.treasure.effect[k], craft: k => S.village.crafting[k], policy: k => S.village.policy[k], feat: k => S.system.features[k], upg: k => S.upgrade.item[k],
+    sditem: k => S.snowdown?.item?.[k], bflower: k => S.bloom?.flower?.[k], bgene: k => S.bloom?.gene?.[k], candle: k => S.cinders?.candle?.[k], sfbuild: k => S.summerFestival?.building?.[k],
+    sftile: k => S.summerFestival?.cellType?.[k], fish: k => S.weatherChaos?.fish?.[k], rod: k => S.weatherChaos?.fishingRod?.[k], bait: k => S.weatherChaos?.bait?.[k], weather: k => S.weatherChaos?.weather?.[k],
     offer: k => S.currency['village_' + k], enh: k => S.currency['mining_' + k], smelt: k => S.currency[S.mining.smeltery[k]?.output] };
   const icon = (e) => {
     if (!ok || !e) return null;

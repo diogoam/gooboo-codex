@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Gooboo Codex
 // @namespace    gooboo-assist
-// @version      1.16.1
+// @version      1.17.0
 // @description  Fan wiki clicável do Gooboo dentro do jogo: todo termo com o nome da interface, de onde vem, como destrava, calculadoras ligadas ao seu jogo ao vivo, planejador de run e "o que falta" por feature. Só lê o jogo.
 // @author       diogoam
 // @icon         https://tendsty.github.io/gooboo/favicon-32x32.png
@@ -404,8 +404,8 @@
   GA.every(20000, () => { try { HISTORY.tick(); } catch (e) { console.warn('[Codex] history', e); } });
   setTimeout(() => { try { HISTORY.tick(); } catch (e) { /* ignore */ } }, 8000);
 
-  const VERSION = '1.16.1';
-  const DATA_HASH = '5cc84ee3ae40';
+  const VERSION = '1.17.0';
+  const DATA_HASH = '23550145b4d7';
   const DATA_URLS = [
     'https://raw.githubusercontent.com/diogoam/gooboo-codex/main/data/codex-data.json',
     'https://cdn.jsdelivr.net/gh/diogoam/gooboo-codex@main/data/codex-data.json',
@@ -450,7 +450,7 @@
   const FEAT_NAMES = {};
   DATA.filter(e => e.c === 'Feature').forEach(e => FEAT_NAMES[e.k] = e.n);
   const FEAT_VAR = {mining:'--mining',village:'--village',horde:'--horde',farm:'--farm',gallery:'--gallery'};
-  const CAT_ORDER = ['Guide','Concept','Feature','Subfeature','Prestige','Event','Currency','Gem','Stat','Upgrade','Building','Prestige upgrade','Premium upgrade','Shape upgrade','Unlock','Relic','Glyph','Card','Card collection','Card pack','Achievement','Book','General','Questline','Note','Enhancement','Beacon','Smeltery','Job','Policy','Offering','Recipe','Equipment','Heirloom','Trinket','Sigil','Class','Area','Tower','Crop','Gene','Farm building','Idea','Shape','Subject','Treasure effect','Consumable','Event upgrade'];
+  const CAT_ORDER = ['Guide','Concept','Feature','Subfeature','Prestige','Event','Snowdown item','Bloom flower','Bloom gene','Cinders candle','Summer festival building','Summer festival tile','Fish','Fishing location','Fishing rod','Bait','Weather','Potion','Currency','Gem','Stat','Upgrade','Building','Prestige upgrade','Premium upgrade','Shape upgrade','Unlock','Relic','Glyph','Card','Card collection','Card pack','Achievement','Book','General','Questline','Note','Enhancement','Beacon','Smeltery','Job','Policy','Offering','Recipe','Equipment','Heirloom','Trinket','Sigil','Class','Area','Tower','Crop','Gene','Farm building','Idea','Shape','Subject','Treasure effect','Consumable','Event upgrade'];
   const cats = [...new Set(DATA.map(e => e.c))].sort((a,b) => (CAT_ORDER.indexOf(a)+1||99) - (CAT_ORDER.indexOf(b)+1||99));
   const tok = id => id.replace(/:/g, '~');
   const untok = t => decodeURIComponent(t).replace(/~/g, ':');
@@ -1564,6 +1564,14 @@
           case 'ach': { const a = S.achievement[k]; if (!a) return null; const cap = a.cap ?? null; return cap !== null && a.level >= cap ? yes(`Complete (level ${a.level} of ${cap})`) : a.level > 0 ? part(`Level ${a.level}${cap !== null ? ` of ${cap}` : ''}`) : no('Not started (level 0)'); }
           case 'quest': { const [g, q] = k.split('.'); const Q = S.general[g]?.quests?.[q]; if (!Q) return null; const n = (Q.stages || []).length; return Q.stage >= n ? yes(`Complete (${n} of ${n} steps)`) : Q.stage > 0 ? part(`Step ${Q.stage + 1} of ${n}`) : no(`Not started (${n} steps)`); }
           case 'upg': { const u = S.upgrade.item[k]; if (!u) return null; const cap = u.cap ?? null; if (cap !== null && u.level >= cap) return yes(`Maxed (level ${u.level})`); if (u.level > 0) return yes(`Level ${u.level}${cap !== null ? ` of ${cap}` : ''}`, u.persistent ? 'Kept when you prestige.' : ''); if ((u.highestLevel || 0) > 0) return part('Not bought this run', `Your best was level ${u.highestLevel}. ${u.persistent ? 'Kept when you prestige.' : 'It resets when you prestige.'}`); return no('Never bought'); }
+          // 1.17.0: coisas de evento (estado da edição atual do evento; zera quando o evento acaba)
+          case 'sditem': { const i = S.snowdown?.item?.[k]; if (!i) return null; return i.amount > 0 ? yes(`You have ${fx(i.amount)} (this event)`) : no('Not owned in this event'); }
+          case 'rod': { const r = S.weatherChaos?.fishingRod?.[k]; if (!r) return null; return r.owned ? yes('Owned (this event)') : no('Not owned in this event'); }
+          case 'bait': { const r = S.weatherChaos?.bait?.[k]; if (!r) return null; return r.owned > 0 ? yes(`You have ${fx(r.owned)} (this event)`) : no('None in this event'); }
+          case 'fishloc': { const r = S.weatherChaos?.location?.[k]; if (!r) return null; return r.owned ? yes('Open (this event)') : no('Not open in this event'); }
+          case 'fish': { const r = S.weatherChaos?.fish?.[k]; if (!r) return null; return r.catchRecord ? yes(`Caught (record size ${fx(r.catchRecord)}, this event)`) : no('Not caught in this event'); }
+          case 'potion': { const r = S.nightHunt?.potion?.[k]; if (!r) return null; return r.level > 0 ? yes(`Recipe found (level ${r.level}, this event)`) : no('Recipe not found in this event'); }
+          case 'bflower': { const f = S.bloom?.flower?.[k]; if (!f) return null; return U(f.unlock) ? yes('Unlocked') : no('Not unlocked yet'); }
           case 'cur': { const c = S.currency[k]; if (!c) return null; const t = S.stat[k]?.total ?? 0; return t > 0 || c.value > 0 ? yes(`You have ${fmt(c.value)}`, t > 0 ? `${fmt(t)} gained in total.` : '') : no('Never gained yet'); }
           default: return null;
         }
@@ -1674,6 +1682,8 @@
       idea: k => S.gallery.idea[k], shape: k => S.gallery.shape[k], area: k => S.horde.area[k], class: k => S.horde.fighterClass[k], heir: k => S.horde.heirloom[k],
       equip: k => S.horde.items[k], sigil: k => S.horde.sigil[k], trinket: k => S.horde.trinket[k], glyph: k => S.relic.glyph[k], relic: k => S.relic.item[k],
       tre: k => S.treasure.effect[k], craft: k => S.village.crafting[k], policy: k => S.village.policy[k], feat: k => S.system.features[k], upg: k => S.upgrade.item[k],
+      sditem: k => S.snowdown?.item?.[k], bflower: k => S.bloom?.flower?.[k], bgene: k => S.bloom?.gene?.[k], candle: k => S.cinders?.candle?.[k], sfbuild: k => S.summerFestival?.building?.[k],
+      sftile: k => S.summerFestival?.cellType?.[k], fish: k => S.weatherChaos?.fish?.[k], rod: k => S.weatherChaos?.fishingRod?.[k], bait: k => S.weatherChaos?.bait?.[k], weather: k => S.weatherChaos?.weather?.[k],
       offer: k => S.currency['village_' + k], enh: k => S.currency['mining_' + k], smelt: k => S.currency[S.mining.smeltery[k]?.output] };
     const icon = (e) => {
       if (!ok || !e) return null;
@@ -1758,7 +1768,7 @@
   function renderList(){
     const res = search(qEl.value); const shown = res.slice(0, 400);
     countEl.textContent = `${res.length.toLocaleString('en-US')} entries${res.length > 400 ? ' · showing 400' : ''}`;
-    listEl.innerHTML = shown.map(e => `<li><button type="button" data-id="${esc(e.id)}"${e.id === currentId ? ' aria-current="true"' : ''}>${(ic => ic ? `<span class="li-ic">${ic}</span>` : `<span class="dot" style="background:${swatch(e) || featColor(e.f)}"></span>`)(iconHTML(e))}<span class="nm">${esc(e.n)}</span>${listMark(e)}<span class="ct">${cardNum(e) ? `${esc(e.k)} · ${esc(deckName(e))} deck` : esc(e.c)}</span>${lastHits.has(e.id) ? `<span class="hit"><b>${esc(SEC_SLOT[lastHits.get(e.id).h] ? (SEC_TITLE[slotOf(lastHits.get(e.id).h)[0]] || lastHits.get(e.id).h) : lastHits.get(e.id).h)}:</b> ${esc(lastHits.get(e.id).s)}</span>` : ''}</button></li>`).join('');
+    listEl.innerHTML = shown.map(e => `<li><button type="button" data-id="${esc(e.id)}"${e.id === currentId ? ' aria-current="true"' : ''}><span class="li-ic">${iconHTML(e) || `<span class="dot" style="background:${swatch(e) || featColor(e.f)}"></span>`}</span><span class="nm">${esc(e.n)}</span>${listMark(e)}<span class="ct">${cardNum(e) ? `${esc(e.k)} · ${esc(deckName(e))} deck` : esc(e.c)}</span>${lastHits.has(e.id) ? `<span class="hit"><b>${esc(SEC_SLOT[lastHits.get(e.id).h] ? (SEC_TITLE[slotOf(lastHits.get(e.id).h)[0]] || lastHits.get(e.id).h) : lastHits.get(e.id).h)}:</b> ${esc(lastHits.get(e.id).s)}</span>` : ''}</button></li>`).join('');
   }
   listEl.addEventListener('click', ev => { const b = ev.target.closest('button[data-id]'); if (b) go(b.dataset.id); });
   let t; qEl.addEventListener('input', () => { clearTimeout(t); t = setTimeout(renderList, 80); });

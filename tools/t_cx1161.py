@@ -18,7 +18,7 @@ with sync_playwright() as p:
     pg.evaluate(f"{APP}.commit('system/updateKey',{{key:'screen',value:'mining'}})")
     pg.evaluate(f"""()=>{{const s={APP};window.__cx=[];for(const f of ['dispatch','commit']){{const o=s[f].bind(s);s[f]=(...a)=>{{if((new Error().stack||'').includes('codex.user.js'))window.__cx.push(f+':'+a[0]);return o(...a)}}}}}}""")
     pg.add_script_tag(url='http://localhost:8765/codex.user.js'); pg.wait_for_selector('#ga-dock .ga-chip:has-text("Codex")',timeout=60000)
-    pg.wait_for_timeout(10000)  # 1ª foto (base) aos 8 s
+    pg.wait_for_function("(()=>{try{const o=JSON.parse(localStorage.gcodex_hsnap2||'{}');return Object.values(o).some(x=>x.equip)}catch{return false}})()",timeout=40000); pg.wait_for_timeout(500)  # 1ª foto (base)
     base=pg.evaluate("JSON.parse(localStorage.gcodex_hsnap2||'{}')"); snap=list(base.values())[0] if base else {}
     ok('snapshot now has the item lists', all(k in snap for k in ['equip','mast','heir','trink','tower','idea','shape','seed','fbuild','cons','craft','glyph','cryo']), list(snap.keys())[-15:])
     # simula achados no jogo (só no teste, direto no estado)
