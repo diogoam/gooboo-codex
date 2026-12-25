@@ -88,6 +88,44 @@
     return dataPromise;
   }
 
+  // ─── ícones do jogo (1.16.0) ───────────────────────────────────────────────
+  // O jogo desenha os ícones com a fonte Material Design Icons (classes .mdi-x::before { content }). Lê o caractere de
+  // cada ícone da própria folha de estilo do jogo (sem lista fixa: ícone novo numa versão nova do jogo funciona sozinho).
+  // A @font-face do documento vale dentro do Shadow DOM; a janela separada recebe uma cópia dela.
+  let MDI = null, MDI_FACE = '';
+  function mdiMap() {
+    if (MDI) return MDI;
+    const map = {};
+    for (const sh of document.styleSheets) {
+      let rules; try { rules = sh.cssRules; } catch (e) { continue; }
+      for (const r of rules || []) {
+        if (r.type === 5 && /Material Design Icons/.test(r.cssText)) { MDI_FACE = r.cssText.replace(/url\((["']?)\//g, (m, q) => `url(${q}${location.origin}/`); continue; }
+        const sel = r.selectorText; if (!sel || sel.indexOf('.mdi-') < 0 || !r.style) continue;
+        let c = r.style.content; if (!c || c === 'none') continue;
+        c = c.replace(/^["']|["']$/g, '');
+        const esc = c.match(/^\\([0-9a-f]+)\s?$/i); if (esc) c = String.fromCodePoint(parseInt(esc[1], 16));
+        for (const one of sel.split(',')) { const m = one.trim().match(/^\.(mdi-[a-z0-9-]+)::?before$/); if (m) map[m[1]] = c; }
+      }
+    }
+    if (Object.keys(map).length > 100) MDI = map; // folha ainda não carregada: tenta de novo na próxima vez
+    return map;
+  }
+  const iconChar = name => (mdiMap()[name] || null);
+  const breakpoint = () => vm()?.$vuetify?.breakpoint?.name || 'xl';
+  // A @font-face copiada sozinha fica "loading" para sempre numa janela aberta com document.write (visto no Chromium);
+  // então a fonte entra pelos bytes: baixa o mesmo arquivo do jogo (mesma origem, já em cache) e cria o FontFace na janela.
+  let MDI_BUF = null;
+  async function iconFaceInto(doc) {
+    mdiMap(); if (!MDI_FACE || doc.getElementById('gcodex-mdi')) return;
+    const st = doc.createElement('style'); st.id = 'gcodex-mdi'; doc.head.appendChild(st); // só marca (a regra CSS não carrega)
+    try {
+      const url = (MDI_FACE.match(/url\(["']?([^"')]+\.woff2)/) || [])[1]; if (!url) return;
+      MDI_BUF = MDI_BUF || await fetch(url).then(r => r.arrayBuffer());
+      const W = doc.defaultView; const ff = new W.FontFace('Material Design Icons', MDI_BUF.slice(0));
+      await ff.load(); doc.fonts.add(ff);
+    } catch (e) { console.warn('[Codex] icon font in the window', e); }
+  }
+
   function fontsInto(doc) {
     if (doc.getElementById('gcodex-fonts')) return;
     const l = doc.createElement('link');
@@ -181,7 +219,7 @@
       // ShadowRoot tem getElementById, querySelector e activeElement — o app usa só isso
       showNewVersion(shadow);
       const mb = shadow.getElementById('minBtn'); if (mb) mb.onclick = () => setMin(true);
-      panelApp = mountCodex(shadow, { DATA: d.glossary, GBF: d.gbf, META: d.meta, COLORS: d.colors, GB, HIST: HISTORY, isPopup: false, onPopout: route => { openPopup(route); closePanel(); }, onClose: closePanel });
+      panelApp = mountCodex(shadow, { DATA: d.glossary, GBF: d.gbf, META: d.meta, COLORS: d.colors, GB, HIST: HISTORY, ICON: iconChar, bp: breakpoint, isPopup: false, onPopout: route => { openPopup(route); closePanel(); }, onClose: closePanel });
     } catch (e) {
       console.error('[Codex]', e);
       message(root, `${e.message}<br><br>The data lives at <b>github.com/diogoam/gooboo-codex</b> (data folder). <button type="button" class="btn" id="retry">Try again</button>`);
@@ -200,7 +238,7 @@
     doc.open();
     doc.write(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gooboo Codex</title><style>${CSS_DOC}</style></head><body><div class="wrap"><div class="msgbox">Carregando o Codex…</div></div></body></html>`);
     doc.close();
-    fontsInto(doc);
+    fontsInto(doc); iconFaceInto(doc);
     doc.documentElement.setAttribute('data-theme', gameDark() ? 'dark' : 'light');
     try {
       const d = await loadData();
@@ -208,7 +246,7 @@
       if (!GB) { doc.body.innerHTML = '<div class="wrap"><div class="msgbox">The game has not finished loading.</div></div>'; return; }
       doc.body.innerHTML = SHELL(true);
       showNewVersion(doc);
-      popApp = mountCodex(doc, { DATA: d.glossary, GBF: d.gbf, META: d.meta, COLORS: d.colors, GB, HIST: HISTORY, isPopup: true, route });
+      popApp = mountCodex(doc, { DATA: d.glossary, GBF: d.gbf, META: d.meta, COLORS: d.colors, GB, HIST: HISTORY, ICON: iconChar, bp: breakpoint, isPopup: true, route });
       w.addEventListener('beforeunload', () => { popApp = null; });
     } catch (e) {
       doc.body.innerHTML = `<div class="wrap"><div class="msgbox">${String(e.message).replace(/</g, '&lt;')}</div></div>`;

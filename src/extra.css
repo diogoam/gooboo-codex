@@ -59,3 +59,15 @@ details.back ul.men{columns:1;margin-bottom:8px}
 .tag.deckbtn:hover{background:var(--accent);color:var(--accent-ink)}
 .banner.deck{margin:8px 0 0;padding:6px 12px;font-size:13px}
 .linkbtn{all:unset;cursor:pointer;color:var(--link);font-weight:700;border-bottom:1px solid currentColor}
+/* 1.16.0: game icons (Material Design Icons, the game's own font) */
+.gi{font-family:"Material Design Icons";font-style:normal;font-weight:400;line-height:1;display:inline-block;vertical-align:-.14em;font-size:1.15em;-webkit-font-smoothing:antialiased;speak:never}
+.gi.cl{filter:drop-shadow(0 0 .6px rgba(0,0,0,.8))}
+.list .li-ic{width:18px;flex:none;display:inline-flex;justify-content:center;font-size:15px;color:var(--muted)}
+.list .li-ic .gi{font-size:17px;vertical-align:middle}
+.page h2 .h-ic{display:inline-flex;align-items:center;flex:none}
+.page h2 .h-ic>.gi{font-size:.95em}
+.cardart{display:inline-block;flex:none;padding:5px;border-radius:9px;border:2px solid var(--ink);background:var(--chip);line-height:0}
+.cardart>span{position:relative;display:block}
+.cardart .gi{position:absolute;color:var(--ink)}
+ul.where li{margin:4px 0}
+ul.where .gi{color:var(--muted)}

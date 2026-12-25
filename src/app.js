@@ -21,6 +21,29 @@ const untok = t => decodeURIComponent(t).replace(/~/g, ':');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const featColor = f => FEAT_VAR[f] ? `var(${FEAT_VAR[f]})` : 'var(--meta)';
 const swatch = e => e.col ? (COLORS[e.col] || '#9e9e9e') : null;
+// ---------- game icons (1.16.0): the same Material Design Icons the game draws, read from the game's own stylesheet ----------
+const GI = env.ICON || (() => null);
+const gcolor = c => { if (!c) return ''; const b = String(c).split(' ')[0]; return COLORS[b] || (/^[a-z]+$/.test(b) ? b : ''); };
+const gi = (name, color) => { const ch = name && GI(name); if (!ch) return ''; const col = gcolor(color); return `<i class="gi${col ? ' cl' : ''}"${col ? ` style="color:${col}"` : ''} aria-hidden="true">${ch}</i>`; };
+const ICON_CACHE = new Map();
+function entryIcon(e){
+  if (!e) return null; if (ICON_CACHE.has(e.id)) return ICON_CACHE.get(e.id);
+  let x = null; try { x = LAB.icon(e); } catch (err) { /* ignore */ }
+  x = x || e.ic || null;
+  if (x && (x.card || GI(x.i))) ICON_CACHE.set(e.id, x); // not cached while the game's stylesheet is not readable yet
+  return x;
+}
+// card art: same positions as the game's card (CardItem.vue: 82 px frame, icons 24 px × size, centre at (x·50+50)%)
+function cardArt(x, px){
+  const s = px / 82, col = gcolor(x.c);
+  const icons = x.card.map(([i, cx, cy, sz, r]) => { const ch = GI(i); if (!ch) return ''; const f = 24 * sz * s; return `<i class="gi" style="font-size:${f.toFixed(1)}px;left:calc(${cx * 50 + 50}% - ${(f / 2).toFixed(1)}px);top:calc(${cy * 50 + 50}% - ${(f / 2).toFixed(1)}px);rotate:${r}deg">${ch}</i>`; }).join('');
+  return icons ? `<span class="cardart" title="The card's picture in the game"${col ? ` style="background:color-mix(in srgb, ${col} 45%, var(--panel))"` : ''}><span style="width:${px}px;height:${px}px">${icons}</span></span>` : '';
+}
+function iconHTML(e, big){
+  const x = entryIcon(e); if (!x) return '';
+  if (x.card) return !x.card.length ? '' : big ? cardArt(x, 66) : gi(x.card.slice().sort((a, b) => b[3] - a[3])[0][0]);
+  return gi(x.i, x.c);
+}
 
 function rich(t){
   let h = esc(t);
@@ -30,6 +53,7 @@ function rich(t){
     return `<a class="x" href="#${tok(id)}" title="${esc(e.c)}">${esc(e.n)}</a>`;
   });
   h = h.replace(/«([^»]+)»/g, '<span class="miss">$1</span>');
+  h = h.replace(/\[\[(mdi-[a-z0-9-]+)(?:\|([a-z-]+))?\]\]/g, (m, n, c) => gi(n, c));
   return h;
 }
 
@@ -45,7 +69,7 @@ for (const e of DATA) {
 let activeCat = null; let currentId = null; let currentRoute = null;
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 // texto pesquisável de cada verbete: seções com os nomes no lugar dos {{id}}
-const plain = t => String(t || '').replace(/\{\{([^}]+)\}\}/g, (m, id) => BY[id]?.n || id).replace(/\*\*|«|»/g, '');
+const plain = t => String(t || '').replace(/\{\{([^}]+)\}\}/g, (m, id) => BY[id]?.n || id).replace(/\[\[[^\]]+\]\] ?/g, '').replace(/\*\*|«|»/g, '');
 // cards: searchable by their number as the game prints it on the card (MI-0012, also MI12, MI 12, 12) and by deck
 // ("Mining deck", "mining cards")
 const CARD_RE = /^([A-Z]{2})-(\d+)$/;
@@ -113,7 +137,7 @@ function listMark(e){
 function renderList(){
   const res = search(qEl.value); const shown = res.slice(0, 400);
   countEl.textContent = `${res.length.toLocaleString('en-US')} entries${res.length > 400 ? ' · showing 400' : ''}`;
-  listEl.innerHTML = shown.map(e => `<li><button type="button" data-id="${esc(e.id)}"${e.id === currentId ? ' aria-current="true"' : ''}><span class="dot" style="background:${swatch(e) || featColor(e.f)}"></span><span class="nm">${esc(e.n)}</span>${listMark(e)}<span class="ct">${cardNum(e) ? `${esc(e.k)} · ${esc(deckName(e))} deck` : esc(e.c)}</span>${lastHits.has(e.id) ? `<span class="hit"><b>${esc(SEC_SLOT[lastHits.get(e.id).h] ? (SEC_TITLE[slotOf(lastHits.get(e.id).h)[0]] || lastHits.get(e.id).h) : lastHits.get(e.id).h)}:</b> ${esc(lastHits.get(e.id).s)}</span>` : ''}</button></li>`).join('');
+  listEl.innerHTML = shown.map(e => `<li><button type="button" data-id="${esc(e.id)}"${e.id === currentId ? ' aria-current="true"' : ''}>${(ic => ic ? `<span class="li-ic">${ic}</span>` : `<span class="dot" style="background:${swatch(e) || featColor(e.f)}"></span>`)(iconHTML(e))}<span class="nm">${esc(e.n)}</span>${listMark(e)}<span class="ct">${cardNum(e) ? `${esc(e.k)} · ${esc(deckName(e))} deck` : esc(e.c)}</span>${lastHits.has(e.id) ? `<span class="hit"><b>${esc(SEC_SLOT[lastHits.get(e.id).h] ? (SEC_TITLE[slotOf(lastHits.get(e.id).h)[0]] || lastHits.get(e.id).h) : lastHits.get(e.id).h)}:</b> ${esc(lastHits.get(e.id).s)}</span>` : ''}</button></li>`).join('');
 }
 listEl.addEventListener('click', ev => { const b = ev.target.closest('button[data-id]'); if (b) go(b.dataset.id); });
 let t; qEl.addEventListener('input', () => { clearTimeout(t); t = setTimeout(renderList, 80); });
@@ -162,7 +186,7 @@ function renderEntry(e){
   pageEl.innerHTML = `
     <button type="button" class="back-btn" id="toList">← Index</button>
     <div class="crumbs"><span class="tag">${esc(e.c)}</span>${FEAT_NAMES[e.f] ? `<a class="tag f" style="background:${fc}" href="#feat~${esc(e.f)}">${esc(FEAT_NAMES[e.f])}</a>` : ''}${cardNum(e) ? `<button type="button" class="tag deckbtn" data-deck="${esc(deckName(e))} deck" title="Show every card of this deck in the list">🃏 ${esc(deckName(e))} deck</button>` : ''}</div>
-    <h2>${sw ? `<span class="swatch" style="background:${sw}" title="color in the game: ${esc(e.col)}"></span>` : ''}${esc(e.n)}</h2>
+    <h2>${(ic => ic ? `<span class="h-ic" title="The icon the game shows for this">${ic}</span>` : sw ? `<span class="swatch" style="background:${sw}" title="color in the game: ${esc(e.col)}"></span>` : '')(iconHTML(e, true))}${esc(e.n)}</h2>
     ${ownHTML(e)}
     ${deckLine(e)}
     <div class="key">internal id: <button type="button" id="copyKey" title="Copy">${esc(e.k)}</button>${e.nui ? ' · descriptive name (the game shows no name for this)' : ''}</div>
@@ -208,16 +232,27 @@ function sectionsHTML(e){
   if (e.c === 'Event' || e.c === 'Guide') return desc + e.s.map(s => `<section class="s"><h3>${esc(s.h)}</h3>${lis(s.b)}</section>`).join('') + labHTML(e);
   const slots = {};
   for (const s of e.s.filter(x => x.h !== 'Guide')) { const [n, sub] = slotOf(s.h); (slots[n] = slots[n] || []).push({ s, sub }); }
+  const where = whereHTML(e);
   const merged = n => {
     const parts = slots[n] || [];
-    if (n === 1 && !parts.length && !desc) return '';
+    if (n === 1 && !parts.length && !desc && !where) return '';
     if (n !== 1 && !parts.length) return '';
     const body = parts.map(({ s, sub }) => (parts.length > 1 && sub ? `<h4 class="sub">${esc(sub)}</h4>` : (sub && n !== 1 ? `<h4 class="sub">${esc(sub)}</h4>` : '')) + lis(s.b)).join('');
-    return `<section class="s"><h3>${SEC_TITLE[n]}</h3>${n === 1 ? desc : ''}${body}</section>`;
+    return `<section class="s"><h3>${SEC_TITLE[n]}</h3>${n === 1 ? desc : ''}${body}${n === 1 ? where : ''}</section>`;
   };
   const other = (slots[4] || []).map(({ s }) => `<section class="s"><h3>${esc(s.h)}</h3>${lis(s.b)}</section>`).join('');
   if (e.c === 'Prestige' || e.id === 'concept:keep') return merged(1) + labHTML(e) + merged(2) + merged(3) + merged(8) + merged(5) + other + merged(6) + merged(7) + merged(9);
   return merged(1) + merged(2) + merged(3) + other + merged(5) + merged(8) + merged(6) + merged(7) + labHTML(e) + merged(9);
+}
+// 1.16.0: where it is on the game's screen, for the layout the game is using now (wide screen = columns, smaller = tabs)
+function whereHTML(e){
+  if (!e.wh) return '';
+  let bp = 'xl'; try { bp = env.bp ? env.bp() : 'xl'; } catch (err) { /* ignore */ }
+  const wide = bp === 'xl', lines = (wide ? e.wh.xl : e.wh.md) || [];
+  if (!lines.length) return '';
+  const same = e.wh.xl.join('|') === e.wh.md.join('|');
+  const note = same ? '' : wide ? 'As your game shows it now (wide window: columns). A narrower window shows tabs instead.' : (bp === 'xs' || bp === 'sm') ? 'Written for a computer window; on a phone the game splits these into more tabs.' : 'As your game shows it now (tabs). A window 1904 px wide or more shows columns instead.';
+  return `<h4 class="sub">Where in the game</h4><ul class="where">${lines.map(l => `<li>${rich(l)}</li>`).join('')}</ul>${note ? `<p class="hint">${note}</p>` : ''}`;
 }
 function labHTML(e){ try { return LAB.forEntry(e); } catch (err) { console.warn('[Codex]', err); return `<p class="hint">No calculator for this entry (${esc(err.message)}).</p>`; } }
 function rerenderCurrent(){ if (!currentId) return; const y = mainEl.scrollTop; renderEntry(BY[currentId]); mainEl.scrollTop = y; }

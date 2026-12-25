@@ -1147,5 +1147,19 @@ const LAB = (() => {
   // upgrade kept at prestige: true (kept now), false (an achievement can keep it, not yet), null (no achievement keeps it)
   const keptState = (e) => { if (!ok || !e || !e.id.startsWith('upg:')) return null; const u = S.upgrade.item[e.k]; if (!u) return null; if (u.persistent) return true; return (keepIndex()[e.k] || []).length ? false : null; };
   const topBanner = (e) => !(ok && e) ? '' : (e.id.startsWith('upg:') ? tryv(() => keepCalc(e.k), '') : '') + (/^(upg|relic):/.test(e.id) ? tryv(() => keepGiverBanner(e), '') : '');
-  return { ok, status, dropCheck, topBanner, keptState, missingPage, historyPage, forEntry, bindEntry, loadSave, clearSave, init, info, error: () => bootError, fmt, time };
+  // 1.16.0: the icon the game draws for this entry, read live from the store (an icon changed by a game update shows
+  // up without a new Codex); null → the app uses the icon saved in the data (e.ic)
+  const ICON_SRC = { cur: k => S.currency[k], cons: k => S.consumable[k], crop: k => S.farm.crop[k], gene: k => S.farm.gene[k], fbuild: k => S.farm.building[k],
+    idea: k => S.gallery.idea[k], shape: k => S.gallery.shape[k], area: k => S.horde.area[k], class: k => S.horde.fighterClass[k], heir: k => S.horde.heirloom[k],
+    equip: k => S.horde.items[k], sigil: k => S.horde.sigil[k], trinket: k => S.horde.trinket[k], glyph: k => S.relic.glyph[k], relic: k => S.relic.item[k],
+    tre: k => S.treasure.effect[k], craft: k => S.village.crafting[k], policy: k => S.village.policy[k], feat: k => S.system.features[k], upg: k => S.upgrade.item[k],
+    offer: k => S.currency['village_' + k], enh: k => S.currency['mining_' + k], smelt: k => S.currency[S.mining.smeltery[k]?.output] };
+  const icon = (e) => {
+    if (!ok || !e) return null;
+    const i = e.id.indexOf(':'), p = e.id.slice(0, i), k = e.id.slice(i + 1);
+    if (p === 'card') { const c = S.card.card[k]; return c && c.icons?.length ? { card: c.icons.map(x => [x.icon, x.x, x.y, x.size || 1, x.rotate || 0]), c: c.color } : null; }
+    if (p === 'beacon') { const b = S.mining.beacon[k]; return b ? { i: 'mdi-spotlight', c: b.color } : null; }
+    const o = ICON_SRC[p] && tryv(() => ICON_SRC[p](k)); return o && typeof o.icon === 'string' ? { i: o.icon, c: o.color || null } : null;
+  };
+  return { ok, status, dropCheck, topBanner, keptState, icon, missingPage, historyPage, forEntry, bindEntry, loadSave, clearSave, init, info, error: () => bootError, fmt, time };
 })();
