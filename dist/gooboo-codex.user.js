@@ -414,7 +414,7 @@
   setTimeout(() => { try { HISTORY.tick(); } catch (e) { /* ignore */ } }, 8000);
 
   const VERSION = '1.17.1';
-  const DATA_HASH = '86f1305d11ea';
+  const DATA_HASH = '89428ddb4fd3';
   const DATA_URLS = [
     'https://raw.githubusercontent.com/diogoam/gooboo-codex/main/data/codex-data.json',
     'https://cdn.jsdelivr.net/gh/diogoam/gooboo-codex@main/data/codex-data.json',

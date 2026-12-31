@@ -1,11 +1,11 @@
-// events.js — verbetes das coisas de cada evento (Codex 1.17.0).
+// events.js — verbetes das coisas de cada evento (Codex 1.17.0; lugares por layout em event-places.js desde a 1.17.1).
 // Passo do pipeline depois do icons.js: … → farm → icons → events (o events.js põe ícone e "onde" nos verbetes que cria).
 // Lê data/event-index.json (gerado por tools/pipeline/events-extract.py a partir do jogo).
 // Uso: node tools/pipeline/events.js [<pasta-gbx>]  (sem argumento edita data/codex-data.json e recalcula o hash).
 // Regras do jogo (v1.6.3, conferidas no código):
 //   • Snowdown (store/snowdown.js): cada vitória dá um produtor à escolha; itens/pets: vitória nas 5 primeiras lutas e a cada
 //     5ª até a 50ª (`winItemGain`), "Buy item" com snow (1000·(10n+10)^n, n = já comprados) ou topaz (100 + 10n), "Reroll"
-//     troca um item por outro por 30 snowballs; produtores nunca saem nos sorteios; no máx. 3 pets; antes da 1ª luta só pets.
+//     troca um item por outro por 30 snowballs; produtores nunca saem nos sorteios; no máx. 3 pets; até a 1ª vitória contar (o sorteio dela incluído) só pets.
 //     Efeito de item = valor no nível = quantidade que você tem.
 //   • Bloom (store/bloom.js, js/modules/event/bloom/tick.js): flor comprada com humus (tier 0); valor = baseValue × 1,75^tier
 //     (× 3 com Valuable) × Blossom gain; tier novo recorde de uma flor dá tokens × tier; gene: 10% por flor nascida (20% com
@@ -81,7 +81,7 @@ for (const [k, x] of Object.entries(D.sd)) {
   sec(e, 'What it does', [...pet, ...eff, !eff.length && !pet.length && !x.desc ? 'No effect of its own in this version.' : null, x.type === 'producer' ? 'Each one you own raises the level of this producer: the value uses how many you have.' : (eff.length ? 'The value uses how many copies you own.' : null)]);
   sec(e, 'How to get it', x.type === 'producer'
     ? [`Win a snowball fight (${num(D.sdConst.fightCost)} ${cur('event_snowball')} each): every win lets you pick a producer.`, 'Producers never show up in the item draws.']
-    : [`A win in one of your first 5 fights, and every 5th fight up to the 50th, lets you pick 1 of 3 random items. Until your first win counts (that first pick included), the picks offer only pets.`, `You never get more than 3 pets: with 3, pets leave the picks.`, `**Buy item** gives 1 of 3 random items: ${cur('event_snow')} (1000 × (10n + 10)^n, n = items already bought with snow this event) or ${cur('gem_topaz')} (100 + 10n, n = items already bought with topaz; a separate count).`, `**Reroll** (${num(D.sdConst.rerollCost)} ${cur('event_snowball')}) trades an item you own for 1 of 3 others.`, x.type === 'pet' ? 'Before your first fight, only pets are offered.' : 'Not offered before your first fight (then only pets are).']);
+    : [`A win in one of your first 5 fights, and every 5th fight up to the 50th, lets you pick 1 of 3 random items.`, `You never get more than 3 pets: with 3, pets leave the picks.`, `**Buy item** gives 1 of 3 random items: ${cur('event_snow')} (1000 × (10n + 10)^n, n = items already bought with snow this event) or ${cur('gem_topaz')} (100 + 10n, n = items already bought with topaz; a separate count).`, `**Reroll** (${num(D.sdConst.rerollCost)} ${cur('event_snowball')}) trades an item you own for 1 of 3 others.`, x.type === 'pet' ? 'Until your first win counts, only pets are offered (the pick after your first win included).' : 'Not offered until your first win counts: the pick after your first win, and any Buy item before it, offer only pets.']);
 }
 // ---------- Bloom ----------
 for (const [k, x] of Object.entries(D.bf)) {
