@@ -59,6 +59,9 @@ const side = (f, rest) => both(`${FP(f)}${rest ? ' → ' + rest : ''}.`);
 const add = (e, ...ws) => { const w = e.wh || { xl: [], md: [] }; for (const x of ws) { if (!x) continue; w.xl.push(x.xl); w.md.push(x.md); } e.wh = w; };
 const evOf = k => { const kk = k.replace(/^event_/, ''); return Object.keys(D.eventIcon).find(ev => kk.startsWith(ev)); };
 const evTab = ev => `${ico(D.eventIcon[ev])} **${LB['event.' + ev + '.name'] || ev}** tab (only while the event runs; the ${ico('mdi-calendar')} **${lab('event.calendar')}** tab shows when)`;
+const EVP = require('./event-places.js')(D);
+// parte de um evento (inventário, upgrades, …) → linha "onde" com os dois layouts
+const evAt = (ev, part, what) => { const w = EVP.place(ev, part, what); return { xl: w.xl[0], md: w.md[0] }; };
 
 // ---------- em que componente cada moeda é desenhada (varredura dos .vue) ----------
 const COMP = { 'partial/mining/Inventory.vue': ['mining', 'inv'], 'partial/mining/PrestigeInventory.vue': ['mining', 'pinv'], 'partial/mining/Status.vue': ['mining', 'status'],
@@ -67,7 +70,13 @@ const COMP = { 'partial/mining/Inventory.vue': ['mining', 'inv'], 'partial/minin
   'partial/gallery/PrestigeInventory.vue': ['gallery', 'pinv'], 'partial/gallery/ShapeMinigame.vue': ['gallery', 'shapes'], 'partial/farm/Inventory.vue': ['farm', 'inv'],
   'partial/horde/PlayerStatus.vue': ['horde', 'status'], 'partial/prestige/InventoryTemplate.vue': ['*', 'ptab'], 'view/Treasure.vue': ['side', 'treasure'] };
 const compSrc = Object.fromEntries(Object.keys(COMP).map(f => { try { return [f, fs.readFileSync(path.join(SRC, 'components', f), 'utf8')]; } catch { return [f, '']; } }));
-const curPlaces = k => Object.entries(compSrc).filter(([, s]) => s.includes(`'${k}'`) || s.includes(`"${k}"`)).map(([f]) => COMP[f]);
+// só conta onde a moeda é desenhada: <currency … name="k"> / <consumable … name="k"> ou numa lista literal só de nomes (`currencies: [...]`, `subfeatureCurrencies`, …)
+// (price-tag, getters e textos citam a moeda sem desenhá-la).
+const drawnIn = (src, k, feat) => { const [, pre, short] = k.match(/^([a-z]+)_(.+)$/) || [, '', k];
+  if (new RegExp(`<(currency|consumable)\\b[^>]*\\bname="${k}"`).test(src)) return true;
+  const lists = src.match(/\[\s*'[\w]+'(\s*,\s*'[\w]+')*\s*,?\s*\]/g) || []; // listas literais só de nomes
+  return lists.some(l => l.includes(`'${k}'`) || (feat === pre && l.includes(`'${short}'`))); };
+const curPlaces = k => Object.entries(compSrc).filter(([f, s]) => drawnIn(s, k, COMP[f][0])).map(([f]) => COMP[f]);
 // um lugar achado na varredura → linha "onde"
 const placeLine = ([f, pl], sfx) => {
   if (f === 'side') return side(pl);
@@ -107,9 +116,11 @@ for (const e of G) {
       case 'cur': { const c = D.cur[k]; if (!c) break; setIc(e, c.icon, c.color);
         const f = c.feature; const found = curPlaces(k); const sfx = curSub(k, c);
         if (k === 'school_goldenDust') add(e, both(`Top bar of the game: the ${ico('mdi-timer-sand-full')} **${lab('hourglass.title')}** (hover it to see the amount, click it to spend).`));
+        else if (f === 'gem') { add(e, side('gem')); for (const fp of found) add(e, placeLine(fp, sfx)); }
         else if (found.length) { for (const fp of found) add(e, placeLine(fp, sfx)); }
-        else if (f === 'gem') add(e, side('gem'));
-        else if (f === 'event') { const ev = c.type === 'token' ? null : (D.eventIcon[c.type] ? c.type : evOf(k)); add(e, c.type === 'token' ? side('event', `${ico('mdi-store')} **${lab('event.rewards')}** tab (the event shop)`) : side('event', ev ? evTab(ev) : '')); }
+        else if (f === 'event') { const ev = D.eventIcon[c.type] ? c.type : evOf(k);
+          if (c.type === 'token') add(e, ev ? evAt(ev, 'inv', `the event's currencies; you spend it in the ${ico('mdi-store')} **${lab('event.rewards')}** tab`) : side('event', `${ico('mdi-store')} **${lab('event.rewards')}** tab (the event shop)`));
+          else add(e, ev ? evAt(ev, 'inv') : side('event')); }
         else if (f === 'mining') add(e, suffix(at('mining', c.type === 'prestige' ? 'pinv' : 'inv'), sfx));
         else if (f === 'village') add(e, suffix(at('village', c.type === 'prestige' ? 'pinv' : 'res'), sfx));
         else if (f === 'horde') add(e, at('horde', c.type === 'prestige' ? 'pinv' : 'status'));
@@ -128,7 +139,7 @@ for (const e of G) {
         else if (u.type === 'building') add(e, suffix(at('village', 'build', 'buildings list'), ` (only while ${subName('village', 0)} is open; maxed buildings leave the list, and it can have more than one page)`));
         else if (u.type === 'prestige' && P[f]?.pupg) add(e, suffix(at(f, 'pupg'), PAGES));
         else if (u.type === 'shape') add(e, suffix(at('gallery', 'supg'), PAGES));
-        else if (f === 'event') { const ev = u.type.replace(/Producer$/, ''); add(e, side('event', evTab(ev) + (ev === 'summerFestival' ? `, then its ${UPG.replace(' tab', '')} tab` : ''))); }
+        else if (f === 'event') { const ev = u.type.replace(/Producer$/, ''); add(e, /Producer$/.test(u.type) ? evAt(ev, 'inv', 'the producer list') : evAt(ev, 'upg')); }
         else if (P[f]?.upg) add(e, suffix(at(f, 'upg'), sub ? sub.replace(/\)$/, '; maxed upgrades leave the list, and it can have more than one page)') : PAGES));
         break; }
       case 'crop': { const c = D.crop[k]; if (!c) break; setIc(e, c.icon, c.color); add(e, at('farm', 'inv', 'the crop and building list under the currencies (pick it, then click an empty field)'), at('farm', 'field', 'where it grows')); break; }
@@ -151,8 +162,8 @@ for (const e of G) {
       case 'job': add(e, at('village', 'jobs', `job list (only in ${subName('village', 0)})`)); break;
       case 'offer': { const c = D.cur['village_' + k]; if (c) setIc(e, c.icon, c.color); add(e, at('village', 'offer')); break; }
       case 'beacon': { const c = D.beacon[k]; if (!c) break; setIc(e, 'mdi-spotlight', c.color); add(e, at('mining', 'status', 'beacon map under the depth (the spotlight shows the beacon of the current depth)')); break; }
-      case 'smelt': { const c = D.cur[D.smelt[k]?.output]; if (c) setIc(e, c.icon, c.color); add(e, at('mining', 'inv', `${lab('mining.smeltery')}, at the bottom`)); break; }
-      case 'enh': { const c = D.cur['mining_' + k]; if (c) setIc(e, c.icon, c.color); add(e, at('mining', 'inv', `bar row; click a bar to pick it for the ${lab('mining.enhancement.title')} below`)); break; }
+      case 'smelt': { const c = D.cur[D.smelt[k]?.output]; if (c) setIc(e, c.icon, c.color); add(e, suffix(at('mining', 'inv', `${lab('mining.smeltery')}, at the bottom`), ` (only while ${subName('mining', 0)} is open)`)); break; }
+      case 'enh': { const c = D.cur['mining_' + k]; if (c) setIc(e, c.icon, c.color); add(e, suffix(at('mining', 'inv', `bar row; click a bar to pick it for the ${lab('mining.enhancement.title')} below`), ` (only while ${subName('mining', 0)} is open)`)); break; }
       case 'card': { const c = D.card[k]; if (!c) break; if (c.icons.length) { e.ic = { card: c.icons.map(x => [x.icon, x.x, x.y, x.size || 1, x.rotate || 0]), c: c.color }; nIc++; }
         const col = c.collection && BY['col:' + c.collection] ? BY['col:' + c.collection].n : null;
         add(e, side('card', col ? `the **${col}** collection (open it in the list)` : 'collection list'), c.feature !== 'event' && P[c.feature]?.ptab ? at(c.feature, 'ptab', 'equip it for the next run before you prestige') : null); break; }
@@ -164,7 +175,7 @@ for (const e of G) {
       case 'note': { const n = D.note[k]; if (!n) break; add(e, side('note', n.feature === 'meta' ? `the ${ico('mdi-earth')} ${featName('meta')} row` : `the ${ico(D.feats[n.feature]?.icon)} ${featName(n.feature)} row`)); break; }
       case 'gen': { const i = D.generalIcon[k]; setIc(e, i); add(e, side('general', `${ico(i)} **${LB['general.' + k + '.name'] || k}** tab`)); break; }
       case 'quest': { const g = k.split('.')[0]; const i = D.generalIcon[g]; setIc(e, i); add(e, side('general', `${ico(i)} **${LB['general.' + g + '.name'] || g}** tab → click the questline to open its steps`)); break; }
-      case 'event': { const i = D.eventIcon[k]; setIc(e, i); add(e, side('event', evTab(k))); break; }
+      case 'event': { const i = D.eventIcon[k]; setIc(e, i); break; } // a página do evento já diz onde ele fica
     }
   } catch (err) { console.warn('icons:', e.id, err.message); }
   if (e.wh) nWh++;

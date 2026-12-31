@@ -22,7 +22,8 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 const featColor = f => FEAT_VAR[f] ? `var(${FEAT_VAR[f]})` : 'var(--meta)';
 const swatch = e => e.col ? (COLORS[e.col] || '#9e9e9e') : null;
 // ---------- game icons (1.16.0): the same Material Design Icons the game draws, read from the game's own stylesheet ----------
-const GI = env.ICON || (() => null);
+const GI0 = env.ICON || (() => null);
+const GI = name => { const ch = GI0(name); return ch ? ch.replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';') : ch; }; // glyph vem da folha de estilo do jogo
 const gcolor = c => { if (!c) return ''; const b = String(c).split(' ')[0]; return COLORS[b] || (/^[a-z]+$/.test(b) ? b : ''); };
 const gi = (name, color) => { const ch = name && GI(name); if (!ch) return ''; const col = gcolor(color); return `<i class="gi${col ? ' cl' : ''}"${col ? ` style="color:${col}"` : ''} aria-hidden="true">${ch}</i>`; };
 const ICON_CACHE = new Map();

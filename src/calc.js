@@ -1028,6 +1028,20 @@ const LAB = (() => {
 
   // ---------- you have it / not yet (live, from your save) ----------
   // { ok: true | false | 'part', t: short tag, d: one line of detail } or null when "have it" means nothing for that kind of entry.
+  // estado das coisas de evento (só chamado enquanto o evento roda)
+  function statusEv(p, k){
+    const yes = t => ({ ok: true, t }), no = t => ({ ok: false, t }), fx = n => fmt(n, 0), U = n => !n || !!S.unlock[n]?.use;
+    switch (p) {
+        case 'sditem': { const i = S.snowdown?.item?.[k]; if (!i) return null; return i.amount > 0 ? yes(`You have ${fx(i.amount)} (this event)`) : no('Not owned in this event'); }
+        case 'rod': { const r = S.weatherChaos?.fishingRod?.[k]; if (!r) return null; return r.owned ? yes('Owned (this event)') : no('Not owned in this event'); }
+        case 'bait': { const r = S.weatherChaos?.bait?.[k]; if (!r) return null; return r.owned > 0 ? yes(`You have ${fx(r.owned)} (this event)`) : no('None in this event'); }
+        case 'fishloc': { const r = S.weatherChaos?.location?.[k]; if (!r) return null; return r.owned ? yes('Open (this event)') : no('Not open in this event'); }
+        case 'fish': { const r = S.weatherChaos?.fish?.[k]; if (!r) return null; return r.catchRecord ? yes(`Caught (record size ${fx(r.catchRecord)}, this event)`) : no('Not caught in this event'); }
+        case 'potion': { const r = S.nightHunt?.potion?.[k]; if (!r) return null; return r.level > 0 ? yes(`Recipe found (level ${r.level}, this event)`) : no('Recipe not found in this event'); }
+        case 'bflower': { const f = S.bloom?.flower?.[k]; if (!f) return null; return U(f.unlock) ? yes('Unlocked') : no('Not unlocked yet'); }
+    }
+    return null;
+  }
   function status(e){
     if (!ok || !S || !e) return null;
     const k = e.k, p = e.id.split(':')[0];
@@ -1064,13 +1078,12 @@ const LAB = (() => {
         case 'quest': { const [g, q] = k.split('.'); const Q = S.general[g]?.quests?.[q]; if (!Q) return null; const n = (Q.stages || []).length; return Q.stage >= n ? yes(`Complete (${n} of ${n} steps)`) : Q.stage > 0 ? part(`Step ${Q.stage + 1} of ${n}`) : no(`Not started (${n} steps)`); }
         case 'upg': { const u = S.upgrade.item[k]; if (!u) return null; const cap = u.cap ?? null; if (cap !== null && u.level >= cap) return yes(`Maxed (level ${u.level})`); if (u.level > 0) return yes(`Level ${u.level}${cap !== null ? ` of ${cap}` : ''}`, u.persistent ? 'Kept when you prestige.' : ''); if ((u.highestLevel || 0) > 0) return part('Not bought this run', `Your best was level ${u.highestLevel}. ${u.persistent ? 'Kept when you prestige.' : 'It resets when you prestige.'}`); return no('Never bought'); }
         // 1.17.0: coisas de evento (estado da edição atual do evento; zera quando o evento acaba)
-        case 'sditem': { const i = S.snowdown?.item?.[k]; if (!i) return null; return i.amount > 0 ? yes(`You have ${fx(i.amount)} (this event)`) : no('Not owned in this event'); }
-        case 'rod': { const r = S.weatherChaos?.fishingRod?.[k]; if (!r) return null; return r.owned ? yes('Owned (this event)') : no('Not owned in this event'); }
-        case 'bait': { const r = S.weatherChaos?.bait?.[k]; if (!r) return null; return r.owned > 0 ? yes(`You have ${fx(r.owned)} (this event)`) : no('None in this event'); }
-        case 'fishloc': { const r = S.weatherChaos?.location?.[k]; if (!r) return null; return r.owned ? yes('Open (this event)') : no('Not open in this event'); }
-        case 'fish': { const r = S.weatherChaos?.fish?.[k]; if (!r) return null; return r.catchRecord ? yes(`Caught (record size ${fx(r.catchRecord)}, this event)`) : no('Not caught in this event'); }
-        case 'potion': { const r = S.nightHunt?.potion?.[k]; if (!r) return null; return r.level > 0 ? yes(`Recipe found (level ${r.level}, this event)`) : no('Recipe not found in this event'); }
-        case 'bflower': { const f = S.bloom?.flower?.[k]; if (!f) return null; return U(f.unlock) ? yes('Unlocked') : no('Not unlocked yet'); }
+        // 1.17.1: fora do evento o estado tem só os valores iniciais (vara básica, Daisy…): sem selo enganoso
+        case 'sditem': case 'rod': case 'bait': case 'fishloc': case 'fish': case 'potion': case 'bflower': {
+          const EV = { sditem: 'snowdown', rod: 'weatherChaos', bait: 'weatherChaos', fishloc: 'weatherChaos', fish: 'weatherChaos', potion: 'nightHunt', bflower: 'bloom' }[p];
+          let cur = null; try { cur = G['event/currentEvent']; } catch (_) {}
+          if (cur !== EV) return null;
+          return statusEv(p, k); }
         case 'cur': { const c = S.currency[k]; if (!c) return null; const t = S.stat[k]?.total ?? 0; return t > 0 || c.value > 0 ? yes(`You have ${fmt(c.value)}`, t > 0 ? `${fmt(t)} gained in total.` : '') : no('Never gained yet'); }
         default: return null;
       }
@@ -1136,7 +1149,7 @@ const LAB = (() => {
         case 'cons': return `Unlocked: ${nm('cons:' + it.id, it.id)}`;
         case 'craft': return `New recipe: ${nm('craft:' + it.id, it.id)}`;
         case 'glyph': return `Glyph ${nm('glyph:' + it.id, it.id)} level${ab}`;
-        case 'cryo': { const [f, i] = it.id.split('.'); return `${link('concept:cryolab', 'Cryo lab')} ${esc(GB.en?.subfeature?.[f]?.[i] || nm('feat:' + f, f))} level${ab}`; }
+        case 'cryo': { const [f, i] = it.id.split('.'); return `${link('concept:cryolab', 'Cryo lab')} ${GB.en?.subfeature?.[f]?.[i] ? esc(GB.en.subfeature[f][i]) : nm('feat:' + f, f)} level${ab}`; }
         default: return esc(it.k + ' ' + it.id);
       }
     };

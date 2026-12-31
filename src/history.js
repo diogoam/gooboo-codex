@@ -55,6 +55,15 @@
       o.asv = S.system.settings?.general?.items?.autosaveTimer?.value ?? 30;
       return o;
     }
+    // 1.17.1: o jogo zera alguns itens (equipamento "found" no prestige da Horde com maestria < 1, receitas da Village
+    // no reset do upgrade, …). A foto guardada é a união de tudo já visto nesta linha do tempo (níveis: o maior), então
+    // achar de novo não vira "New …" outra vez.
+    const EVER_LIST = ['equip', 'heir', 'trink', 'idea', 'shape', 'seed', 'fbuild', 'cons', 'craft'], EVER_LV = ['mast', 'tower', 'glyph', 'cryo'];
+    function carry(prev, s) {
+      for (const k of EVER_LIST) if (prev[k] && s[k]) s[k] = [...new Set([...prev[k], ...s[k]])];
+      for (const k of EVER_LV) if (prev[k] && s[k]) { const m = { ...prev[k] }; for (const [x, v] of Object.entries(s[k])) m[x] = Math.max(m[x] ?? 0, v); s[k] = m; }
+      return s;
+    }
     // causas de cada parte do Global level
     // as partes do GL só sobem: uma queda é um save mais antigo carregado e não entra
     function diff(a, b) {
@@ -130,12 +139,12 @@
           snaps[s.pid] = s; saveAll(); return;
         }
         src = tSave > prev.t + tol ? 'elsewhere' : first ? 'closed' : 'load';
-      } else if (s.gl < prev.gl) { snaps[s.pid] = s; saveAll(); return; } // queda sem save carregado: só rebase
+      } else if (s.gl < prev.gl) { snaps[s.pid] = carry(prev, s); saveAll(); return; } // queda sem save carregado: só rebase (mantém o já visto)
       const d = diff(prev, s);
       if (Object.keys(d.parts).length || d.items.length) pushEv(s.pid, { t: s.t, t0: prev.t, gl: [prev.gl, s.gl], src: loaded ? src : undefined, summary: s.scr === 'offlineSummary' ? 1 : undefined, parts: d.parts, items: d.items.slice(0, 200) });
       // registro confirmado quando o jogo grava um save com hora igual ou depois dele
       if (st.lastSave && st.savePid === s.pid) for (const e of book(s.pid).ev) if (!e.saved && !e.mark && !e.gone && e.t <= st.lastSave + 1000) e.saved = 1;
-      snaps[s.pid] = s; saveAll();
+      snaps[s.pid] = carry(prev, s); saveAll();
     }
     const cur = () => curPid ? book(curPid) : { since: null, ev: [] };
     return { tick, status: () => ({ ...st, pid: curPid }), events: () => cur().ev, since: () => cur().since, clear: () => { if (curPid) { books[curPid] = { since: Date.now(), ev: [] }; saveAll(); } }, others: () => Object.keys(books).filter(p => p !== curPid && books[p].ev.length).length };

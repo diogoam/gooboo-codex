@@ -92,14 +92,16 @@
   // O jogo desenha os ícones com a fonte Material Design Icons (classes .mdi-x::before { content }). Lê o caractere de
   // cada ícone da própria folha de estilo do jogo (sem lista fixa: ícone novo numa versão nova do jogo funciona sozinho).
   // A @font-face do documento vale dentro do Shadow DOM; a janela separada recebe uma cópia dela.
-  let MDI = null, MDI_FACE = '';
+  let MDI = null, MDI_FACE = '', MDI_TRY = 0, MDI_PART = {};
   function mdiMap() {
     if (MDI) return MDI;
+    if (Date.now() - MDI_TRY < 3000) return MDI_PART; // folha ainda incompleta: no máximo uma varredura a cada 3 s
+    MDI_TRY = Date.now();
     const map = {};
     for (const sh of document.styleSheets) {
       let rules; try { rules = sh.cssRules; } catch (e) { continue; }
       for (const r of rules || []) {
-        if (r.type === 5 && /Material Design Icons/.test(r.cssText)) { MDI_FACE = r.cssText.replace(/url\((["']?)\//g, (m, q) => `url(${q}${location.origin}/`); continue; }
+        if (r.type === 5 && /Material Design Icons/.test(r.cssText)) { const base = sh.href || location.href; MDI_FACE = r.cssText.replace(/url\((["']?)([^"')]+)\1\)/g, (m, q, u) => { try { return `url(${q}${new URL(u, base).href}${q})`; } catch (_) { return m; } }); continue; }
         const sel = r.selectorText; if (!sel || sel.indexOf('.mdi-') < 0 || !r.style) continue;
         let c = r.style.content; if (!c || c === 'none') continue;
         c = c.replace(/^["']|["']$/g, '');
@@ -107,7 +109,8 @@
         for (const one of sel.split(',')) { const m = one.trim().match(/^\.(mdi-[a-z0-9-]+)::?before$/); if (m) map[m[1]] = c; }
       }
     }
-    if (Object.keys(map).length > 100) MDI = map; // folha ainda não carregada: tenta de novo na próxima vez
+    if (Object.keys(map).length > 100) MDI = map; // folha ainda não carregada: tenta de novo depois
+    MDI_PART = map;
     return map;
   }
   const iconChar = name => (mdiMap()[name] || null);
@@ -116,14 +119,16 @@
   // então a fonte entra pelos bytes: baixa o mesmo arquivo do jogo (mesma origem, já em cache) e cria o FontFace na janela.
   let MDI_BUF = null;
   async function iconFaceInto(doc) {
-    mdiMap(); if (!MDI_FACE || doc.getElementById('gcodex-mdi')) return;
-    const st = doc.createElement('style'); st.id = 'gcodex-mdi'; doc.head.appendChild(st); // só marca (a regra CSS não carrega)
+    mdiMap(); if (!MDI_FACE || doc.getElementById('gcodex-mdi') || doc.__gcxMdiLoading) return;
+    doc.__gcxMdiLoading = true;
     try {
       const url = (MDI_FACE.match(/url\(["']?([^"')]+\.woff2)/) || [])[1]; if (!url) return;
-      MDI_BUF = MDI_BUF || await fetch(url).then(r => r.arrayBuffer());
+      MDI_BUF = MDI_BUF || await fetch(url).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); });
       const W = doc.defaultView; const ff = new W.FontFace('Material Design Icons', MDI_BUF.slice(0));
       await ff.load(); doc.fonts.add(ff);
-    } catch (e) { console.warn('[Codex] icon font in the window', e); }
+      const st = doc.createElement('style'); st.id = 'gcodex-mdi'; doc.head.appendChild(st); // marca: a fonte já entrou nesta janela
+    } catch (e) { MDI_BUF = null; console.warn('[Codex] icon font in the window', e); }
+    finally { doc.__gcxMdiLoading = false; }
   }
 
   function fontsInto(doc) {

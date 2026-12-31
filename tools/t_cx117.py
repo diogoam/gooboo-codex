@@ -29,9 +29,12 @@ with sync_playwright() as p:
         pg.evaluate(f"(()=>{{const a=document.createElement('a');a.href='#'+{json.dumps(id.replace(':','~'))};{sr}.querySelector('#page').appendChild(a);a.click()}})()"); pg.wait_for_timeout(300)
         return pg.evaluate(f"{sr}.querySelector('#page').innerText")
     h2=lambda: pg.evaluate(f"{sr}.querySelector('#page h2 .h-ic .gi')?.textContent||null")
-    ok('search finds a fish, a rod and a Snowdown item', q('zapling')[0]=='fish:zapling' and q('Master fishing rod')[0]=='rod:master' and q('collar')[0] in ('sditem:collar',), (q('zapling')[:2],q('collar')[:3]))
+    ok('search finds a fish, a rod and a Snowdown item', q('zapling')[0]=='fish:zapling' and q('Fishing rod: Master')[0]=='rod:master' and q('collar')[0] in ('sditem:collar',), (q('zapling')[:2],q('collar')[:3]))
     t=go('sditem:collar'); ok('Collar: icon, effects per copy, how to get, where', h2()==gch('mdi-dog-service') and 'With 2: +10' in t and 'Buy item' in t and 'Snowdown tab' in t, t[:500])
     ok('Collar: live badge in the running event', 'You have 2 (this event)' in t, t[:200])
+    t=go('rod:basic'); ok('1.17.1: no badge for an event that is not running (default rod)', 'this event' not in t and 'Fishing rod: Basic' in t, t[:200])
+    t=go('sfbuild:sawmill'); ok('1.17.1: Summer festival speed from the first level the action exists', 'at building levels 3 / 4 / 5' in t and 'next level' in t)
+    t=go('potion:power'); ok('1.17.1: potion place differs per layout (md here: Upgrades tab)', ('Upgrades tab, left side' in t) or ('middle column' in t), t[t.find('WHERE'):][:300])
     t=go('sditem:dog'); ok('Dog: pet base stats', '2.5 attack, 15 health, 1 defense' in t)
     t=go('candle:chandelier'); ok('Chandelier: duration, wax, soot', '15min' in t and '75' in t and '30' in t and 'Candle power' in t, t[:400])
     t=go('sfbuild:kitchen'); ok('Kitchen: tiles with positions, recipes, stage', 'Land (center)' in t and 'Coconut salad' in t and 'Main stage reaches level 1' in t, t[:500])
@@ -44,7 +47,7 @@ with sync_playwright() as p:
     for e in D['glossary']:
         if e['id'].split(':')[0] in ('sditem','bflower','bgene','candle','sfbuild','sftile','fish','rod','bait','fishloc','weather','potion'):
             x=go(e['id']); m=pg.evaluate(f"[...{sr}.querySelectorAll('#page .miss')].map(x=>x.textContent)")
-            if m or '[[' in x or 'undefined' in x or 'null' in x.split('INTERNAL ID')[0] if False else (m or '[[' in x or 'undefined' in x): bad.append((e['id'],m))
+            if m or '[[' in x or 'undefined' in x or 'NaN' in x: bad.append((e['id'],m))
             pt+=re.findall(r'\b(você|não|nível|ainda)\b',x,re.I)
     ok('all 169 event pages: no broken links, no raw tokens, no undefined', not bad, bad[:5])
     ok('no Portuguese', not pt, pt[:5])

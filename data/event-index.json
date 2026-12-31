@@ -1257,10 +1257,11 @@
 "event_solidPlate": 1
 },
 "minLevel": 1,
+"speedFrom": 1,
 "speed": [
+0.005,
 0.01,
-0.02,
-0.04
+0.02
 ]
 },
 "cutSandstone": {
@@ -1274,10 +1275,11 @@
 "event_sandstone": 1
 },
 "minLevel": 3,
+"speedFrom": 3,
 "speed": [
-0.02,
 0.04,
-0.08
+0.08,
+0.16
 ]
 },
 "smeltSteel": {
@@ -1291,10 +1293,11 @@
 "event_hardSteel": 1
 },
 "minLevel": 5,
+"speedFrom": 5,
 "speed": [
-0.016,
-0.032,
-0.064
+0.128,
+0.256,
+0.512
 ]
 },
 "combineMaterial": {
@@ -1309,10 +1312,11 @@
 "event_compositePlate": 1
 },
 "minLevel": 7,
+"speedFrom": 7,
 "speed": [
-0.002,
-0.004,
-0.008
+0.064,
+0.128,
+0.256
 ]
 }
 }
@@ -1362,10 +1366,11 @@
 "event_coconutSalad": 1
 },
 "minLevel": 1,
+"speedFrom": 1,
 "speed": [
+0.002,
 0.004,
-0.008,
-0.016
+0.008
 ]
 },
 "saltyShell": {
@@ -1379,10 +1384,11 @@
 "event_saltyShell": 1
 },
 "minLevel": 3,
+"speedFrom": 3,
 "speed": [
-0.003,
 0.006,
-0.012
+0.012,
+0.024
 ]
 },
 "lemonCandy": {
@@ -1396,10 +1402,11 @@
 "event_lemonCandy": 1
 },
 "minLevel": 5,
+"speedFrom": 5,
 "speed": [
-0.016,
-0.032,
-0.064
+0.128,
+0.256,
+0.512
 ]
 },
 "steak": {
@@ -1414,10 +1421,11 @@
 "event_steak": 1
 },
 "minLevel": 7,
+"speedFrom": 7,
 "speed": [
-0.002,
-0.004,
-0.008
+0.064,
+0.128,
+0.256
 ]
 },
 "fishSticks": {
@@ -1432,10 +1440,11 @@
 "event_fishSticks": 1
 },
 "minLevel": 9,
+"speedFrom": 9,
 "speed": [
-0.006,
-0.012,
-0.024
+0.768,
+1.536,
+3.072
 ]
 }
 }
@@ -1620,10 +1629,11 @@
 "event_cookedMeat": 1
 },
 "minLevel": 1,
+"speedFrom": 1,
 "speed": [
+0.01,
 0.02,
-0.04,
-0.08
+0.04
 ]
 },
 "cookFish": {
@@ -1637,6 +1647,7 @@
 "event_cookedFish": 1
 },
 "minLevel": 2,
+"speedFrom": 2,
 "speed": [
 0.02,
 0.04,
@@ -1743,10 +1754,11 @@ true
 "event_metalPart": 3
 },
 "minLevel": 1,
+"speedFrom": 1,
 "speed": [
+0.01,
 0.02,
-0.04,
-0.08
+0.04
 ]
 }
 }

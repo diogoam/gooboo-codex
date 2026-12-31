@@ -21,7 +21,7 @@ out.cc={};for(const [k,c] of Object.entries(S.cinders.candle))out.cc[k]={icon:c.
 // Summer festival
 out.sfb={};for(const [k,b] of Object.entries(S.summerFestival.building)){const L=E.summerFestival.building?.[k]||{};
  out.sfb[k]={icon:b.icon,shape:b.shape,name:L.name||k,desc:L.description||'',price:[0,1,2].map(l=>T(b.price,l)),time:[0,1,2].map(l=>T(b.timeNeeded,l)),effect:effs(b.effect,[0,1,2]),maxLevel:b.maxLevel,maxAmount:b.maxAmount,stageLevel:b.stageLevel,
- action:Object.fromEntries(Object.entries(b.action||{}).map(([a,x])=>[a,{icon:x.icon,name:L.action?.[a]||a,input:x.input,output:x.output,minLevel:x.minLevel??0,speed:[1,2,3].map(l=>typeof x.speed==='function'?T(x.speed,l):x.speed)}]))};}
+ action:Object.fromEntries(Object.entries(b.action||{}).map(([a,x])=>[a,{icon:x.icon,name:L.action?.[a]||a,input:x.input,output:x.output,minLevel:x.minLevel??0,speedFrom:Math.max(1,x.minLevel??0),speed:[0,1,2].map(i=>Math.max(1,x.minLevel??0)+i).filter(l=>b.maxLevel==null||l<=b.maxLevel).map(l=>typeof x.speed==='function'?T(x.speed,l-1):x.speed)}]))};}
 out.sfEff=E.summerFestival.buildingEffect||{};out.sfPos=E.summerFestival.tilePos||{};
 out.sft={};for(const [k,c] of Object.entries(S.summerFestival.cellType))out.sft[k]={icon:c.icon,color:c.color,produces:c.produces,isLand:c.isLand,terraform:c.terraform,name:E.summerFestival.tile?.[k]||k};
 out.sftLand=E.summerFestival.tile?.land||'Land';

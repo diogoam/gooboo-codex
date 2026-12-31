@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Gooboo Codex
 // @namespace    gooboo-assist
-// @version      1.17.0
+// @version      1.17.1
 // @description  Fan wiki clicável do Gooboo dentro do jogo: todo termo com o nome da interface, de onde vem, como destrava, calculadoras ligadas ao seu jogo ao vivo, planejador de run e "o que falta" por feature. Só lê o jogo.
 // @author       diogoam
 // @icon         https://tendsty.github.io/gooboo/favicon-32x32.png
@@ -316,6 +316,15 @@
       o.asv = S.system.settings?.general?.items?.autosaveTimer?.value ?? 30;
       return o;
     }
+    // 1.17.1: o jogo zera alguns itens (equipamento "found" no prestige da Horde com maestria < 1, receitas da Village
+    // no reset do upgrade, …). A foto guardada é a união de tudo já visto nesta linha do tempo (níveis: o maior), então
+    // achar de novo não vira "New …" outra vez.
+    const EVER_LIST = ['equip', 'heir', 'trink', 'idea', 'shape', 'seed', 'fbuild', 'cons', 'craft'], EVER_LV = ['mast', 'tower', 'glyph', 'cryo'];
+    function carry(prev, s) {
+      for (const k of EVER_LIST) if (prev[k] && s[k]) s[k] = [...new Set([...prev[k], ...s[k]])];
+      for (const k of EVER_LV) if (prev[k] && s[k]) { const m = { ...prev[k] }; for (const [x, v] of Object.entries(s[k])) m[x] = Math.max(m[x] ?? 0, v); s[k] = m; }
+      return s;
+    }
     // causas de cada parte do Global level
     // as partes do GL só sobem: uma queda é um save mais antigo carregado e não entra
     function diff(a, b) {
@@ -391,12 +400,12 @@
           snaps[s.pid] = s; saveAll(); return;
         }
         src = tSave > prev.t + tol ? 'elsewhere' : first ? 'closed' : 'load';
-      } else if (s.gl < prev.gl) { snaps[s.pid] = s; saveAll(); return; } // queda sem save carregado: só rebase
+      } else if (s.gl < prev.gl) { snaps[s.pid] = carry(prev, s); saveAll(); return; } // queda sem save carregado: só rebase (mantém o já visto)
       const d = diff(prev, s);
       if (Object.keys(d.parts).length || d.items.length) pushEv(s.pid, { t: s.t, t0: prev.t, gl: [prev.gl, s.gl], src: loaded ? src : undefined, summary: s.scr === 'offlineSummary' ? 1 : undefined, parts: d.parts, items: d.items.slice(0, 200) });
       // registro confirmado quando o jogo grava um save com hora igual ou depois dele
       if (st.lastSave && st.savePid === s.pid) for (const e of book(s.pid).ev) if (!e.saved && !e.mark && !e.gone && e.t <= st.lastSave + 1000) e.saved = 1;
-      snaps[s.pid] = s; saveAll();
+      snaps[s.pid] = carry(prev, s); saveAll();
     }
     const cur = () => curPid ? book(curPid) : { since: null, ev: [] };
     return { tick, status: () => ({ ...st, pid: curPid }), events: () => cur().ev, since: () => cur().since, clear: () => { if (curPid) { books[curPid] = { since: Date.now(), ev: [] }; saveAll(); } }, others: () => Object.keys(books).filter(p => p !== curPid && books[p].ev.length).length };
@@ -404,8 +413,8 @@
   GA.every(20000, () => { try { HISTORY.tick(); } catch (e) { console.warn('[Codex] history', e); } });
   setTimeout(() => { try { HISTORY.tick(); } catch (e) { /* ignore */ } }, 8000);
 
-  const VERSION = '1.17.0';
-  const DATA_HASH = '23550145b4d7';
+  const VERSION = '1.17.1';
+  const DATA_HASH = '86f1305d11ea';
   const DATA_URLS = [
     'https://raw.githubusercontent.com/diogoam/gooboo-codex/main/data/codex-data.json',
     'https://cdn.jsdelivr.net/gh/diogoam/gooboo-codex@main/data/codex-data.json',
@@ -458,7 +467,8 @@
   const featColor = f => FEAT_VAR[f] ? `var(${FEAT_VAR[f]})` : 'var(--meta)';
   const swatch = e => e.col ? (COLORS[e.col] || '#9e9e9e') : null;
   // ---------- game icons (1.16.0): the same Material Design Icons the game draws, read from the game's own stylesheet ----------
-  const GI = env.ICON || (() => null);
+  const GI0 = env.ICON || (() => null);
+  const GI = name => { const ch = GI0(name); return ch ? ch.replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';') : ch; }; // glyph vem da folha de estilo do jogo
   const gcolor = c => { if (!c) return ''; const b = String(c).split(' ')[0]; return COLORS[b] || (/^[a-z]+$/.test(b) ? b : ''); };
   const gi = (name, color) => { const ch = name && GI(name); if (!ch) return ''; const col = gcolor(color); return `<i class="gi${col ? ' cl' : ''}"${col ? ` style="color:${col}"` : ''} aria-hidden="true">${ch}</i>`; };
   const ICON_CACHE = new Map();
@@ -1529,6 +1539,20 @@
 
     // ---------- you have it / not yet (live, from your save) ----------
     // { ok: true | false | 'part', t: short tag, d: one line of detail } or null when "have it" means nothing for that kind of entry.
+    // estado das coisas de evento (só chamado enquanto o evento roda)
+    function statusEv(p, k){
+      const yes = t => ({ ok: true, t }), no = t => ({ ok: false, t }), fx = n => fmt(n, 0), U = n => !n || !!S.unlock[n]?.use;
+      switch (p) {
+          case 'sditem': { const i = S.snowdown?.item?.[k]; if (!i) return null; return i.amount > 0 ? yes(`You have ${fx(i.amount)} (this event)`) : no('Not owned in this event'); }
+          case 'rod': { const r = S.weatherChaos?.fishingRod?.[k]; if (!r) return null; return r.owned ? yes('Owned (this event)') : no('Not owned in this event'); }
+          case 'bait': { const r = S.weatherChaos?.bait?.[k]; if (!r) return null; return r.owned > 0 ? yes(`You have ${fx(r.owned)} (this event)`) : no('None in this event'); }
+          case 'fishloc': { const r = S.weatherChaos?.location?.[k]; if (!r) return null; return r.owned ? yes('Open (this event)') : no('Not open in this event'); }
+          case 'fish': { const r = S.weatherChaos?.fish?.[k]; if (!r) return null; return r.catchRecord ? yes(`Caught (record size ${fx(r.catchRecord)}, this event)`) : no('Not caught in this event'); }
+          case 'potion': { const r = S.nightHunt?.potion?.[k]; if (!r) return null; return r.level > 0 ? yes(`Recipe found (level ${r.level}, this event)`) : no('Recipe not found in this event'); }
+          case 'bflower': { const f = S.bloom?.flower?.[k]; if (!f) return null; return U(f.unlock) ? yes('Unlocked') : no('Not unlocked yet'); }
+      }
+      return null;
+    }
     function status(e){
       if (!ok || !S || !e) return null;
       const k = e.k, p = e.id.split(':')[0];
@@ -1565,13 +1589,12 @@
           case 'quest': { const [g, q] = k.split('.'); const Q = S.general[g]?.quests?.[q]; if (!Q) return null; const n = (Q.stages || []).length; return Q.stage >= n ? yes(`Complete (${n} of ${n} steps)`) : Q.stage > 0 ? part(`Step ${Q.stage + 1} of ${n}`) : no(`Not started (${n} steps)`); }
           case 'upg': { const u = S.upgrade.item[k]; if (!u) return null; const cap = u.cap ?? null; if (cap !== null && u.level >= cap) return yes(`Maxed (level ${u.level})`); if (u.level > 0) return yes(`Level ${u.level}${cap !== null ? ` of ${cap}` : ''}`, u.persistent ? 'Kept when you prestige.' : ''); if ((u.highestLevel || 0) > 0) return part('Not bought this run', `Your best was level ${u.highestLevel}. ${u.persistent ? 'Kept when you prestige.' : 'It resets when you prestige.'}`); return no('Never bought'); }
           // 1.17.0: coisas de evento (estado da edição atual do evento; zera quando o evento acaba)
-          case 'sditem': { const i = S.snowdown?.item?.[k]; if (!i) return null; return i.amount > 0 ? yes(`You have ${fx(i.amount)} (this event)`) : no('Not owned in this event'); }
-          case 'rod': { const r = S.weatherChaos?.fishingRod?.[k]; if (!r) return null; return r.owned ? yes('Owned (this event)') : no('Not owned in this event'); }
-          case 'bait': { const r = S.weatherChaos?.bait?.[k]; if (!r) return null; return r.owned > 0 ? yes(`You have ${fx(r.owned)} (this event)`) : no('None in this event'); }
-          case 'fishloc': { const r = S.weatherChaos?.location?.[k]; if (!r) return null; return r.owned ? yes('Open (this event)') : no('Not open in this event'); }
-          case 'fish': { const r = S.weatherChaos?.fish?.[k]; if (!r) return null; return r.catchRecord ? yes(`Caught (record size ${fx(r.catchRecord)}, this event)`) : no('Not caught in this event'); }
-          case 'potion': { const r = S.nightHunt?.potion?.[k]; if (!r) return null; return r.level > 0 ? yes(`Recipe found (level ${r.level}, this event)`) : no('Recipe not found in this event'); }
-          case 'bflower': { const f = S.bloom?.flower?.[k]; if (!f) return null; return U(f.unlock) ? yes('Unlocked') : no('Not unlocked yet'); }
+          // 1.17.1: fora do evento o estado tem só os valores iniciais (vara básica, Daisy…): sem selo enganoso
+          case 'sditem': case 'rod': case 'bait': case 'fishloc': case 'fish': case 'potion': case 'bflower': {
+            const EV = { sditem: 'snowdown', rod: 'weatherChaos', bait: 'weatherChaos', fishloc: 'weatherChaos', fish: 'weatherChaos', potion: 'nightHunt', bflower: 'bloom' }[p];
+            let cur = null; try { cur = G['event/currentEvent']; } catch (_) {}
+            if (cur !== EV) return null;
+            return statusEv(p, k); }
           case 'cur': { const c = S.currency[k]; if (!c) return null; const t = S.stat[k]?.total ?? 0; return t > 0 || c.value > 0 ? yes(`You have ${fmt(c.value)}`, t > 0 ? `${fmt(t)} gained in total.` : '') : no('Never gained yet'); }
           default: return null;
         }
@@ -1637,7 +1660,7 @@
           case 'cons': return `Unlocked: ${nm('cons:' + it.id, it.id)}`;
           case 'craft': return `New recipe: ${nm('craft:' + it.id, it.id)}`;
           case 'glyph': return `Glyph ${nm('glyph:' + it.id, it.id)} level${ab}`;
-          case 'cryo': { const [f, i] = it.id.split('.'); return `${link('concept:cryolab', 'Cryo lab')} ${esc(GB.en?.subfeature?.[f]?.[i] || nm('feat:' + f, f))} level${ab}`; }
+          case 'cryo': { const [f, i] = it.id.split('.'); return `${link('concept:cryolab', 'Cryo lab')} ${GB.en?.subfeature?.[f]?.[i] ? esc(GB.en.subfeature[f][i]) : nm('feat:' + f, f)} level${ab}`; }
           default: return esc(it.k + ' ' + it.id);
         }
       };
@@ -2064,14 +2087,16 @@
   // O jogo desenha os ícones com a fonte Material Design Icons (classes .mdi-x::before { content }). Lê o caractere de
   // cada ícone da própria folha de estilo do jogo (sem lista fixa: ícone novo numa versão nova do jogo funciona sozinho).
   // A @font-face do documento vale dentro do Shadow DOM; a janela separada recebe uma cópia dela.
-  let MDI = null, MDI_FACE = '';
+  let MDI = null, MDI_FACE = '', MDI_TRY = 0, MDI_PART = {};
   function mdiMap() {
     if (MDI) return MDI;
+    if (Date.now() - MDI_TRY < 3000) return MDI_PART; // folha ainda incompleta: no máximo uma varredura a cada 3 s
+    MDI_TRY = Date.now();
     const map = {};
     for (const sh of document.styleSheets) {
       let rules; try { rules = sh.cssRules; } catch (e) { continue; }
       for (const r of rules || []) {
-        if (r.type === 5 && /Material Design Icons/.test(r.cssText)) { MDI_FACE = r.cssText.replace(/url\((["']?)\//g, (m, q) => `url(${q}${location.origin}/`); continue; }
+        if (r.type === 5 && /Material Design Icons/.test(r.cssText)) { const base = sh.href || location.href; MDI_FACE = r.cssText.replace(/url\((["']?)([^"')]+)\1\)/g, (m, q, u) => { try { return `url(${q}${new URL(u, base).href}${q})`; } catch (_) { return m; } }); continue; }
         const sel = r.selectorText; if (!sel || sel.indexOf('.mdi-') < 0 || !r.style) continue;
         let c = r.style.content; if (!c || c === 'none') continue;
         c = c.replace(/^["']|["']$/g, '');
@@ -2079,7 +2104,8 @@
         for (const one of sel.split(',')) { const m = one.trim().match(/^\.(mdi-[a-z0-9-]+)::?before$/); if (m) map[m[1]] = c; }
       }
     }
-    if (Object.keys(map).length > 100) MDI = map; // folha ainda não carregada: tenta de novo na próxima vez
+    if (Object.keys(map).length > 100) MDI = map; // folha ainda não carregada: tenta de novo depois
+    MDI_PART = map;
     return map;
   }
   const iconChar = name => (mdiMap()[name] || null);
@@ -2088,14 +2114,16 @@
   // então a fonte entra pelos bytes: baixa o mesmo arquivo do jogo (mesma origem, já em cache) e cria o FontFace na janela.
   let MDI_BUF = null;
   async function iconFaceInto(doc) {
-    mdiMap(); if (!MDI_FACE || doc.getElementById('gcodex-mdi')) return;
-    const st = doc.createElement('style'); st.id = 'gcodex-mdi'; doc.head.appendChild(st); // só marca (a regra CSS não carrega)
+    mdiMap(); if (!MDI_FACE || doc.getElementById('gcodex-mdi') || doc.__gcxMdiLoading) return;
+    doc.__gcxMdiLoading = true;
     try {
       const url = (MDI_FACE.match(/url\(["']?([^"')]+\.woff2)/) || [])[1]; if (!url) return;
-      MDI_BUF = MDI_BUF || await fetch(url).then(r => r.arrayBuffer());
+      MDI_BUF = MDI_BUF || await fetch(url).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); });
       const W = doc.defaultView; const ff = new W.FontFace('Material Design Icons', MDI_BUF.slice(0));
       await ff.load(); doc.fonts.add(ff);
-    } catch (e) { console.warn('[Codex] icon font in the window', e); }
+      const st = doc.createElement('style'); st.id = 'gcodex-mdi'; doc.head.appendChild(st); // marca: a fonte já entrou nesta janela
+    } catch (e) { MDI_BUF = null; console.warn('[Codex] icon font in the window', e); }
+    finally { doc.__gcxMdiLoading = false; }
   }
 
   function fontsInto(doc) {

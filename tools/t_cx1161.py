@@ -29,6 +29,14 @@ with sync_playwright() as p:
     kinds={i['k'] for i in items}
     ok('log recorded the new equipment, mastery, tower floors and seed', {'equip','mast','tower','seed'}<=kinds, [ (i['k'],i['id']) for i in items][:10])
     ok('no flood on the first tick after the update', len(items)<=8, len(items))
+    # 1.17.1: o jogo zera found (prestige da Horde) e unlocked (receitas): achar de novo não pode virar "New …" outra vez
+    pg.evaluate(f"""()=>{{const S={APP}.state;S.horde.items[window.__eq].found=false;const r=Object.keys(S.village.crafting).find(k=>S.village.crafting[k].unlocked);window.__rc=r;if(r)S.village.crafting[r].unlocked=false;}}""")
+    pg.wait_for_timeout(21000)
+    pg.evaluate(f"""()=>{{const S={APP}.state;S.horde.items[window.__eq].found=true;if(window.__rc)S.village.crafting[window.__rc].unlocked=true;}}""")
+    pg.wait_for_timeout(21000)
+    ev2=pg.evaluate("Object.values(JSON.parse(localStorage.gcodex_hist2||'{}'))[0]?.ev||[]")
+    again=[(i['k'],i['id']) for e in ev2[len(ev):] for i in e.get('items',[]) if i['k'] in ('equip','craft')]
+    ok('a reset and re-find does not log New equipment/recipe again', not again and pg.evaluate("!!window.__rc"), again)
     pg.click('#ga-dock .ga-chip:has-text("Codex")'); pg.wait_for_function(f"!!{sr}?.querySelector('#q')",timeout=60000); pg.wait_for_timeout(500)
     pg.evaluate(f"(()=>{{const a=document.createElement('a');a.href='#history';{sr}.querySelector('#page').appendChild(a);a.click()}})()"); pg.wait_for_timeout(600)
     t=pg.evaluate(f"{sr}.querySelector('#page').innerText")
